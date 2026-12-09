@@ -19,6 +19,7 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 - **Ikonin paikka:** vasemmalla tai oikealla. Suuntaa osoittava ikoni, kuten nuoli, on aina oikealla (esim. *Seuraava →*).
 - **Leveys:** sisällön mukainen tai koko leveys (esim. *Nauhoita uudelleen*).
 - **Ei käytössä:** peittävyys 50 %, kursori `not-allowed`.
+- **Fokus:** näppäimistöllä valittaessa 2 px:n rengas `--ring` #D63E3F, 2 px painikkeen ulkopuolella (`:focus-visible`).
 - **Mobiili:** kosketusalue vähintään 44 × 44 px. Painikkeen näkyvä koko pysyy samana.
 
 ## 1. Ensisijainen
@@ -69,7 +70,12 @@ Ei omaa painiketyyppiä, koska se teki saman työn kuin toissijainen. Aiemmat k�
 
 ## 5. Tumma
 
-**Ei vielä päätetty.** Nykyiset käytöt: videokirjaston kestomerkintä, Kortit/Kaikki aktiiviset -valinnat ja *Valitse kirjastosta* (yhteensä 19 käyttöä).
+Hyväksytty nykyisellään (19 käyttöä). Ei muutoksia.
+
+| Käyttö | Tausta | Teksti | Muoto |
+|---|---|---|---|
+| Videon esikatselukuva, joka toimii toistopainikkeena (videokirjasto) | #2B2326 | #FFFFFF, 14 px / 400 | pyöristys 10 px |
+| Valittu suodatin, esim. *Kaikki aktiiviset*, *Kortit* | `--brand-dark` #32081C | `--brand-dark-foreground` #FCF3F2, 14 px / 400 | pilleri, sivutäyte 12 px |
 
 ## 6. Pelkkä ikoni
 
@@ -92,6 +98,16 @@ Kuvan päällä -sävyä käytetään kuvien ja videoiden päällä, joiden säv
 5. Onko painike toissijaisten tekstipainikkeiden rinnalla tai sivutuksessa? → Toissijainen
 6. Muuten → Oletus
 
+**Täytetty tummalla pohjalla:** Tummalla pohjalla -sävyn ikonipainike voi olla myös täytetty, esimerkiksi yläpalkin ilmoituskello. Molemmat muodot ovat käytettävissä.
+
+| | Läpinäkyvä | Täytetty |
+|---|---|---|
+| Tausta | ei | `--brand-dark-hover` #520A2A |
+| Ikoni | #FFFFFF | #FFFFFF |
+| Hover | tausta #520A2A | tausta #67303F |
+
+**Numeromerkki** (esim. ilmoitusten määrä): tausta `--primary` #D63E3F, teksti #FFFFFF 10 px / 600, korkeus 16 px, vähintään 16 px leveä, pilleri, painikkeen oikeassa yläkulmassa 4 px ulkopuolella.
+
 **Valittu-tila** (päälle/pois-painikkeet, esim. suosikkisydän): ikoni täytetään ja väri vaihtuu `--primary` #D63E3F:ksi. Hillitty-sävyssä väri vaihtuu `--foreground`-väriksi. Tila luetaan `aria-pressed="true"`-attribuutista.
 
 **Nimi:** jokaisella pelkällä ikonipainikkeella on toiminnon nimi `aria-label`-attribuuttina ja työkaluvihjeenä.
@@ -107,7 +123,7 @@ Viiden tähden arviointi. Tähdet ovat tiiviimpiä kuin muut ikonipainikkeet, ei
 
 - **Ei valittu:** ääriviiva `--muted-foreground` 40 % peittävyydellä.
 - **Valittu:** täytetty `--primary` #D63E3F.
-- **Hover:** tähdet täyttyvät osoitettuun tähteen asti.
+- **Hover:** tähdet täyttyvät punaisina osoitettuun tähteen asti.
 - **Nimi:** jokaisella tähdellä oma nimi, esim. "3 tähteä".
 
 ## 7. Vaarallinen
@@ -153,7 +169,4 @@ Nämä näyttävät painikkeilta, mutta ne käsitellään omina atomeinaan:
 
 ## Avoimet asiat
 
-- Kohta 5, tumma painike.
-- Yläpalkin ilmoituskello: pidetäänkö pysyvä #520A2A-taustaympyrä vai noudatetaanko Tummalla pohjalla -sävyä.
-- Fokustila.
-- Tähtiarvion hover-täyttö on määritelty mutta ei vielä toteutettu prototyypissä.
+Ei avoimia asioita painikkeissa.

@@ -34,5 +34,5 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjo.
 ## Avoimet asiat
 
 - Reckless on kaupallinen fontti. Fonttitiedostot ja lisenssi lisätään erikseen.
-- Painikkeet on päätetty (`atoms/painikkeet.md`). Painikkeiden avoimet asiat on listattu tiedoston lopussa.
+- Painikkeet on päätetty kokonaan (`atoms/painikkeet.md`).
 - Muut komponenttisäännöt (alasvetovalikot, tagit, syöttökentät, välilehdet, modaalit, yläpalkki jne.) lisätään seuraavissa vaiheissa.

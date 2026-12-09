@@ -22,6 +22,10 @@
 .btn:disabled,
 .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
 .btn svg { flex-shrink: 0; }
+.btn:focus-visible,
+.btn-add:focus-visible,
+.choice-card:focus-visible,
+.rating__star:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 
 /* Koot */
 .btn--sm { height: 32px; padding: 0 var(--space-3); font-size: var(--text-xs); line-height: var(--text-xs--line-height); }
@@ -53,6 +57,16 @@
 .btn--ghost.btn--danger:hover:not(:disabled) { background-color: var(--accent); }
 .btn--ghost.btn--on-dark { color: #FFFFFF; }
 .btn--ghost.btn--on-dark:hover:not(:disabled) { background-color: var(--brand-dark-hover); }
+/* Tummalla pohjalla, täytetty (esim. ilmoituskello) */
+.btn--on-dark-filled { background-color: var(--brand-dark-hover); color: #FFFFFF; }
+.btn--on-dark-filled:hover:not(:disabled) { background-color: #67303F; }
+
+/* Numeromerkki */
+.btn__badge { position: absolute; top: -4px; right: -4px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 16px; height: 16px; padding: 0 4px; border-radius: var(--radius-full); background-color: var(--primary); color: #FFFFFF; font-size: 10px; line-height: 16px; font-weight: 600; }
+.btn:has(.btn__badge) { position: relative; }
+
+/* 5. Tumma (valittu suodatin) */
+.chip--selected-dark { background-color: var(--brand-dark); color: var(--brand-dark-foreground); border-radius: var(--radius-full); padding: 0 var(--space-3); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400; }
 
 /* 6. Kuvan päällä (vain pelkkä ikoni) */
 .btn--on-image { background-color: var(--card); color: var(--foreground); }
@@ -70,6 +84,13 @@
 .rating--lg .rating__star svg { width: 20px; height: 20px; }
 .rating__star[aria-pressed="true"] { color: var(--primary); }
 .rating__star[aria-pressed="true"] svg { fill: currentColor; }
+/* Hover: täyttö osoitettuun tähteen asti */
+.rating:hover .rating__star { color: rgb(102 81 89 / 0.4); }
+.rating:hover .rating__star svg { fill: none; }
+.rating .rating__star:hover,
+.rating .rating__star:has(~ .rating__star:hover) { color: var(--primary); }
+.rating .rating__star:hover svg,
+.rating .rating__star:has(~ .rating__star:hover) svg { fill: currentColor; }
 
 /* 8. Lisää-painike */
 .btn-add { display: flex; align-items: center; justify-content: center; gap: var(--space-1-5); box-sizing: border-box; width: 100%; height: 56px; border: 1px dashed var(--border); border-radius: var(--radius-lg); background-color: var(--card); color: var(--foreground); font-family: var(--font-sans); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 600; cursor: pointer; }
