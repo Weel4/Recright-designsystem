@@ -8,6 +8,8 @@ Recright Nova -käyttöliittymän design systemin perusteet. Arvot on koottu 48 
 |---|---|
 | `tokens/recright-tokens.json` | Kaikki tokenit W3C Design Tokens -muodossa (`$type`, `$value`, `$description`). |
 | `tokens/recright-tokens.css` | Samat arvot CSS-muuttujina. Nimet vastaavat shadcn/Tailwind-pohjan muuttujia (`--primary`, `--border`, `--muted-foreground` jne.). |
+| `atoms/painikkeet.md` | Painikkeiden säännöt: koot, tyypit, haamupainikkeen ja ikonipainikkeen sävyt, valittu-tila, tähtiarvio. |
+| `atoms/painikkeet.css` | Painikkeiden viitetoteutus tokenien CSS-muuttujilla. |
 
 ## Rakenne
 
@@ -32,4 +34,5 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjo.
 ## Avoimet asiat
 
 - Reckless on kaupallinen fontti. Fonttitiedostot ja lisenssi lisätään erikseen.
-- Komponenttisäännöt (painikkeet, tagit, välilehdet, valikot, modaalit, yläpalkki jne.) lisätään seuraavassa vaiheessa.
+- Painikkeet on päätetty (`atoms/painikkeet.md`). Painikkeiden avoimet asiat on listattu tiedoston lopussa.
+- Muut komponenttisäännöt (alasvetovalikot, tagit, syöttökentät, välilehdet, modaalit, yläpalkki jne.) lisätään seuraavissa vaiheissa.

@@ -1,0 +1,159 @@
+# Painikkeet
+
+Painikesäännöt on päätetty 9.12.2026 Claude Design -kankaalla ("Videohaastattelunäkymä – V3", artboard *Painikkeet – nykytila*) ja viety prototyypin kaikkiin käytössä oleviin ruutuihin. Viitetoteutus CSS:nä on tiedostossa `painikkeet.css`. Se käyttää `tokens/recright-tokens.css`-tiedoston muuttujia.
+
+## Yhteiset säännöt
+
+Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
+
+| | Pieni | Suuri |
+|---|---|---|
+| Korkeus | 32 px | 36 px |
+| Teksti | 12 px / 16 px, paino 600 | 14 px / 20 px, paino 600 |
+| Sivutäyte | 12 px | 16 px |
+| Ikoni tekstin kanssa | 14 px | 16 px |
+| Pelkkä ikoni | 32 × 32 px, ikoni 16 px | 36 × 36 px, ikoni 16 px |
+
+- **Muoto:** pilleri (`--radius-full`). Ikonin ja tekstin väli 6 px.
+- **Varjo:** ei varjoa.
+- **Ikonin paikka:** vasemmalla tai oikealla. Suuntaa osoittava ikoni, kuten nuoli, on aina oikealla (esim. *Seuraava →*).
+- **Leveys:** sisällön mukainen tai koko leveys (esim. *Nauhoita uudelleen*).
+- **Ei käytössä:** peittävyys 50 %, kursori `not-allowed`.
+- **Mobiili:** kosketusalue vähintään 44 × 44 px. Painikkeen näkyvä koko pysyy samana.
+
+## 1. Ensisijainen
+
+Näkymän tai alueen päätoiminto. Yksi per alue.
+
+| | |
+|---|---|
+| Tausta | `--primary` #D63E3F |
+| Teksti | `--primary-foreground` #FFFFFF |
+| Reuna | ei |
+| Hover | tausta 90 % (`--primary-hover`) |
+
+## 2. Toissijainen
+
+Muut toiminnot ensisijaisen rinnalla.
+
+| | |
+|---|---|
+| Tausta | `--card` #FFFFFF |
+| Teksti | `--foreground` #32081C |
+| Reuna | 1 px `--border` #E8DFDE |
+| Hover | tausta `--accent` #FED6D2 |
+
+Muodot: teksti, teksti + ikoni, pelkkä ikoni (esim. jakopainikkeet ja sivutuksen nuolet).
+
+## 3. Haamu
+
+Ei taustaa eikä reunaa. Väri valitaan **sävynä**, ei värinä.
+
+| Sävy | Teksti / ikoni | Hover | Käyttö |
+|---|---|---|---|
+| Oletus | `--foreground` #32081C | tausta `--accent` #FED6D2 | Peruuta, Muokkaa, Sulje, Takaisin |
+| Hillitty | `--muted-foreground` #665159 | tausta `--muted` #F6F0F0, teksti `--foreground` | Rivien ja listojen toistuvat aputoiminnot: Kopioi, Poista kenttä, Avaa profiili |
+| Vaarallinen | `--primary` #D63E3F | tausta `--accent` #FED6D2 | Pysyvä poisto, jota ei voi perua |
+| Tummalla pohjalla | #FFFFFF | tausta `--brand-dark-hover` #520A2A | Tumma yläpalkki, videosoitin |
+
+Muodot: teksti, teksti + ikoni, pelkkä ikoni.
+
+## 4. Täytetty vaalea – poistettu
+
+Ei omaa painiketyyppiä, koska se teki saman työn kuin toissijainen. Aiemmat käytöt:
+
+- Asetukset-sivun otsikkorivit → toissijainen, pieni
+- *Nauhoita uudelleen* → toissijainen, suuri, koko leveys
+- *Poista otos* → haamu, Vaarallinen, suuri, koko leveys
+- Jakopainikkeet → toissijainen, pelkkä ikoni, suuri
+
+## 5. Tumma
+
+**Ei vielä päätetty.** Nykyiset käytöt: videokirjaston kestomerkintä, Kortit/Kaikki aktiiviset -valinnat ja *Valitse kirjastosta* (yhteensä 19 käyttöä).
+
+## 6. Pelkkä ikoni
+
+Haamu- tai toissijaisen painikkeen muoto. Aina pyöreä neliö: 32 × 32 px tai 36 × 36 px, ikoni 16 px.
+
+Sävyt ovat samat kuin haamupainikkeessa, ja lisäksi yksi:
+
+| Sävy | Tausta | Ikoni | Hover |
+|---|---|---|---|
+| Kuvan päällä | #FFFFFF | `--foreground` #32081C | tausta `--accent` #FED6D2 |
+
+Kuvan päällä -sävyä käytetään kuvien ja videoiden päällä, joiden sävy vaihtelee (esim. videokirjaston pikkukuvien sydämet ja valikot).
+
+**Sävyn valinta – ensimmäinen kyllä ratkaisee:**
+
+1. Onko pohja kuva tai video, jonka sävy vaihtelee? → Kuvan päällä
+2. Onko pohja tumma? → Tummalla pohjalla
+3. Poistaako toiminto jotain pysyvästi? → Vaarallinen
+4. Toistuuko painike jokaisella rivillä tai onko se aputoiminto? → Hillitty
+5. Onko painike toissijaisten tekstipainikkeiden rinnalla tai sivutuksessa? → Toissijainen
+6. Muuten → Oletus
+
+**Valittu-tila** (päälle/pois-painikkeet, esim. suosikkisydän): ikoni täytetään ja väri vaihtuu `--primary` #D63E3F:ksi. Hillitty-sävyssä väri vaihtuu `--foreground`-väriksi. Tila luetaan `aria-pressed="true"`-attribuutista.
+
+**Nimi:** jokaisella pelkällä ikonipainikkeella on toiminnon nimi `aria-label`-attribuuttina ja työkaluvihjeenä.
+
+### Tähtiarvio
+
+Viiden tähden arviointi. Tähdet ovat tiiviimpiä kuin muut ikonipainikkeet, eikä niillä ole 32 / 36 px:n kokoja.
+
+| | Pieni | Suuri |
+|---|---|---|
+| Tähti | 16 px | 20 px |
+| Väli | 2 px | 2 px |
+
+- **Ei valittu:** ääriviiva `--muted-foreground` 40 % peittävyydellä.
+- **Valittu:** täytetty `--primary` #D63E3F.
+- **Hover:** tähdet täyttyvät osoitettuun tähteen asti.
+- **Nimi:** jokaisella tähdellä oma nimi, esim. "3 tähteä".
+
+## 7. Vaarallinen
+
+Noudattaa haamupainikkeen Vaarallinen-sävyä (kohta 3): pieni tai suuri, teksti #D63E3F.
+
+## 8. Lisää-painike (katkoviiva)
+
+Hyväksytty nykyisellään. Uuden kohteen lisäys listan loppuun (esim. *Lisää kysymys*).
+
+| | |
+|---|---|
+| Korkeus | 56 px |
+| Teksti | 14 px / 600, `--foreground` |
+| Tausta | `--card` #FFFFFF |
+| Reuna | 1 px katkoviiva `--border` #E8DFDE |
+| Pyöristys | 8 px |
+
+## 9. Valintakortti
+
+Hyväksytty nykyisellään. Suurikokoinen valinta, jossa on otsikko ja kuvaus (esim. *Tekstikysymys – Kirjoita kysymys tekstinä*).
+
+| | |
+|---|---|
+| Teksti | 14 px / 400, `--foreground` |
+| Tausta | `--card` #FFFFFF |
+| Reuna | 1 px `--border` #E8DFDE |
+| Pyöristys | 12 px |
+| Sivutäyte | 20 px |
+
+## Ei painikkeita
+
+Nämä näyttävät painikkeilta, mutta ne käsitellään omina atomeinaan:
+
+- Alasvetovalikot ja avautuvat osiot (esim. *Vaihe*, *Suodata*, *Järjestä*, *Litterointi*)
+- Valikon rivit (esim. *Lisää kysymys* -valikon vaihtoehdot)
+- Segmenttivalinnat ja näkymän vaihtajat (*Ei kysytä / Valinnainen / Pakollinen*, *Kansiot / Lista*)
+- Välilehdet ja navigaatio
+- Tekstilinkit (*Lue lisää*, *Poista käytöstä*)
+- Tunnisteen × → tunniste-atomi
+- Salasanan näyttö -silmä → syöttökenttä-atomi
+- Syöttökentän perässä oleva *Lisää* → syöttökenttä-atomi
+
+## Avoimet asiat
+
+- Kohta 5, tumma painike.
+- Yläpalkin ilmoituskello: pidetäänkö pysyvä #520A2A-taustaympyrä vai noudatetaanko Tummalla pohjalla -sävyä.
+- Fokustila.
+- Tähtiarvion hover-täyttö on määritelty mutta ei vielä toteutettu prototyypissä.

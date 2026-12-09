@@ -1,0 +1,84 @@
+/* Recright Nova – painikkeet. Viitetoteutus, käyttää tokens/recright-tokens.css -muuttujia.
+   Käyttö: <button class="btn btn--primary btn--sm">Tallenna</button>
+           <button class="btn btn--ghost btn--muted btn--icon btn--sm" aria-label="Kopioi">…</button> */
+
+.btn {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5);
+  box-sizing: border-box;
+  border: 0;
+  border-radius: var(--radius-full);
+  background-color: transparent;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: none;
+}
+.btn:disabled,
+.btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+.btn svg { flex-shrink: 0; }
+
+/* Koot */
+.btn--sm { height: 32px; padding: 0 var(--space-3); font-size: var(--text-xs); line-height: var(--text-xs--line-height); }
+.btn--sm svg { width: 14px; height: 14px; }
+.btn--lg { height: 36px; padding: 0 var(--space-4); font-size: var(--text-sm); line-height: var(--text-sm--line-height); }
+.btn--lg svg { width: 16px; height: 16px; }
+.btn--block { display: flex; width: 100%; }
+
+/* Pelkkä ikoni */
+.btn--icon { padding: 0; }
+.btn--icon.btn--sm { width: 32px; }
+.btn--icon.btn--lg { width: 36px; }
+.btn--icon svg { width: 16px; height: 16px; }
+
+/* 1. Ensisijainen */
+.btn--primary { background-color: var(--primary); color: var(--primary-foreground); }
+.btn--primary:hover:not(:disabled) { background-color: var(--primary-hover); }
+
+/* 2. Toissijainen */
+.btn--secondary { background-color: var(--card); color: var(--foreground); border: 1px solid var(--border); }
+.btn--secondary:hover:not(:disabled) { background-color: var(--accent); }
+
+/* 3. Haamu + sävyt */
+.btn--ghost { color: var(--foreground); }
+.btn--ghost:hover:not(:disabled) { background-color: var(--accent); }
+.btn--ghost.btn--muted { color: var(--muted-foreground); }
+.btn--ghost.btn--muted:hover:not(:disabled) { background-color: var(--muted); color: var(--foreground); }
+.btn--ghost.btn--danger { color: var(--primary); }
+.btn--ghost.btn--danger:hover:not(:disabled) { background-color: var(--accent); }
+.btn--ghost.btn--on-dark { color: #FFFFFF; }
+.btn--ghost.btn--on-dark:hover:not(:disabled) { background-color: var(--brand-dark-hover); }
+
+/* 6. Kuvan päällä (vain pelkkä ikoni) */
+.btn--on-image { background-color: var(--card); color: var(--foreground); }
+.btn--on-image:hover:not(:disabled) { background-color: var(--accent); }
+
+/* Valittu-tila (päälle/pois-painikkeet) */
+.btn[aria-pressed="true"] { color: var(--primary); }
+.btn[aria-pressed="true"] svg { fill: currentColor; }
+.btn--ghost.btn--muted[aria-pressed="true"] { color: var(--foreground); }
+
+/* Tähtiarvio */
+.rating { display: inline-flex; align-items: center; gap: var(--space-0-5); }
+.rating__star { display: inline-flex; padding: 0; border: 0; background: none; cursor: pointer; color: rgb(102 81 89 / 0.4); }
+.rating__star svg { width: 16px; height: 16px; fill: none; stroke: currentColor; }
+.rating--lg .rating__star svg { width: 20px; height: 20px; }
+.rating__star[aria-pressed="true"] { color: var(--primary); }
+.rating__star[aria-pressed="true"] svg { fill: currentColor; }
+
+/* 8. Lisää-painike */
+.btn-add { display: flex; align-items: center; justify-content: center; gap: var(--space-1-5); box-sizing: border-box; width: 100%; height: 56px; border: 1px dashed var(--border); border-radius: var(--radius-lg); background-color: var(--card); color: var(--foreground); font-family: var(--font-sans); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 600; cursor: pointer; }
+
+/* 9. Valintakortti */
+.choice-card { display: flex; flex-direction: column; gap: var(--space-1); box-sizing: border-box; padding: var(--space-5); border: 1px solid var(--border); border-radius: var(--radius-xl); background-color: var(--card); color: var(--foreground); font-family: var(--font-sans); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400; text-align: left; cursor: pointer; }
+
+/* Mobiili: kosketusalue vähintään 44 × 44 px */
+@media (pointer: coarse) {
+  .btn--icon { position: relative; }
+  .btn--icon::after { content: ""; position: absolute; inset: 50% auto auto 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+}
