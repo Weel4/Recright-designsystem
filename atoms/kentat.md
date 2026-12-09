@@ -1,0 +1,81 @@
+# Kentät ja valikot
+
+Kenttien ja valikoiden säännöt on päätetty 9.12.2026 Claude Design -kankaalla ("Videohaastattelunäkymä – V3", artboard *Kentät ja valikot*). Viitetoteutus CSS:nä on tiedostossa `kentat.css`. Se käyttää `tokens/recright-tokens.css`-tiedoston muuttujia ja painikkeiden luokkia (`painikkeet.css`).
+
+## Yhteiset säännöt
+
+Kentillä on yksi koko, 36 px. Kentissä ei ole varjoa.
+
+| | |
+|---|---|
+| Korkeus | 36 px |
+| Teksti | 14 px / 400 (mobiilissa 16 px) |
+| Sivutäyte | 12 px |
+| Pyöristys | 6 px (`--radius-md`) |
+| Tausta | #FFFFFF (`--card`) |
+| Reuna | 1 px `--border` #E8DFDE |
+| Teksti | `--foreground` #32081C |
+| Paikkamerkki | `--muted-foreground` #665159 |
+| Ikoni | 16 px oikealla |
+| Varjo | ei |
+
+- **Otsikko:** 14 px / 500, #32081C, normaali kirjoitusasu (iso alkukirjain). Kentän yläpuolella aina näkyvissä, väli 4 px. Isoin kirjaimin kirjoitettua tyyliä ei käytetä kenttien otsikoissa. Paikkamerkki ei korvaa otsikkoa. Koskee kaikkia lomakkeita, myös hakijan julkista lomaketta.
+- **Fokus:** näppäimistöllä valittaessa 2 px:n rengas neutral-500 #9A8F93, 2 px kentän ulkopuolella (`:focus-visible`).
+- **Virhe:** reuna #D63E3F ja kentän alla virheteksti 12 px #D63E3F ikonin kanssa.
+- **Ei käytössä:** peittävyys 50 %.
+
+## 1. Tekstikenttä
+
+Yhteisten sääntöjen mukainen. Tilat: oletus, paikkamerkki, fokus, virhe, ei käytössä. Päivämäärä- ja kellonaikakenttä ovat tekstikenttiä, joissa on ikoni oikealla.
+
+## 2. Tekstialue
+
+Kuten tekstikenttä. Vähimmäiskorkeus 64 px, sivutäyte 8 px / 12 px. Laajennuskahva aina oikeassa alakulmassa.
+
+## 3. Hakukenttä
+
+Pilleri (`--radius-full`). Ainoa pyöreä kenttä, siitä haun tunnistaa. Korkeus 36 px, hakuikoni 16 px vasemmalla, väli 8 px, sivutäyte 12 px. Muuten kuten tekstikenttä. Ei varjoa.
+
+## 4. Valintalista
+
+Kuten tekstikenttä, nuoli alas 16 px oikealla. Myös rivien sisällä (esim. *Vastausaika enintään*, *Hakijan vaihe*) sama 36 px ja pyöristys 6 px.
+
+## 5. Kenttäryhmä
+
+Yksi kehys kuten tekstikenttä. Yksikkö tai lisäteksti kehyksen sisällä oikealla, väri `--muted-foreground` #665159 (esim. *7 päivää*).
+
+## 6. Alasvetovalikon avaaja
+
+Toissijainen painike, nuoli alas oikealla (14 px pienessä, 16 px suuressa). Pieni tai suuri painikesääntöjen mukaan. Tausta #FFFFFF, ei varjoa. Auki: nuoli osoittaa ylös.
+
+## 7. Avautuvan osion avaaja
+
+Haamupainike, sävy Hillitty, nuoli oikealla. Pieni tai suuri. Nuoli kääntyy ylös, kun osio on auki. Näyttää tai piilottaa sisällön samassa kohdassa. Voi olla myös pelkkä ikoni.
+
+## 8. Avautuva valikko ja paneeli
+
+**Paneeli**
+
+| | |
+|---|---|
+| Tausta | #FFFFFF (`--popover`) |
+| Reuna | 1 px `--border` #E8DFDE |
+| Pyöristys | 6 px |
+| Varjo | `--shadow-popover` |
+| Sisennys | 4 px (valikko) tai 16 px (paneeli, jossa otsikko tai valintaruudut) |
+
+**Rivi**
+
+| | |
+|---|---|
+| Korkeus | 32 px |
+| Sivutäyte | 8 px |
+| Teksti | 14 px / 400 |
+| Ikoni | 16 px vasemmalla, väli 8 px |
+| Pyöristys | 4 px |
+| Hover ja fokus | tausta `--accent` #FED6D2, kaikissa riveissä |
+| Valittu | ✓ 16 px vasemmalla |
+| Määrä | oikealla, `--muted-foreground` #665159 |
+
+- **Ryhmäotsikko:** 12 px / 500, isoin kirjaimin, #665159.
+- **Erotin:** 1 px #E8DFDE.

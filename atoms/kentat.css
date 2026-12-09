@@ -1,0 +1,104 @@
+/* Recright Nova – kentät ja valikot. Viitetoteutus, käyttää tokens/recright-tokens.css -muuttujia.
+   Avaajat (6, 7) käyttävät painikkeiden luokkia tiedostosta painikkeet.css.
+   Käyttö: <label class="field"><span class="field__label">Haastattelun nimi</span><input class="input"></label> */
+
+.field, .input, .textarea, .search, .select, .input-group { --field-ring: var(--text-subtle); /* neutral-500 #9A8F93 */ }
+
+/* Otsikko ja virheteksti */
+.field { display: flex; flex-direction: column; gap: var(--space-1); font-family: var(--font-sans); }
+.field__label { font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 500; color: var(--foreground); }
+.field__error { display: flex; align-items: center; gap: var(--space-1); font-size: var(--text-xs); line-height: var(--text-xs--line-height); color: var(--destructive); }
+.field__error svg { width: 12px; height: 12px; flex-shrink: 0; }
+
+/* 1. Tekstikenttä – yhteinen kehys */
+.input, .textarea, .search, .select, .input-group {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background-color: var(--card);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  line-height: var(--text-sm--line-height);
+  font-weight: 400;
+  box-shadow: none;
+}
+.input, .select { height: 36px; padding: 0 var(--space-3); }
+.input::placeholder, .textarea::placeholder, .search input::placeholder { color: var(--muted-foreground); opacity: 1; }
+.input:focus, .textarea:focus, .select:focus { outline: none; }
+.input:focus-visible, .textarea:focus-visible, .select:focus-visible,
+.search:focus-within, .input-group:focus-within { outline: 2px solid var(--field-ring); outline-offset: 2px; }
+.input[aria-invalid="true"], .textarea[aria-invalid="true"], .select[aria-invalid="true"],
+.input-group:has([aria-invalid="true"]) { border-color: var(--destructive); }
+.input:disabled, .textarea:disabled, .select:disabled,
+.input-group:has(:disabled), .search:has(:disabled) { opacity: 0.5; cursor: not-allowed; }
+
+/* Kenttä, jossa ikoni oikealla (päivämäärä, kellonaika) */
+.input-icon { position: relative; display: block; }
+.input-icon .input { padding-right: calc(var(--space-3) + 16px + var(--space-2)); }
+.input-icon > svg { position: absolute; right: var(--space-3); top: 50%; width: 16px; height: 16px; transform: translateY(-50%); color: var(--muted-foreground); pointer-events: none; }
+
+/* 2. Tekstialue */
+.textarea { min-height: 64px; padding: var(--space-2) var(--space-3); resize: vertical; }
+
+/* 3. Hakukenttä */
+.search { display: flex; align-items: center; gap: var(--space-2); height: 36px; padding: 0 var(--space-3); border-radius: var(--radius-full); }
+.search > svg { width: 16px; height: 16px; flex-shrink: 0; color: var(--muted-foreground); }
+.search input { flex: 1; min-width: 0; height: 100%; border: 0; padding: 0; background: transparent; color: inherit; font: inherit; outline: none; }
+
+/* 4. Valintalista */
+.select {
+  appearance: none;
+  padding-right: calc(var(--space-3) + 16px + var(--space-2));
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23665159' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right var(--space-3) center;
+  background-size: 16px 16px;
+  cursor: pointer;
+}
+
+/* 5. Kenttäryhmä */
+.input-group { display: flex; align-items: center; gap: var(--space-2); height: 36px; padding: 0 var(--space-3); }
+.input-group input { flex: 1; min-width: 0; height: 100%; border: 0; padding: 0; background: transparent; color: inherit; font: inherit; outline: none; }
+.input-group__suffix { color: var(--muted-foreground); white-space: nowrap; }
+
+/* Mobiili: teksti 16 px */
+@media (max-width: 767px) {
+  .input, .textarea, .search, .select, .input-group { font-size: var(--text-base); line-height: var(--text-base--line-height); }
+}
+
+/* 6. Alasvetovalikon avaaja: <button class="btn btn--secondary btn--sm" aria-expanded="false">Vaihe <svg class="chevron">…</svg></button>
+   7. Avautuvan osion avaaja: <button class="btn btn--ghost btn--muted btn--sm" aria-expanded="false">Litterointi <svg class="chevron">…</svg></button>
+   Nuoli osoittaa ylös, kun auki. */
+.btn[aria-expanded] .chevron { transition: transform 0.15s; }
+.btn[aria-expanded="true"] .chevron { transform: rotate(180deg); }
+
+/* 8. Avautuva valikko ja paneeli */
+.menu {
+  box-sizing: border-box;
+  min-width: 160px;
+  padding: var(--space-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background-color: var(--popover);
+  color: var(--popover-foreground);
+  box-shadow: var(--shadow-popover);
+  font-family: var(--font-sans);
+}
+.menu--panel { padding: var(--space-4); }
+.menu__item {
+  display: flex; align-items: center; gap: var(--space-2);
+  box-sizing: border-box; width: 100%; height: 32px; padding: 0 var(--space-2);
+  border: 0; border-radius: var(--radius-sm); background: transparent;
+  color: inherit; font: inherit; font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400;
+  text-align: left; cursor: pointer;
+}
+.menu__item svg { width: 16px; height: 16px; flex-shrink: 0; }
+.menu__item:hover, .menu__item:focus-visible { background-color: var(--accent); outline: none; }
+.menu__item .menu__check { visibility: hidden; }
+.menu__item[aria-checked="true"] .menu__check,
+.menu__item[aria-selected="true"] .menu__check { visibility: visible; }
+.menu__count { margin-left: auto; color: var(--muted-foreground); }
+.menu__label { padding: var(--space-1) var(--space-2); font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; text-transform: uppercase; color: var(--muted-foreground); }
+.menu__separator { height: 1px; margin: var(--space-1) 0; border: 0; background-color: var(--border); }
