@@ -1,6 +1,6 @@
 # Ikonit
 
-Recright Nova käyttää Lucide-ikonikirjastoa. Kansiossa `lucide/` ovat kaikki kirjaston 2104 ikonia SVG-tiedostoina. Se on sama sarja kuin Claude Design -kankaan artboardeilla *Lucide-ikonit A–L* ja *Lucide-ikonit M–Z*.
+Recright Nova käyttää Lucide-ikonikirjastoa ja muutamaa omaa ikonia. Kansiossa `lucide/` ovat kaikki kirjaston 2104 ikonia SVG-tiedostoina. Se on sama sarja kuin Claude Design -kankaan artboardeilla *Lucide-ikonit A–L* ja *Lucide-ikonit M–Z*.
 
 | | |
 |---|---|
@@ -26,4 +26,17 @@ Painikkeiden ikonikoot on määritelty tiedostossa `atoms/painikkeet.md` ja kent
 
 ## Omat ikonit
 
-Prototyypissä on Lucide-ikonien lisäksi omia ikoneita, esimerkiksi Recright-logo, tekoälyn kipinä ja vaiheen tilan ikonit. Niitä ei ole vielä tässä kansiossa.
+Kansiossa `recright/` ovat ikonit, joita Lucide-kirjastossa ei ole. Ne on otettu prototyypistä sellaisinaan.
+
+| Tiedosto | Käyttö | Koko | Väri |
+|---|---|---|---|
+| `recright-logo.svg` | Recright-logo, yläpalkki ja hakijan julkinen sivu | 147 × 30, korkeus 20 px (yläpalkki) tai 32 px (julkinen sivu) | #D63E3F |
+| `vaihe-uusi.svg` | Vaihe Uusi | 14 px | rengas #9A8F93 |
+| `vaihe-kesken.svg` | Keskeneräiset vaiheet (esim. Käsitellyt, Esihenkilölle, Epäselvä, Soveltuu) | 14 px | puolirengas #3B5BDB, pohja #C9D3F2 |
+| `vaihe-palkattu.svg` | Vaihe Palkattu | 14 px | #2E7D4F, valkoinen ✓ |
+| `vaihe-hylatty.svg` | Vaihe Hylätty | 14 px | #D63E3F, valkoinen × |
+| `vaihe-vetaytynyt.svg` | Vaihe Vetäytynyt | 14 px | #D9730D |
+
+Vaiheikonien värit vastaavat tokeneita `--stage-new`, `--stage-in-progress`, `--stage-in-progress-track`, `--stage-hired`, `--stage-rejected` ja `--stage-withdrawn`. Toisin kuin Lucide-ikoneissa, väri on kiinteä eikä tule tekstin väristä.
+
+Tekoälyn kipinä on Lucide-ikoni `sparkles`.
