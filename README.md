@@ -18,7 +18,7 @@ Tokenit ovat kahdessa tasossa:
 1. **Perusarvot** (`color.primitive.*`): väripaletti. Näitä ei käytetä suoraan käyttöliittymässä.
 2. **Merkitysarvot** (`color.semantic.*`): viittaavat perusarvoihin ja kertovat käyttötarkoituksen, esimerkiksi `text.muted` tai `border.strong`. Käyttöliittymä käyttää vain näitä.
 
-Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjo.
+Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 
 ## Perussäännöt
 
@@ -28,7 +28,7 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjo.
 - **Fonttipainot:** 400, 500 ja 600.
 - **Pyöristys:** 4 / 6 / 8 / 12 px ja pilleri (9999 px).
 - **Välit:** 4 px:n ruudukko, välisteppeinä 2, 6 ja 10 px.
-- **Varjot:** vain modaalin varjo (`--shadow-modal`).
+- **Varjot:** kaksi varjoa: modaali ja sivupaneeli (`--shadow-modal`) sekä avautuva valikko ja paneeli (`--shadow-popover`). Painikkeissa, kentissä ja korteissa ei ole varjoa.
 - **Vaiheiden värit:** Uusi harmaa, kesken sininen puolirengas, Palkattu vihreä, Hylätty punainen ja Vetäytynyt oranssi.
 
 ## Avoimet asiat
