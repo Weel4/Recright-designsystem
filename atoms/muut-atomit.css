@@ -1,0 +1,71 @@
+/* Recright Nova – muut atomit. Viitetoteutus, käyttää tokens/recright-tokens.css -muuttujia.
+   Käyttö: <span class="tag tag--neutral">20 min</span>
+           <span class="avatar avatar--lg" aria-hidden="true">AV</span>
+           <a class="link link--dark" href="…">Näytä koko yhteenveto</a> */
+
+/* 1. Valintaruutu */
+.checkbox { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-sans); font-size: var(--text-sm); line-height: var(--text-sm--line-height); color: var(--foreground); cursor: pointer; }
+.checkbox input { appearance: none; display: inline-grid; place-content: center; box-sizing: border-box; width: 16px; height: 16px; margin: 0; border: 1px solid var(--primary); border-radius: var(--radius-sm); background-color: var(--card); box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1); cursor: pointer; }
+.checkbox input:checked { background-color: var(--primary); }
+.checkbox input:checked::after { content: ""; width: 12px; height: 12px; background-color: var(--primary-foreground); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat; }
+.checkbox input:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.checkbox input:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 3. Kytkin: <button class="switch" role="switch" aria-checked="true"><span class="switch__knob"></span></button> */
+.switch { display: inline-flex; align-items: center; justify-content: flex-start; box-sizing: border-box; width: 36px; height: 20px; padding: 2px; border: 0; border-radius: var(--radius-full); background-color: var(--text-subtle); cursor: pointer; }
+.switch[aria-checked="true"] { justify-content: flex-end; background-color: var(--brand-dark); }
+.switch__knob { width: 16px; height: 16px; border-radius: var(--radius-full); background-color: #FFFFFF; }
+.switch:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 4. Tagit */
+.tag { display: inline-flex; align-items: center; box-sizing: border-box; padding: var(--space-0-5) var(--space-2); border-radius: var(--radius-full); font-family: var(--font-sans); font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; white-space: nowrap; }
+.tag--neutral { background-color: var(--muted); color: var(--foreground); }
+.tag--attention { background-color: color-mix(in srgb, var(--foreground) 7%, transparent); color: var(--foreground); border: 1px solid var(--border); }
+.tag--accent { background-color: var(--accent); color: var(--foreground); }
+.tag--new { padding: var(--space-0-5) var(--space-2-5); background-color: var(--primary); color: var(--primary-foreground); }
+
+/* 5. Lukumäärämerkki */
+.count-badge { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 16px; height: 16px; padding: 0 var(--space-1); border-radius: var(--radius-full); background-color: var(--primary); color: var(--primary-foreground); font-family: var(--font-sans); font-size: 10px; line-height: 1; font-weight: 600; }
+
+/* 6. Vaiheen tila: ikoni icons/recright/vaihe-*.svg + nimi */
+.stage { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-sans); font-size: var(--text-sm); line-height: var(--text-sm--line-height); color: var(--foreground); }
+.stage svg, .stage img { width: 14px; height: 14px; flex-shrink: 0; }
+
+/* 7. Työkaluvihje: <span class="tooltip" role="tooltip" id="…">…</span>, kohteessa aria-describedby */
+.tooltip { position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 50; padding: var(--space-1-5) var(--space-2-5); border-radius: var(--radius-md); background-color: var(--tooltip); color: var(--tooltip-foreground); font-family: var(--font-sans); font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; white-space: nowrap; pointer-events: none; visibility: hidden; }
+.has-tooltip { position: relative; }
+.has-tooltip:hover > .tooltip,
+.has-tooltip:focus-within > .tooltip { visibility: visible; }
+
+/* 8. Linkki */
+.link { font-family: var(--font-sans); font-weight: 500; text-decoration: none; text-underline-offset: 2px; cursor: pointer; }
+.link:hover { text-decoration: underline; }
+.link:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--radius-sm); }
+.link--primary { color: var(--primary); }
+.link--dark { color: var(--foreground); }
+.link--muted { color: var(--muted-foreground); font-weight: 400; }
+.link--sm { font-size: var(--text-xs); line-height: var(--text-xs--line-height); }
+.link--lg { font-size: var(--text-sm); line-height: var(--text-sm--line-height); }
+/* Leipätekstin sisällä tumma linkki on aina alleviivattu */
+p .link--dark, li .link--dark { text-decoration: underline; }
+
+/* 9. Avatar */
+.avatar { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; border-radius: var(--radius-full); background-color: var(--muted); color: var(--foreground); font-family: var(--font-sans); font-weight: 600; }
+.avatar--sm { width: 32px; height: 32px; font-size: var(--text-xs); }
+.avatar--lg { width: 44px; height: 44px; font-size: var(--text-sm); }
+.avatar--on-dark { background-color: var(--accent); }
+
+/* 10. Erotinviiva */
+.divider { height: 1px; margin: 0; border: 0; background-color: var(--border); }
+.divider--vertical { width: 1px; height: 18px; background-color: var(--foreground); }
+
+/* 11. Videon merkinnät */
+.media-label { position: absolute; left: 8px; top: 8px; display: inline-flex; align-items: center; padding: var(--space-0-5) var(--space-2); border-radius: var(--radius-full); background-color: #FFFFFF; color: var(--foreground); font-family: var(--font-sans); font-size: var(--text-2xs); line-height: var(--text-2xs--line-height); font-weight: 600; }
+.media-duration { position: absolute; right: 6px; bottom: 6px; display: inline-flex; align-items: center; padding: 0 var(--space-1); border-radius: 3px; background-color: var(--overlay); color: #FFFFFF; font-family: var(--font-sans); font-size: var(--text-2xs); line-height: var(--text-2xs--line-height); font-weight: 600; }
+.media-duration--lg { padding: var(--space-0-5) var(--space-1-5); border-radius: var(--radius-sm); font-size: var(--text-xs); line-height: var(--text-xs--line-height); }
+
+/* Mobiili: avatar-painikkeen kosketusalue vähintään 44 × 44 px */
+@media (pointer: coarse) {
+  button:has(> .avatar--sm) { position: relative; }
+  button:has(> .avatar--sm)::after { content: ""; position: absolute; inset: 50% auto auto 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+}

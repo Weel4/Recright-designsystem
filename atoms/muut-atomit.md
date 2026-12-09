@@ -1,0 +1,160 @@
+# Muut atomit
+
+Säännöt on päätetty 9.12.2026 Claude Design -kankaalla ("Videohaastattelunäkymä – V3", artboard *Muut atomit – nykytila*). Viitetoteutus CSS:nä on tiedostossa `muut-atomit.css`. Se käyttää `tokens/recright-tokens.css`-tiedoston muuttujia.
+
+Ruuduissa esiintyvä vanha viini #3B061E on korvattu tokenilla `--foreground` #32081C.
+
+## 1. Valintaruutu
+
+Yksi valintaruutu. Toinen toteutus (pyöristys 3 px, ei varjoa, 1 käyttö) korvataan tällä.
+
+| | |
+|---|---|
+| Koko | 16 × 16 px |
+| Pyöristys | 4 px (`--radius-sm`) |
+| Reuna | 1 px `--primary` #D63E3F |
+| Tausta | `--card` #FFFFFF |
+| Valittu | tausta `--primary` #D63E3F, ✓ 12 px `--primary-foreground` #FFFFFF |
+| Väli tekstiin | 8 px |
+| Varjo | pieni varjo (0 1px 3px / 0 1px 2px, musta 10 %) |
+
+Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`.
+
+## 2. Valintanappi
+
+Pyöreää valintanappia ei ole. Valintanapiksi merkityt elementit ovat segmentoituja valintoja, valintakortteja tai tähtiarvioita. Ne ovat molekyylejä (segmentoitu valinta) tai painikkeita (`painikkeet.md`: valintakortti, tähtiarvio).
+
+## 3. Kytkin
+
+Tila näkyy sekä nupin paikasta että taustan väristä. Ohjelmallinen tila (`aria-checked`) vastaa aina näkyvää tilaa.
+
+| | Päällä | Pois |
+|---|---|---|
+| Koko | 36 × 20 px, pilleri | 36 × 20 px, pilleri |
+| Nuppi | 16 px #FFFFFF, oikealla | 16 px #FFFFFF, vasemmalla |
+| Sisennys | 2 px | 2 px |
+| Tausta | `--brand-dark` #32081C | `--text-subtle` #9A8F93 |
+| Tila | `aria-checked="true"` | `aria-checked="false"` |
+
+Toteutetaan `<button role="switch">`-elementtinä, ja otsikko on sen vieressä tekstinä (esim. *Vastaus on pakollinen*).
+
+## 4. Tagit
+
+Lyhyt tila- tai tyyppimerkintä tekstin seassa. Neljä tyyliä. Yhteistä kaikille:
+
+| | |
+|---|---|
+| Muoto | pilleri (`--radius-full`) |
+| Teksti | 12 px / 16 px, paino 500 |
+| Sivutäyte | 8 px / 2 px (punainen 10 px / 2 px) |
+
+| Tyyli | Tausta | Teksti | Reuna | Käyttö |
+|---|---|---|---|---|
+| Neutraali | `--muted` #F6F0F0 | `--foreground` #32081C | ei | Tyyppi tai tieto: *20 min*, *Kutsuttu*, *Videohaastattelu* |
+| Huomio | `--foreground` 7 % | `--foreground` #32081C | 1 px `--border` #E8DFDE | Puuttuva tieto: *Oma arvio puuttuu* |
+| Korostus | `--accent` #FED6D2 | `--foreground` #32081C | ei | *Kysy asiakkaalta* |
+| Uusi | `--primary` #D63E3F | `--primary-foreground` #FFFFFF | ei | Uutta sisältöä: *Uusia vastauksia*, *Kysymysehdotuksia* |
+
+Videon päällä olevat merkit eivät ole tageja, ks. kohta 11.
+
+## 5. Lukumäärämerkki
+
+Punainen pilleri luvulla, esimerkiksi ilmoituskellon päällä. Yksi koko.
+
+| | |
+|---|---|
+| Korkeus | 16 px, vähintään 16 px leveä |
+| Teksti | 10 px / 600, `--primary-foreground` #FFFFFF |
+| Tausta | `--primary` #D63E3F |
+| Sivutäyte | 4 px |
+| Paikka | painikkeen oikeassa yläkulmassa 4 px ulkopuolella (`painikkeet.md`, kohta 6) |
+
+## 6. Vaiheen tila
+
+Ikoni ja vaiheen nimi. Ikonit ovat kansiossa `icons/recright/` (`vaihe-*.svg`).
+
+| | |
+|---|---|
+| Ikoni | 14 px |
+| Väli | 8 px |
+| Teksti | 14 px |
+
+| Vaihe | Ikoni | Väri |
+|---|---|---|
+| Uusi | rengas | `--stage-new` #9A8F93 |
+| Kesken (esim. *Käsitellyt*) | puolirengas | `--stage-in-progress` #3B5BDB, ura `--stage-in-progress-track` #C9D3F2 |
+| Palkattu | täytetty ympyrä ja ✓ | `--stage-hired` #2E7D4F |
+| Hylätty | täytetty ympyrä ja × | `--stage-rejected` #D63E3F |
+| Vetäytynyt | rengas ja vinoviiva | `--stage-withdrawn` #D9730D |
+
+Ikoni on koristeellinen (`aria-hidden="true"`), koska vaiheen nimi on aina tekstinä vieressä.
+
+## 7. Työkaluvihje
+
+Yksi oma tumma vihje. Se korvaa selaimen oman vihjeen (`title`-määre), jonka ulkoasuun ei voi vaikuttaa.
+
+| | |
+|---|---|
+| Tausta | `--tooltip` #2B2326 |
+| Teksti | `--tooltip-foreground` #FFFFFF, 12 px / 16 px, paino 500 |
+| Sivutäyte | 10 px / 6 px |
+| Pyöristys | 6 px (`--radius-md`) |
+| Paikka | 6 px kohteen alapuolella |
+
+- Näkyy hoverissa ja näppäimistöfokuksessa.
+- Vihje kytketään kohteeseen `aria-describedby`-määreellä. Pelkän ikonin painikkeessa sama teksti on myös `aria-label` (`painikkeet.md`, kohta 6).
+
+## 8. Linkki
+
+Kolme tyyliä. Kaikissa alleviivaus on 2 px tekstin alapuolella (`text-underline-offset: 2px`).
+
+| Tyyli | Teksti | Alleviivaus | Käyttö |
+|---|---|---|---|
+| Punainen | 14 px / 500, `--primary` #D63E3F | hoverissa | *Lue lisää*, myös leipätekstissä (*käyttöehdot*) |
+| Tumma | 12 tai 14 px tekstin koon mukaan, paino 500, `--foreground` #32081C | hoverissa; leipätekstin sisällä aina | *Muuta*, *Näytä koko yhteenveto*, *Organisaation henkilöt*, hakijan nimi listassa |
+| Harmaa | 14 px / 400, `--muted-foreground` #665159 | hoverissa | *Poista käytöstä* |
+
+Tumma linkki on samanvärinen kuin leipäteksti, joten tekstin sisällä se erottuu vain alleviivauksesta. Siksi se on siellä aina alleviivattu.
+
+## 9. Avatar
+
+Nimikirjaimet ympyrässä. Yksi avatar, kaksi kokoa. Väri määräytyy pohjan mukaan, ei henkilön roolin. Nimikirjaimet ovat leipätekstin fontilla.
+
+| | Pieni | Suuri |
+|---|---|---|
+| Koko | 32 px | 44 px |
+| Teksti | 12 px / 600 | 14 px / 600 |
+| Käyttö | tiimin jäsenet, käyttäjä yläpalkissa | hakijalista, profiili |
+
+| Pohja | Tausta | Teksti |
+|---|---|---|
+| Vaalea | `--muted` #F6F0F0 | `--foreground` #32081C |
+| Tumma (esim. tumma yläpalkki) | `--accent` #FED6D2 | `--foreground` #32081C |
+
+- Kun nimi näkyy avatarin vieressä, avatar on koristeellinen (`aria-hidden="true"`).
+- Kun avatar on yksinään painikkeena, painikkeella on nimi, esim. `aria-label="Käyttäjävalikko"`.
+- Mobiilissa painikkeen kosketusalue on 44 × 44 px. Avatar pysyy 32 px:nä.
+
+## 10. Erotinviiva
+
+| Tyyli | Arvo | Käyttö |
+|---|---|---|
+| Vaakaviiva | 1 px `--border` #E8DFDE | Osioiden ja listarivien väli, yleensä reunaviivana (`border-top` / `border-bottom`) |
+| Valikon erotin | 1 px `--border` #E8DFDE | Avautuvan valikon ryhmien väli (`kentat.md`, kohta 8) |
+| Pystyviiva | 1 × 18 px `--foreground` #32081C | Toisiinsa liittyvien toimintojen väli rivissä (esim. *Kopioi \| Jaa*) |
+
+## 11. Videon merkinnät
+
+Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestään, eivätkä ole tageja. Tausta on aina kuva, jonka sävy vaihtelee, joten merkillä on aina oma tausta.
+
+| Merkki | Tausta | Teksti | Muoto | Paikka |
+|---|---|---|---|---|
+| Kysymys | #FFFFFF | 11 px / 600, `--foreground` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
+| Kesto | `--overlay` #14141473 | 11 px / 600, #FFFFFF | pyöristys 3 px, sivutäyte 4 px | oikea alakulma, 6 px |
+| Kesto (suuri) | `--overlay` #14141473 | 12 px / 600, #FFFFFF | pyöristys 4 px, sivutäyte 6 px / 2 px | oikea alakulma, 6 px |
+
+## Avoimet asiat
+
+- **Kytkin:** fokustyyli puuttuu, ja 20 px:n korkeus alittaa WCAG 2.5.8:n 24 px:n vähimmäiskoon.
+- **Valintaruutu:** pieni varjo ei kuulu tokenien kahteen varjoon (`--shadow-modal`, `--shadow-popover`).
+- **Videon kestomerkki:** kaksi lähes samanlaista versiota (11 px / 3 px ja 12 px / 4 px) on vielä yhdistämättä.

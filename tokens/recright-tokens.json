@@ -36,6 +36,11 @@
         "$value": "#FFFFFF",
         "$description": "Valkoinen"
       },
+      "charcoal": {
+        "$type": "color",
+        "$value": "#2B2326",
+        "$description": "Lähes musta: työkaluvihje, videon pohja"
+      },
       "neutral-25": {
         "$type": "color",
         "$value": "#FFFBFC",
@@ -118,6 +123,11 @@
           "$type": "color",
           "$value": "{color.primitive.wine-800}",
           "$description": "Tumman pinnan painikkeen tausta ja hover"
+        },
+        "tooltip": {
+          "$type": "color",
+          "$value": "{color.primitive.charcoal}",
+          "$description": "Työkaluvihjeen tausta"
         }
       },
       "text": {
