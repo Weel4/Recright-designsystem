@@ -17,7 +17,7 @@ Yksi valintaruutu.
 | Valittu | tausta `--primary` #D63E3F, ✓ 12 px `--primary-foreground` #FFFFFF |
 | Väli tekstiin | 8 px |
 | Varjo | ei |
-| Fokus | 2 px:n rengas `--ring` #D63E3F, 2 px ruudun ulkopuolella (`:focus-visible`) |
+| Fokus | 2 px:n rengas neutral-500 `--text-subtle` #9A8F93, 2 px ruudun ulkopuolella (`:focus-visible`) |
 | Ei käytössä | peittävyys 50 %, kursori `not-allowed` |
 
 Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`.
@@ -37,7 +37,7 @@ Tila näkyy sekä nupin paikasta että taustan väristä. Ohjelmallinen tila (`a
 | Sisennys | 2 px | 2 px |
 | Tausta | `--brand-dark` #32081C | `--text-subtle` #9A8F93 |
 | Tila | `aria-checked="true"` | `aria-checked="false"` |
-| Fokus | 2 px:n rengas `--ring` #D63E3F, 2 px kytkimen ulkopuolella (`:focus-visible`) | sama |
+| Fokus | 2 px:n rengas neutral-500 `--text-subtle` #9A8F93, 2 px kytkimen ulkopuolella (`:focus-visible`) | sama |
 | Ei käytössä | peittävyys 50 %, kursori `not-allowed` | sama |
 
 Toteutetaan `<button role="switch">`-elementtinä, ja otsikko on sen vieressä tekstinä (esim. *Vastaus on pakollinen*). Koko rivi otsikkoineen on `<label>` ja klikattava, joten kohde on vähintään 24 px korkea (WCAG 2.5.8) ja mobiilissa 44 px. Kytkimen näkyvä koko pysyy 36 × 20 px:nä.
@@ -110,7 +110,7 @@ Yksi oma tumma vihje. Se korvaa selaimen oman vihjeen (`title`-määre), jonka u
 
 ## 8. Linkki
 
-Kolme tyyliä. Kaikissa alleviivaus on 2 px tekstin alapuolella (`text-underline-offset: 2px`). Fokus kaikissa: 2 px:n rengas `--ring` #D63E3F, 2 px linkin ulkopuolella, pyöristys 4 px (`:focus-visible`).
+Kolme tyyliä. Kaikissa alleviivaus on 2 px tekstin alapuolella (`text-underline-offset: 2px`). Fokus kaikissa: 2 px:n rengas neutral-500 `--text-subtle` #9A8F93, 2 px linkin ulkopuolella, pyöristys 4 px (`:focus-visible`).
 
 | Tyyli | Teksti | Alleviivaus | Käyttö |
 |---|---|---|---|
