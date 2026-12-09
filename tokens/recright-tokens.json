@@ -1,0 +1,410 @@
+{
+  "color": {
+    "primitive": {
+      "wine-900": {
+        "$type": "color",
+        "$value": "#32081C",
+        "$description": "Tumma brändiväri"
+      },
+      "wine-800": {
+        "$type": "color",
+        "$value": "#520A2A",
+        "$description": "Tumman pinnan hover"
+      },
+      "wine-600": {
+        "$type": "color",
+        "$value": "#67303F",
+        "$description": "Otsikkoväri"
+      },
+      "red-500": {
+        "$type": "color",
+        "$value": "#D63E3F",
+        "$description": "Pääväri (logo)"
+      },
+      "pink-200": {
+        "$type": "color",
+        "$value": "#FED6D2",
+        "$description": "Vaaleanpunainen korostus"
+      },
+      "pink-50": {
+        "$type": "color",
+        "$value": "#FCF3F2",
+        "$description": "Teksti tummalla pohjalla"
+      },
+      "white": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "Valkoinen"
+      },
+      "neutral-25": {
+        "$type": "color",
+        "$value": "#FFFBFC",
+        "$description": "Sivun tausta"
+      },
+      "neutral-100": {
+        "$type": "color",
+        "$value": "#F6F0F0",
+        "$description": "Vaalea taustasävy"
+      },
+      "neutral-200": {
+        "$type": "color",
+        "$value": "#E8DFDE",
+        "$description": "Reunaviiva"
+      },
+      "neutral-300": {
+        "$type": "color",
+        "$value": "#D3C3C7",
+        "$description": "Vahva reunaviiva"
+      },
+      "neutral-500": {
+        "$type": "color",
+        "$value": "#9A8F93",
+        "$description": "Haalea teksti"
+      },
+      "neutral-700": {
+        "$type": "color",
+        "$value": "#665159",
+        "$description": "Himmeä teksti"
+      },
+      "green-700": {
+        "$type": "color",
+        "$value": "#2E7D4F",
+        "$description": "Vihreä"
+      },
+      "blue-600": {
+        "$type": "color",
+        "$value": "#3B5BDB",
+        "$description": "Sininen"
+      },
+      "blue-200": {
+        "$type": "color",
+        "$value": "#C9D3F2",
+        "$description": "Vaaleansininen"
+      },
+      "orange-600": {
+        "$type": "color",
+        "$value": "#D9730D",
+        "$description": "Oranssi"
+      }
+    },
+    "semantic": {
+      "background": {
+        "page": {
+          "$type": "color",
+          "$value": "{color.primitive.neutral-25}",
+          "$description": "Sivun tausta"
+        },
+        "card": {
+          "$type": "color",
+          "$value": "{color.primitive.white}",
+          "$description": "Kortit, paneelit, modaalit, valikot"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "{color.primitive.neutral-100}",
+          "$description": "Vaalea taustasävy, rivin hover, välilehtiryhmä"
+        },
+        "accent": {
+          "$type": "color",
+          "$value": "{color.primitive.pink-200}",
+          "$description": "Valikkorivin hover ja valittu tila"
+        },
+        "inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.wine-900}",
+          "$description": "Tumma pinta: yläpalkki, valittu segmentti, videopohja"
+        },
+        "inverse-hover": {
+          "$type": "color",
+          "$value": "{color.primitive.wine-800}",
+          "$description": "Tumman pinnan painikkeen tausta ja hover"
+        }
+      },
+      "text": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.primitive.wine-900}",
+          "$description": "Leipäteksti"
+        },
+        "heading": {
+          "$type": "color",
+          "$value": "{color.primitive.wine-600}",
+          "$description": "Otsikot (display-fontti)"
+        },
+        "muted": {
+          "$type": "color",
+          "$value": "{color.primitive.neutral-700}",
+          "$description": "Toissijainen teksti, ikonit"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "{color.primitive.neutral-500}",
+          "$description": "Placeholder ja haalea teksti"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "#66515980",
+          "$description": "Ei käytettävissä (himmeä teksti 50 %)"
+        },
+        "on-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.white}",
+          "$description": "Teksti pääväripohjalla"
+        },
+        "on-dark": {
+          "$type": "color",
+          "$value": "{color.primitive.pink-50}",
+          "$description": "Teksti ja ikonit tummalla pohjalla"
+        }
+      },
+      "border": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.primitive.neutral-200}",
+          "$description": "Korttien, taulukon ja erottimien reuna"
+        },
+        "strong": {
+          "$type": "color",
+          "$value": "{color.primitive.neutral-300}",
+          "$description": "Lomakekenttien reuna"
+        }
+      },
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "{color.primitive.red-500}",
+          "$description": "Pääpainike, valittu tila, fokusrengas"
+        },
+        "primary-hover": {
+          "$type": "color",
+          "$value": "#D63E3FE6",
+          "$description": "Pääpainikkeen hover (90 %)"
+        }
+      },
+      "status": {
+        "success": {
+          "$type": "color",
+          "$value": "{color.primitive.green-700}",
+          "$description": "Onnistunut, avoinna, palkattu"
+        },
+        "success-subtle": {
+          "$type": "color",
+          "$value": "#2E7D4F1F",
+          "$description": "Vihreän tagin tausta (12 %)"
+        },
+        "success-border": {
+          "$type": "color",
+          "$value": "#2E7D4F2E",
+          "$description": "Vihreän tagin reuna (18 %)"
+        },
+        "danger": {
+          "$type": "color",
+          "$value": "{color.primitive.red-500}",
+          "$description": "Hylätty, virhe"
+        },
+        "warning": {
+          "$type": "color",
+          "$value": "{color.primitive.orange-600}",
+          "$description": "Vetäytynyt"
+        }
+      },
+      "stage": {
+        "new": {
+          "$type": "color",
+          "$value": "{color.primitive.neutral-500}",
+          "$description": "Vaihe: Uusi"
+        },
+        "in-progress": {
+          "$type": "color",
+          "$value": "{color.primitive.blue-600}",
+          "$description": "Vaihe kesken (puolirengas)"
+        },
+        "in-progress-track": {
+          "$type": "color",
+          "$value": "{color.primitive.blue-200}",
+          "$description": "Vaihe kesken, rengaspohja"
+        },
+        "hired": {
+          "$type": "color",
+          "$value": "{color.primitive.green-700}",
+          "$description": "Vaihe: Palkattu"
+        },
+        "rejected": {
+          "$type": "color",
+          "$value": "{color.primitive.red-500}",
+          "$description": "Vaihe: Hylätty"
+        },
+        "withdrawn": {
+          "$type": "color",
+          "$value": "{color.primitive.orange-600}",
+          "$description": "Vaihe: Vetäytynyt"
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "#14141473",
+        "$description": "Modaalin taustahuntu (45 %)"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "body": {
+        "$type": "fontFamily",
+        "$value": [
+          "Open Sans",
+          "ui-sans-serif",
+          "system-ui",
+          "sans-serif"
+        ]
+      },
+      "display": {
+        "$type": "fontFamily",
+        "$value": [
+          "Reckless",
+          "Georgia",
+          "serif"
+        ]
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600
+      }
+    }
+  },
+  "typography": {
+    "2xs": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "11px",
+        "lineHeight": "16px"
+      },
+      "$description": "Pienet merkit ja laskurit"
+    },
+    "xs": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "12px",
+        "lineHeight": "16px"
+      },
+      "$description": "Aputeksti, tagit, taulukon metatiedot"
+    },
+    "sm": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "14px",
+        "lineHeight": "20px"
+      },
+      "$description": "Leipäteksti, painikkeet, kentät"
+    },
+    "base": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "16px",
+        "lineHeight": "24px"
+      },
+      "$description": "Korostettu leipäteksti"
+    },
+    "lg": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "18px",
+        "lineHeight": "28px"
+      },
+      "$description": "Osion otsikko"
+    },
+    "xl": {
+      "$type": "typography",
+      "$value": {
+        "fontSize": "24px",
+        "lineHeight": "32px"
+      },
+      "$description": "Sivun otsikko (display)"
+    }
+  },
+  "radius": {
+    "sm": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "9999px"
+    }
+  },
+  "space": {
+    "0-5": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "1-5": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "2-5": {
+      "$type": "dimension",
+      "$value": "10px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": "40px"
+    }
+  },
+  "shadow": {
+    "modal": {
+      "$type": "shadow",
+      "$value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+      "$description": "Modaali, sivupaneeli"
+    }
+  }
+}

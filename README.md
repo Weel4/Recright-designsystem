@@ -1,0 +1,35 @@
+# Recright Nova – design system
+
+Recright Nova -käyttöliittymän design systemin perusteet. Arvot on koottu 48 käytössä olevasta prototyyppiruudusta (Claude Design -kangas "Videohaastattelunäkymä – V3", 9.12.2026). Samoja arvoja käyttävä prototyyppirepo on `Weel4/tove-nova-prototype`.
+
+## Tiedostot
+
+| Tiedosto | Sisältö |
+|---|---|
+| `tokens/recright-tokens.json` | Kaikki tokenit W3C Design Tokens -muodossa (`$type`, `$value`, `$description`). |
+| `tokens/recright-tokens.css` | Samat arvot CSS-muuttujina. Nimet vastaavat shadcn/Tailwind-pohjan muuttujia (`--primary`, `--border`, `--muted-foreground` jne.). |
+
+## Rakenne
+
+Tokenit ovat kahdessa tasossa:
+
+1. **Perusarvot** (`color.primitive.*`): väripaletti. Näitä ei käytetä suoraan käyttöliittymässä.
+2. **Merkitysarvot** (`color.semantic.*`): viittaavat perusarvoihin ja kertovat käyttötarkoituksen, esimerkiksi `text.muted` tai `border.strong`. Käyttöliittymä käyttää vain näitä.
+
+Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjo.
+
+## Perussäännöt
+
+- **Värit:** käytä vain merkitysarvoja. Läpinäkyvät variantit (disabled-teksti 50 %, pääpainikkeen hover 90 %, vihreän tagin tausta 12 % ja reuna 18 %, modaalin taustahuntu 45 %) on määritelty omina tokeneinaan.
+- **Fontit:** leipäteksti Open Sans, otsikot Reckless.
+- **Fonttikoot:** 11 / 12 / 14 / 16 / 18 / 24 px. Jokaisella koolla on kiinteä riviväli.
+- **Fonttipainot:** 400, 500 ja 600.
+- **Pyöristys:** 4 / 6 / 8 / 12 px ja pilleri (9999 px).
+- **Välit:** 4 px:n ruudukko, välisteppeinä 2, 6 ja 10 px.
+- **Varjot:** vain modaalin varjo (`--shadow-modal`).
+- **Vaiheiden värit:** Uusi harmaa, kesken sininen puolirengas, Palkattu vihreä, Hylätty punainen ja Vetäytynyt oranssi.
+
+## Avoimet asiat
+
+- Reckless on kaupallinen fontti. Fonttitiedostot ja lisenssi lisätään erikseen.
+- Komponenttisäännöt (painikkeet, tagit, välilehdet, valikot, modaalit, yläpalkki jne.) lisätään seuraavassa vaiheessa.
