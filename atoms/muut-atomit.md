@@ -6,7 +6,7 @@ Ruuduissa esiintyvä vanha viini #3B061E on korvattu tokenilla `--foreground` #3
 
 ## 1. Valintaruutu
 
-Yksi valintaruutu. Toinen toteutus (pyöristys 3 px, ei varjoa, 1 käyttö) korvataan tällä.
+Yksi valintaruutu.
 
 | | |
 |---|---|
@@ -16,7 +16,8 @@ Yksi valintaruutu. Toinen toteutus (pyöristys 3 px, ei varjoa, 1 käyttö) korv
 | Tausta | `--card` #FFFFFF |
 | Valittu | tausta `--primary` #D63E3F, ✓ 12 px `--primary-foreground` #FFFFFF |
 | Väli tekstiin | 8 px |
-| Varjo | pieni varjo (0 1px 3px / 0 1px 2px, musta 10 %) |
+| Varjo | ei |
+| Fokus | 2 px:n rengas `--ring` #D63E3F, 2 px ruudun ulkopuolella (`:focus-visible`) |
 
 Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`.
 
@@ -35,8 +36,9 @@ Tila näkyy sekä nupin paikasta että taustan väristä. Ohjelmallinen tila (`a
 | Sisennys | 2 px | 2 px |
 | Tausta | `--brand-dark` #32081C | `--text-subtle` #9A8F93 |
 | Tila | `aria-checked="true"` | `aria-checked="false"` |
+| Fokus | 2 px:n rengas `--ring` #D63E3F, 2 px kytkimen ulkopuolella (`:focus-visible`) | sama |
 
-Toteutetaan `<button role="switch">`-elementtinä, ja otsikko on sen vieressä tekstinä (esim. *Vastaus on pakollinen*).
+Toteutetaan `<button role="switch">`-elementtinä, ja otsikko on sen vieressä tekstinä (esim. *Vastaus on pakollinen*). Koko rivi otsikkoineen on `<label>` ja klikattava, joten kohde on vähintään 24 px korkea (WCAG 2.5.8) ja mobiilissa 44 px. Kytkimen näkyvä koko pysyy 36 × 20 px:nä.
 
 ## 4. Tagit
 
@@ -150,11 +152,8 @@ Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestä�
 | Merkki | Tausta | Teksti | Muoto | Paikka |
 |---|---|---|---|---|
 | Kysymys | #FFFFFF | 11 px / 600, `--foreground` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
-| Kesto | `--overlay` #14141473 | 11 px / 600, #FFFFFF | pyöristys 3 px, sivutäyte 4 px | oikea alakulma, 6 px |
-| Kesto (suuri) | `--overlay` #14141473 | 12 px / 600, #FFFFFF | pyöristys 4 px, sivutäyte 6 px / 2 px | oikea alakulma, 6 px |
+| Kesto | `--overlay` #14141473 | 11 px / 600, #FFFFFF | pyöristys 4 px (`--radius-sm`), sivutäyte 4 px | oikea alakulma, 6 px |
 
 ## Avoimet asiat
 
-- **Kytkin:** fokustyyli puuttuu, ja 20 px:n korkeus alittaa WCAG 2.5.8:n 24 px:n vähimmäiskoon.
-- **Valintaruutu:** pieni varjo ei kuulu tokenien kahteen varjoon (`--shadow-modal`, `--shadow-popover`).
-- **Videon kestomerkki:** kaksi lähes samanlaista versiota (11 px / 3 px ja 12 px / 4 px) on vielä yhdistämättä.
+Ei avoimia asioita.

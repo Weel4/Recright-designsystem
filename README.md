@@ -42,5 +42,5 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 - Reckless on kaupallinen fontti. Fonttitiedostot ja lisenssi lisätään erikseen.
 - Painikkeet on päätetty kokonaan (`atoms/painikkeet.md`).
 - Kentät ja valikot on päätetty kokonaan (`atoms/kentat.md`).
-- Muut atomit on päätetty (`atoms/muut-atomit.md`). Kolme asiaa on vielä auki: kytkimen fokustyyli ja korkeus, valintaruudun varjo sekä videon kestomerkin kaksi versiota.
+- Muut atomit on päätetty kokonaan (`atoms/muut-atomit.md`).
 - Muut komponenttisäännöt (välilehdet, modaalit, yläpalkki jne.) lisätään seuraavissa vaiheissa.

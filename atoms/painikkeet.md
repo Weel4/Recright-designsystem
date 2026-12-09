@@ -74,7 +74,7 @@ Hyväksytty nykyisellään (19 käyttöä). Ei muutoksia.
 
 | Käyttö | Tausta | Teksti | Muoto |
 |---|---|---|---|
-| Videon esikatselukuva, joka toimii toistopainikkeena (videokirjasto) | #2B2326 | #FFFFFF, 14 px / 400 | pyöristys 10 px |
+| Videon esikatselukuva, joka toimii toistopainikkeena (videokirjasto) | charcoal #2B2326 | #FFFFFF, 14 px / 400 | pyöristys 10 px |
 | Valittu suodatin, esim. *Kaikki aktiiviset*, *Kortit* | `--brand-dark` #32081C | `--brand-dark-foreground` #FCF3F2, 14 px / 400 | pilleri, sivutäyte 12 px |
 
 ## 6. Pelkkä ikoni
