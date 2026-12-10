@@ -81,9 +81,11 @@ p .link--dark, li .link--dark { text-decoration: underline; }
 .media-label { z-index: 1; position: absolute; left: 8px; top: 8px; display: inline-flex; align-items: center; padding: var(--space-0-5) var(--space-2); border-radius: var(--radius-full); background-color: #FFFFFF; color: var(--text-default); font-family: var(--font-family-body); font-size: var(--text-2xs); line-height: var(--text-2xs--line-height); font-weight: 600; }
 .media-duration { z-index: 1; position: absolute; right: 6px; bottom: 6px; display: inline-flex; align-items: center; padding: 0 var(--space-1); border-radius: var(--radius-sm); background-color: var(--overlay); color: #FFFFFF; font-family: var(--font-family-body); font-size: var(--text-2xs); line-height: var(--text-2xs--line-height); font-weight: 600; }
 
-/* Esikatselukuva: <button class="media-thumb" aria-label="Toista video: …"> */
+/* Esikatselukuva: <button class="media-thumb" aria-label="Toista video: …"><span class="media-thumb__icon">…</span><span class="media-label">…</span><span class="media-duration">…</span></button> */
 .media-thumb { position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: var(--radius-xl); background-color: var(--background-inverse); color: var(--text-on-primary); cursor: pointer; overflow: hidden; }
-.media-thumb::after { content: ""; position: absolute; inset: 0; background-color: var(--overlay); opacity: 0; }
+.media-thumb::after { content: ""; position: absolute; inset: 0; z-index: 0; background-color: var(--overlay); opacity: 0; }
+/* Toistoikoni: <span class="media-thumb__icon"> 44 px:n rengas, 2 px, keskellä; overlayn yläpuolella */
+.media-thumb__icon { position: relative; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; box-sizing: border-box; border: 2px solid var(--text-on-primary); border-radius: var(--radius-full); }
 .media-thumb:hover::after { opacity: 1; }
 .media-thumb:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 
