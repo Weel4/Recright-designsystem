@@ -28,7 +28,7 @@ Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`. 
 
 ## 2. Valintanappi
 
-Pyöreää valintanappia ei ole. Valintanapiksi merkityt elementit ovat segmentoituja valintoja, valintakortteja tai tähtiarvioita. Ne ovat molekyylejä (segmentoitu valinta) tai painikkeita (`painikkeet.md`: valintakortti, tähtiarvio).
+Pyöreä valintanappi on käytössä kuvien lisäämisessä ja työpöydällä. Työpöydän valinnassa on ikoni. Muut valintanapiksi merkityt elementit ovat segmentoituja valintoja, valintakortteja tai tähtiarvioita. Ne ovat molekyylejä (segmentoitu valinta) tai painikkeita (`painikkeet.md`: valintakortti, tähtiarvio).
 
 ## 3. Kytkin
 
