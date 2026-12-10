@@ -12,7 +12,7 @@ Recright Nova -käyttöliittymän design systemin perusteet. Arvot on koottu 48 
 | `atoms/painikkeet.css` | Painikkeiden viitetoteutus tokenien CSS-muuttujilla. |
 | `atoms/kentat.md` | Kenttien ja valikoiden säännöt: tekstikenttä, tekstialue, hakukenttä, valintalista, kenttäryhmä, avaajat, avautuva valikko ja paneeli. |
 | `atoms/kentat.css` | Kenttien ja valikoiden viitetoteutus tokenien CSS-muuttujilla. |
-| `atoms/muut-atomit.md` | Muiden atomien säännöt: valintaruutu, kytkin, tagit, lukumäärämerkki, vaiheen tila, työkaluvihje, linkit, avatar, erotinviiva, videon merkinnät ja välilehti. |
+| `atoms/muut-atomit.md` | Muiden atomien säännöt: valintaruutu, valintanappi (pilleri), kytkin, tagit, lukumäärämerkki, vaiheen tila, työkaluvihje, linkit, avatar, erotinviiva, videon merkinnät ja välilehti. |
 | `atoms/muut-atomit.css` | Muiden atomien viitetoteutus tokenien CSS-muuttujilla. |
 | `icons/lucide/` | Lucide-ikonikirjasto v1.79.0, 2104 ikonia SVG-tiedostoina (ISC-lisenssi, `icons/LICENSE-lucide`). Ohje: `icons/README.md`. |
 | `icons/recright/` | Omat ikonit: Recright-logo ja vaiheen tilan ikonit. |

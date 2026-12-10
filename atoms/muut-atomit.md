@@ -26,9 +26,22 @@ Yksi valintaruutu.
 
 Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`. Koko rivi (ruutu ja teksti) on klikattava, joten kohde on vähintään 24 px korkea (WCAG 2.5.8), mobiilissa 44 px.
 
-## 2. Valintanappi
+## 2. Valintanappi (pilleri)
 
-Pyöreä valintanappi on käytössä kuvien lisäämisessä ja työpöydällä. Työpöydän valinnassa on ikoni. Muut valintanapiksi merkityt elementit ovat segmentoituja valintoja, valintakortteja tai tähtiarvioita. Ne ovat molekyylejä (segmentoitu valinta) tai painikkeita (`painikkeet.md`: valintakortti, tähtiarvio).
+**Käyttö:** valitaan yksi vaihtoehto 2–5:stä, ja valinta tulee voimaan heti (esim. suodatus tai näkymän vaihto). Klassista pyöreää radio-nappia (ympyrä ja piste) ei käytetä. Valintakortti ja tähtiarvio ovat `painikkeet.md`-tiedostossa.
+
+| | |
+|---|---|
+| Kehys | pilleri (`--radius-full`), reuna 1 px `--border-default` #E8DFDE, tausta `--background-card` #FFFFFF, sisennys 4 px, väli 4 px |
+| Vaihtoehto | korkeus 32 px, sivutäyte 12 px, 14 px / 600, pilleri |
+| Ikoni | valinnainen, 16 px vasemmalla, väli 6 px |
+| Määrä | tekstin perässä samalla värillä (esim. *Suosikit 3*) |
+| Valittu | tausta `--background-inverse` #32081C, teksti `--text-on-primary` #FFFFFF (README: Valittu tila, segmentoitu valinta) |
+| Ei valittu | teksti `--text-muted` #665159, ei taustaa |
+| Hover, fokus, ei käytössä | Perusteiden mukaan (README) |
+| Mobiili | korkeus 44 px |
+
+Toteutetaan `role="radiogroup"`- ja `role="radio"`-elementteinä (`aria-checked`), ja nuolinäppäimet vaihtavat valintaa. Mantinessa `SegmentedControl`. Käytössä: videokirjasto (*Suosikit / Kaikki*), työpöytä (*Lista / Kortit*).
 
 ## 3. Kytkin
 
