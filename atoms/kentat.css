@@ -93,7 +93,7 @@
 /* 8. Avautuva valikko ja paneeli */
 .menu {
   box-sizing: border-box;
-  min-width: max(160px, 100%); /* 100 % = avaajan leveys, kun valikko on sijoitettu avaajan levyiseen säiliöön */
+  min-width: 160px; /* Lisäksi vähintään avaajan levyinen: asetetaan sijoituksen yhteydessä (Mantinessa width="target" valintalistalle) */
   max-height: 320px;
   overflow-y: auto;
   padding: var(--space-1);
