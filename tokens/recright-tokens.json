@@ -39,7 +39,7 @@
       "charcoal": {
         "$type": "color",
         "$value": "#2B2326",
-        "$description": "Lähes musta: työkaluvihje, videon pohja"
+        "$description": "Lähes musta: vain työkaluvihje"
       },
       "neutral-25": {
         "$type": "color",
