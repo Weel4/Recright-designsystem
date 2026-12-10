@@ -63,7 +63,7 @@ Toissijainen painike, pieni tai suuri (`painikkeet.md`, kohta 2). Mitat, värit 
 
 ## 7. Avautuvan osion avaaja
 
-Haamupainike, sävy Hillitty, pieni tai suuri (`painikkeet.md`, kohta 3). Pelkkä ikoni `painikkeet.md`-kohdan 6 mukaan. Mitat, värit ja tilat ovat painikkeissa. Lisäksi nuoli oikealla. Auki: nuoli kääntyy ylös, `aria-expanded="true"`. Näyttää tai piilottaa sisällön samassa kohdassa.
+Haamupainike, sävy Hillitty, pieni tai suuri (`painikkeet.md`, kohta 3). Pelkkä ikoni `painikkeet.md`-kohdan 6 mukaan. Mitat, värit ja tilat ovat painikkeissa. Lisäksi nuoli oikealla. Auki: nuoli kääntyy ylös, `aria-expanded="true"`. Näyttää tai piilottaa sisällön samassa kohdassa. Käytetään, kun kenttä sisältää tietoja joita voi olla paikallaan piilottaa jotta näkymä ei veny liian pitkäksi.
 
 ## 8. Avautuva valikko ja paneeli
 
