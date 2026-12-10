@@ -46,11 +46,11 @@ Yksi kehys kuten tekstikenttä. Yksikkö tai lisäteksti kehyksen sisällä oike
 
 ## 6. Alasvetovalikon avaaja
 
-Toissijainen painike, nuoli alas oikealla (14 px pienessä, 16 px suuressa). Pieni tai suuri painikesääntöjen mukaan. Tausta #FFFFFF, ei varjoa. Auki: nuoli osoittaa ylös.
+Toissijainen painike, pieni tai suuri (`painikkeet.md`, kohta 2). Mitat, värit ja tilat ovat painikkeissa. Lisäksi nuoli alas oikealla, saman kokoinen kuin painikkeen ikoni. Auki: nuoli osoittaa ylös, `aria-expanded="true"`. Mikäli muuta ei ole päätetty, valikoiden välistys 12 px.
 
 ## 7. Avautuvan osion avaaja
 
-Haamupainike, sävy Hillitty, nuoli oikealla. Pieni tai suuri. Nuoli kääntyy ylös, kun osio on auki. Näyttää tai piilottaa sisällön samassa kohdassa. Voi olla myös pelkkä ikoni.
+Haamupainike, sävy Hillitty, pieni tai suuri (`painikkeet.md`, kohta 3). Pelkkä ikoni `painikkeet.md`-kohdan 6 mukaan. Mitat, värit ja tilat ovat painikkeissa. Lisäksi nuoli oikealla. Auki: nuoli kääntyy ylös, `aria-expanded="true"`. Näyttää tai piilottaa sisällön samassa kohdassa.
 
 ## 8. Avautuva valikko ja paneeli
 

@@ -19,7 +19,7 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 - **Varjo:** ei varjoa.
 - **Koko:** suuri (36 px) näkymän, modaalin ja paneelin päätoiminnoille, kun painike on alueen tärkein toiminto ja ympärillä on tilaa (esim. sivun otsikkorivi, modaalin alareuna, lomakkeen lähetys). Pieni (32 px) tiiviissä paikoissa: kortit, listarivit, taulukot, työkalupalkit, suodatinrivit ja alapalkit. Saman ryhmän painikkeet ovat aina samaa kokoa.
 - **Järjestys:** päätoiminto (esim. *Tallenna*) on oikealla, *Peruuta* sen vasemmalla puolella.
-- **Ikonin paikka:** vasemmalla. Poikkeukset: eteenpäin vievä nuoli oikealla (*Seuraava →*), taaksepäin vievä nuoli vasemmalla (*← Edellinen*).
+- **Ikonin paikka:** vasemmalla. Poikkeukset: eteenpäin vievä nuoli oikealla (*Seuraava →*), taaksepäin vievä nuoli vasemmalla (*← Edellinen*), avaajan nuoli oikealla (`kentat.md`, kohdat 6 ja 7).
 - **Leveys:** sisällön mukainen. Ei koko levyisiä painikkeita. Poikkeus: Lisää-painike (kohta 8).
 - **Välistys:** vierekkäisten painikkeiden väli on 12 px (pieni) tai 16 px (suuri), ellei muuta ole päätetty. CSS: `.btn-group` (pieni) ja `.btn-group--lg` (suuri).
 - **Mobiili:** kosketusnäytöllä (puhelin ja tabletti) kaikki painikkeet ovat 44 px korkeita: teksti 14 px / 600, sivutäyte 16 px, ikoni 16 px, pelkkä ikoni 44 × 44 px, välistys 16 px. Lisää-painike (56 px) ja valintakortti pysyvät ennallaan. CSS: `@media (pointer: coarse)`.
@@ -174,11 +174,14 @@ Hyväksytty nykyisellään. Suurikokoinen valinta, jossa on otsikko ja kuvaus (e
 | Hover | tausta `--background-muted` #F6F0F0 |
 | Sivutäyte | 20 px |
 
+## Avaajat
+
+Avaajat käyttävät painikkeita: alasvetovalikon avaaja (esim. *Vaihe*, *Suodata*, *Järjestä*) on toissijainen painike (kohta 2) ja avautuvan osion avaaja (esim. *Litterointi*, *Näytä kysymysvideo*) haamupainike, sävy Hillitty (kohta 3). Avautumisen toiminta (nuoli, `aria-expanded`) on tiedostossa `kentat.md`, kohdat 6 ja 7.
+
 ## Ei painikkeita
 
 Nämä näyttävät painikkeilta, mutta ne käsitellään omina atomeinaan:
 
-- Alasvetovalikot ja avautuvat osiot (esim. *Vaihe*, *Suodata*, *Järjestä*, *Litterointi*)
 - Valikon rivit (esim. *Lisää kysymys* -valikon vaihtoehdot)
 - Segmenttivalinnat ja näkymän vaihtajat (*Ei kysytä / Valinnainen / Pakollinen*, *Kansiot / Lista*)
 - Välilehdet ja navigaatio
