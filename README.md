@@ -41,9 +41,9 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 
 - **Tummalla ja punaisella pohjalla:** pääteksti, joka on tärkein lukea, on valkoinen `--text-on-primary` #FFFFFF. Toissijainen teksti ja ikonit ovat `--text-on-dark` #FCF3F2.
 - **Haalea teksti** `--text-subtle` #9A8F93 on vain matalan prioriteetin tiedolle, jota ilman käyttäjä pärjää: placeholder, aikaleima, apuvihje. Sitä ei käytetä tärkeään tietoon, koska kontrasti on 3,1:1.
-- **Ei käytössä:** elementin teksti on `--text-disabled` (50 %).
+- **Ei käytössä:** kontrollit (painikkeet, kentät, valintaruudut, kytkimet) himmennetään kokonaan 50 %:iin (`opacity: 0.5`, kursori `not-allowed`), jolloin tausta, reuna ja teksti himmenevät yhdessä. Pelkkä teksti ilman kontrollia on `--text-disabled` (50 %).
 
-## Hover, punainen ja varoitus
+## Hover, punainen, varoitus ja ei käytössä
 
 | Asia | Tilanne | Token | Sääntö |
 |---|---|---|---|
@@ -52,6 +52,8 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 | Punainen | Toiminto: ruudun tärkein asia, joka pitää löytää ja tehdä | `--brand-primary` #D63E3F | Vältä liian montaa punaista kohdetta samassa näkymässä. |
 | Punainen | Virhe: järjestelmän virhe | `--status-danger` #D63E3F | Aina ikoni ja teksti, ei pelkkä väri (WCAG 1.4.1). |
 | Varoitus | Järjestelmän huomautus, joka ei estä jatkamista | `--status-warning` #D9730D | Ikonina, reunana tai taustana, ei tekstin värinä (kontrasti 3,3:1). Vaiheissa sama väri on hakijan vetäytyminen (`--stage-withdrawn`). |
+| Ei käytössä | Kontrollit: painikkeet, kentät, valintaruudut, kytkimet | peittävyys 50 % koko elementille | Tausta, reuna ja teksti himmenevät yhdessä, joten punainenkin painike näyttää selvästi toimimattomalta. Kursori `not-allowed`. |
+| Ei käytössä | Pelkkä teksti ilman kontrollia | `--text-disabled` #66515980 | |
 
 ## Valittu tila
 

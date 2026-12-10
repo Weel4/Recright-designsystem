@@ -159,7 +159,7 @@
         "disabled": {
           "$type": "color",
           "$value": "#66515980",
-          "$description": "Ei käytettävissä olevan elementin teksti (50 %)"
+          "$description": "Pelkkä teksti ilman kontrollia (50 %). Kontrollit himmennetään kokonaan 50 %:iin."
         },
         "on-primary": {
           "$type": "color",
