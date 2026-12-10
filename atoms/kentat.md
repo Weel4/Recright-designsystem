@@ -32,7 +32,7 @@ Kentillä on yksi koko, 36 px. Kentissä ei ole varjoa.
 
 ## 1. Tekstikenttä
 
-Yhteisten sääntöjen mukainen. Tilat: oletus, paikkamerkki, hover, fokus, virhe, ei käytössä, vain luku. Lisäksi ohjeteksti ja mobiilikoko. Päivämäärä- ja kellonaikakenttä ovat tekstikenttiä, joissa on ikoni oikealla. Ensisijaisesti käytetään MantineHubin valitsinta. Muoto pp.kk.vvvv (esim. 2.11.2026) ja hh:mm (24 h).
+Yhteisten sääntöjen mukainen. Tilat: oletus, paikkamerkki, hover, fokus, virhe, ei käytössä, vain luku. Lisäksi ohjeteksti ja mobiilikoko. Päivämäärä ja kellonaika ovat omassa kohdassaan 9.
 
 ## 2. Tekstialue
 
@@ -104,3 +104,15 @@ Haamupainike, sävy Hillitty, pieni tai suuri (`painikkeet.md`, kohta 3). Pelkk�
 | Näppäimistö | Nuolet liikkuvat riveillä, Home ja End ensimmäiseen ja viimeiseen riviin, Enter tai välilyönti valitsee, kirjain hyppää riviin, joka alkaa sillä, Tab sulkee. |
 
 Nämä ovat Mantinen Menu- ja Combobox-komponenttien oletuksia. Mantinessa asetetaan `offset={4}`.
+
+## 9. Päivämäärä ja kellonaika
+
+Ensisijaisesti MantineHubin valitsin: kalenteri tai kellonajan valinta avautuu kentästä.
+
+| | |
+|---|---|
+| Muoto | pp.kk.vvvv (esim. 2.11.2026) ja hh:mm (24 h) |
+| Leveys | 160 px |
+| Ikoni | 16 px oikealla, `--text-muted` #665159: kalenteri tai kello |
+
+Kehys, otsikko, tilat (hover, fokus, virhe, ei käytössä, vain luku), ohjeteksti, pakollinen-merkintä ja mobiilikoko ovat samat kuin tekstikentässä (kohta 1). CSS: `.input-icon .input-icon--short`.
