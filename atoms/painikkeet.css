@@ -12,7 +12,7 @@
   border: 0;
   border-radius: var(--radius-full);
   background-color: transparent;
-  font-family: var(--font-sans);
+  font-family: var(--font-family-body);
   font-weight: 600;
   white-space: nowrap;
   text-decoration: none;
@@ -25,7 +25,7 @@
 .btn:focus-visible,
 .btn-add:focus-visible,
 .choice-card:focus-visible,
-.rating__star:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.rating__star:focus-visible { outline: 2px solid var(--brand-primary); outline-offset: 2px; }
 
 /* Koot */
 .btn--sm { height: 32px; padding: 0 var(--space-3); font-size: var(--text-xs); line-height: var(--text-xs--line-height); }
@@ -41,62 +41,62 @@
 .btn--icon svg { width: 16px; height: 16px; }
 
 /* 1. Ensisijainen */
-.btn--primary { background-color: var(--primary); color: var(--primary-foreground); }
-.btn--primary:hover:not(:disabled) { background-color: var(--primary-hover); }
+.btn--primary { background-color: var(--brand-primary); color: var(--text-on-primary); }
+.btn--primary:hover:not(:disabled) { background-color: var(--brand-primary-hover); }
 
 /* 2. Toissijainen */
-.btn--secondary { background-color: var(--card); color: var(--foreground); border: 1px solid var(--border); }
-.btn--secondary:hover:not(:disabled) { background-color: var(--accent); }
+.btn--secondary { background-color: var(--background-card); color: var(--text-default); border: 1px solid var(--border-default); }
+.btn--secondary:hover:not(:disabled) { background-color: var(--background-accent); }
 
 /* 3. Haamu + sävyt */
-.btn--ghost { color: var(--foreground); }
-.btn--ghost:hover:not(:disabled) { background-color: var(--accent); }
-.btn--ghost.btn--muted { color: var(--muted-foreground); }
-.btn--ghost.btn--muted:hover:not(:disabled) { background-color: var(--muted); color: var(--foreground); }
-.btn--ghost.btn--danger { color: var(--primary); }
-.btn--ghost.btn--danger:hover:not(:disabled) { background-color: var(--accent); }
+.btn--ghost { color: var(--text-default); }
+.btn--ghost:hover:not(:disabled) { background-color: var(--background-accent); }
+.btn--ghost.btn--muted { color: var(--text-muted); }
+.btn--ghost.btn--muted:hover:not(:disabled) { background-color: var(--background-muted); color: var(--text-default); }
+.btn--ghost.btn--danger { color: var(--brand-primary); }
+.btn--ghost.btn--danger:hover:not(:disabled) { background-color: var(--background-accent); }
 .btn--ghost.btn--on-dark { color: #FFFFFF; }
-.btn--ghost.btn--on-dark:hover:not(:disabled) { background-color: var(--brand-dark-hover); }
+.btn--ghost.btn--on-dark:hover:not(:disabled) { background-color: var(--background-inverse-hover); }
 /* Tummalla pohjalla, täytetty (esim. ilmoituskello) */
-.btn--on-dark-filled { background-color: var(--brand-dark-hover); color: #FFFFFF; }
+.btn--on-dark-filled { background-color: var(--background-inverse-hover); color: #FFFFFF; }
 .btn--on-dark-filled:hover:not(:disabled) { background-color: #67303F; }
 
 /* Numeromerkki */
-.btn__badge { position: absolute; top: -4px; right: -4px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 16px; height: 16px; padding: 0 4px; border-radius: var(--radius-full); background-color: var(--primary); color: #FFFFFF; font-size: 10px; line-height: 16px; font-weight: 600; }
+.btn__badge { position: absolute; top: -4px; right: -4px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 16px; height: 16px; padding: 0 4px; border-radius: var(--radius-full); background-color: var(--brand-primary); color: #FFFFFF; font-size: 10px; line-height: 16px; font-weight: 600; }
 .btn:has(.btn__badge) { position: relative; }
 
 /* 5. Tumma (valittu suodatin) */
-.chip--selected-dark { background-color: var(--brand-dark); color: var(--brand-dark-foreground); border-radius: var(--radius-full); padding: 0 var(--space-3); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400; }
+.chip--selected-dark { background-color: var(--background-inverse); color: var(--text-on-dark); border-radius: var(--radius-full); padding: 0 var(--space-3); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400; }
 
 /* 6. Kuvan päällä (vain pelkkä ikoni) */
-.btn--on-image { background-color: var(--card); color: var(--foreground); }
-.btn--on-image:hover:not(:disabled) { background-color: var(--accent); }
+.btn--on-image { background-color: var(--background-card); color: var(--text-default); }
+.btn--on-image:hover:not(:disabled) { background-color: var(--background-accent); }
 
 /* Valittu-tila (päälle/pois-painikkeet) */
-.btn[aria-pressed="true"] { color: var(--primary); }
+.btn[aria-pressed="true"] { color: var(--brand-primary); }
 .btn[aria-pressed="true"] svg { fill: currentColor; }
-.btn--ghost.btn--muted[aria-pressed="true"] { color: var(--foreground); }
+.btn--ghost.btn--muted[aria-pressed="true"] { color: var(--text-default); }
 
 /* Tähtiarvio */
 .rating { display: inline-flex; align-items: center; gap: var(--space-0-5); }
 .rating__star { display: inline-flex; padding: 0; border: 0; background: none; cursor: pointer; color: rgb(102 81 89 / 0.4); }
 .rating__star svg { width: 16px; height: 16px; fill: none; stroke: currentColor; }
 .rating--lg .rating__star svg { width: 20px; height: 20px; }
-.rating__star[aria-pressed="true"] { color: var(--primary); }
+.rating__star[aria-pressed="true"] { color: var(--brand-primary); }
 .rating__star[aria-pressed="true"] svg { fill: currentColor; }
 /* Hover: täyttö osoitettuun tähteen asti */
 .rating:hover .rating__star { color: rgb(102 81 89 / 0.4); }
 .rating:hover .rating__star svg { fill: none; }
 .rating .rating__star:hover,
-.rating .rating__star:has(~ .rating__star:hover) { color: var(--primary); }
+.rating .rating__star:has(~ .rating__star:hover) { color: var(--brand-primary); }
 .rating .rating__star:hover svg,
 .rating .rating__star:has(~ .rating__star:hover) svg { fill: currentColor; }
 
 /* 8. Lisää-painike */
-.btn-add { display: flex; align-items: center; justify-content: center; gap: var(--space-1-5); box-sizing: border-box; width: 100%; height: 56px; border: 1px dashed var(--border); border-radius: var(--radius-lg); background-color: var(--card); color: var(--foreground); font-family: var(--font-sans); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 600; cursor: pointer; }
+.btn-add { display: flex; align-items: center; justify-content: center; gap: var(--space-1-5); box-sizing: border-box; width: 100%; height: 56px; border: 1px dashed var(--border-default); border-radius: var(--radius-lg); background-color: var(--background-card); color: var(--text-default); font-family: var(--font-family-body); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 600; cursor: pointer; }
 
 /* 9. Valintakortti */
-.choice-card { display: flex; flex-direction: column; gap: var(--space-1); box-sizing: border-box; padding: var(--space-5); border: 1px solid var(--border); border-radius: var(--radius-xl); background-color: var(--card); color: var(--foreground); font-family: var(--font-sans); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400; text-align: left; cursor: pointer; }
+.choice-card { display: flex; flex-direction: column; gap: var(--space-1); box-sizing: border-box; padding: var(--space-5); border: 1px solid var(--border-default); border-radius: var(--radius-xl); background-color: var(--background-card); color: var(--text-default); font-family: var(--font-family-body); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400; text-align: left; cursor: pointer; }
 
 /* Mobiili: kosketusalue vähintään 44 × 44 px */
 @media (pointer: coarse) {

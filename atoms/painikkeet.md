@@ -19,7 +19,7 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 - **Ikonin paikka:** vasemmalla tai oikealla. Suuntaa osoittava ikoni, kuten nuoli, on aina oikealla (esim. *Seuraava →*).
 - **Leveys:** sisällön mukainen tai koko leveys (esim. *Nauhoita uudelleen*).
 - **Ei käytössä:** peittävyys 50 %, kursori `not-allowed`.
-- **Fokus:** näppäimistöllä valittaessa 2 px:n rengas `--ring` #D63E3F, 2 px painikkeen ulkopuolella (`:focus-visible`).
+- **Fokus:** näppäimistöllä valittaessa 2 px:n rengas `--brand-primary` #D63E3F, 2 px painikkeen ulkopuolella (`:focus-visible`).
 - **Mobiili:** kosketusalue vähintään 44 × 44 px. Painikkeen näkyvä koko pysyy samana.
 
 ## 1. Ensisijainen
@@ -28,10 +28,10 @@ Näkymän tai alueen päätoiminto. Yksi per alue.
 
 | | |
 |---|---|
-| Tausta | `--primary` #D63E3F |
-| Teksti | `--primary-foreground` #FFFFFF |
+| Tausta | `--brand-primary` #D63E3F |
+| Teksti | `--text-on-primary` #FFFFFF |
 | Reuna | ei |
-| Hover | tausta 90 % (`--primary-hover`) |
+| Hover | tausta 90 % (`--brand-primary-hover`) |
 
 ## 2. Toissijainen
 
@@ -39,10 +39,10 @@ Muut toiminnot ensisijaisen rinnalla.
 
 | | |
 |---|---|
-| Tausta | `--card` #FFFFFF |
-| Teksti | `--foreground` #32081C |
-| Reuna | 1 px `--border` #E8DFDE |
-| Hover | tausta `--accent` #FED6D2 |
+| Tausta | `--background-card` #FFFFFF |
+| Teksti | `--text-default` #32081C |
+| Reuna | 1 px `--border-default` #E8DFDE |
+| Hover | tausta `--background-accent` #FED6D2 |
 
 Muodot: teksti, teksti + ikoni, pelkkä ikoni (esim. jakopainikkeet ja sivutuksen nuolet).
 
@@ -52,10 +52,10 @@ Ei taustaa eikä reunaa. Väri valitaan **sävynä**, ei värinä.
 
 | Sävy | Teksti / ikoni | Hover | Käyttö |
 |---|---|---|---|
-| Oletus | `--foreground` #32081C | tausta `--accent` #FED6D2 | Peruuta, Muokkaa, Sulje, Takaisin |
-| Hillitty | `--muted-foreground` #665159 | tausta `--muted` #F6F0F0, teksti `--foreground` | Rivien ja listojen toistuvat aputoiminnot: Kopioi, Poista kenttä, Avaa profiili |
-| Vaarallinen | `--primary` #D63E3F | tausta `--accent` #FED6D2 | Pysyvä poisto, jota ei voi perua |
-| Tummalla pohjalla | #FFFFFF | tausta `--brand-dark-hover` #520A2A | Tumma yläpalkki, videosoitin |
+| Oletus | `--text-default` #32081C | tausta `--background-accent` #FED6D2 | Peruuta, Muokkaa, Sulje, Takaisin |
+| Hillitty | `--text-muted` #665159 | tausta `--background-muted` #F6F0F0, teksti `--text-default` | Rivien ja listojen toistuvat aputoiminnot: Kopioi, Poista kenttä, Avaa profiili |
+| Vaarallinen | `--brand-primary` #D63E3F | tausta `--background-accent` #FED6D2 | Pysyvä poisto, jota ei voi perua |
+| Tummalla pohjalla | #FFFFFF | tausta `--background-inverse-hover` #520A2A | Tumma yläpalkki, videosoitin |
 
 Muodot: teksti, teksti + ikoni, pelkkä ikoni.
 
@@ -74,8 +74,8 @@ Hyväksytty nykyisellään (19 käyttöä). Ei muutoksia.
 
 | Käyttö | Tausta | Teksti | Muoto |
 |---|---|---|---|
-| Videon esikatselukuva, joka toimii toistopainikkeena (videokirjasto) | `--brand-dark` #32081C (background.inverse) | #FFFFFF, 14 px / 400 | pyöristys 10 px |
-| Valittu suodatin, esim. *Kaikki aktiiviset*, *Kortit* | `--brand-dark` #32081C | `--brand-dark-foreground` #FCF3F2, 14 px / 400 | pilleri, sivutäyte 12 px |
+| Videon esikatselukuva, joka toimii toistopainikkeena (videokirjasto) | `--background-inverse` #32081C | #FFFFFF, 14 px / 400 | pyöristys 10 px |
+| Valittu suodatin, esim. *Kaikki aktiiviset*, *Kortit* | `--background-inverse` #32081C | `--text-on-dark` #FCF3F2, 14 px / 400 | pilleri, sivutäyte 12 px |
 
 ## 6. Pelkkä ikoni
 
@@ -85,7 +85,7 @@ Sävyt ovat samat kuin haamupainikkeessa, ja lisäksi yksi:
 
 | Sävy | Tausta | Ikoni | Hover |
 |---|---|---|---|
-| Kuvan päällä | #FFFFFF | `--foreground` #32081C | tausta `--accent` #FED6D2 |
+| Kuvan päällä | #FFFFFF | `--text-default` #32081C | tausta `--background-accent` #FED6D2 |
 
 Kuvan päällä -sävyä käytetään kuvien ja videoiden päällä, joiden sävy vaihtelee (esim. videokirjaston pikkukuvien sydämet ja valikot).
 
@@ -102,13 +102,13 @@ Kuvan päällä -sävyä käytetään kuvien ja videoiden päällä, joiden säv
 
 | | Läpinäkyvä | Täytetty |
 |---|---|---|
-| Tausta | ei | `--brand-dark-hover` #520A2A |
+| Tausta | ei | `--background-inverse-hover` #520A2A |
 | Ikoni | #FFFFFF | #FFFFFF |
 | Hover | tausta #520A2A | tausta #67303F |
 
-**Numeromerkki** (esim. ilmoitusten määrä): tausta `--primary` #D63E3F, teksti #FFFFFF 10 px / 600, korkeus 16 px, vähintään 16 px leveä, pilleri, painikkeen oikeassa yläkulmassa 4 px ulkopuolella.
+**Numeromerkki** (esim. ilmoitusten määrä): tausta `--brand-primary` #D63E3F, teksti #FFFFFF 10 px / 600, korkeus 16 px, vähintään 16 px leveä, pilleri, painikkeen oikeassa yläkulmassa 4 px ulkopuolella.
 
-**Valittu-tila** (päälle/pois-painikkeet, esim. suosikkisydän): ikoni täytetään ja väri vaihtuu `--primary` #D63E3F:ksi. Hillitty-sävyssä väri vaihtuu `--foreground`-väriksi. Tila luetaan `aria-pressed="true"`-attribuutista.
+**Valittu-tila** (päälle/pois-painikkeet, esim. suosikkisydän): ikoni täytetään ja väri vaihtuu `--brand-primary` #D63E3F:ksi. Hillitty-sävyssä väri vaihtuu `--text-default`-väriksi. Tila luetaan `aria-pressed="true"`-attribuutista.
 
 **Nimi:** jokaisella pelkällä ikonipainikkeella on toiminnon nimi `aria-label`-attribuuttina ja työkaluvihjeenä.
 
@@ -121,8 +121,8 @@ Viiden tähden arviointi. Tähdet ovat tiiviimpiä kuin muut ikonipainikkeet, ei
 | Tähti | 16 px | 20 px |
 | Väli | 2 px | 2 px |
 
-- **Ei valittu:** ääriviiva `--muted-foreground` 40 % peittävyydellä.
-- **Valittu:** täytetty `--primary` #D63E3F.
+- **Ei valittu:** ääriviiva `--text-muted` 40 % peittävyydellä.
+- **Valittu:** täytetty `--brand-primary` #D63E3F.
 - **Hover:** tähdet täyttyvät punaisina osoitettuun tähteen asti.
 - **Nimi:** jokaisella tähdellä oma nimi, esim. "3 tähteä".
 
@@ -137,9 +137,9 @@ Hyväksytty nykyisellään. Uuden kohteen lisäys listan loppuun (esim. *Lisää
 | | |
 |---|---|
 | Korkeus | 56 px |
-| Teksti | 14 px / 600, `--foreground` |
-| Tausta | `--card` #FFFFFF |
-| Reuna | 1 px katkoviiva `--border` #E8DFDE |
+| Teksti | 14 px / 600, `--text-default` |
+| Tausta | `--background-card` #FFFFFF |
+| Reuna | 1 px katkoviiva `--border-default` #E8DFDE |
 | Pyöristys | 8 px |
 
 ## 9. Valintakortti
@@ -148,9 +148,9 @@ Hyväksytty nykyisellään. Suurikokoinen valinta, jossa on otsikko ja kuvaus (e
 
 | | |
 |---|---|
-| Teksti | 14 px / 400, `--foreground` |
-| Tausta | `--card` #FFFFFF |
-| Reuna | 1 px `--border` #E8DFDE |
+| Teksti | 14 px / 400, `--text-default` |
+| Tausta | `--background-card` #FFFFFF |
+| Reuna | 1 px `--border-default` #E8DFDE |
 | Pyöristys | 12 px |
 | Sivutäyte | 20 px |
 

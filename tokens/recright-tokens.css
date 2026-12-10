@@ -1,57 +1,61 @@
 :root {
-  /* Recright Nova – design tokens. Nimet vastaavat repon (shadcn) muuttujia. */
-  --background: #FFFBFC;
-  --foreground: #32081C;
-  --card: #FFFFFF;
-  --card-foreground: #32081C;
-  --popover: #FFFFFF;
-  --popover-foreground: #32081C;
-  --primary: #D63E3F;
-  --primary-foreground: #FFFFFF;
-  --secondary: #F6F0F0;
-  --secondary-foreground: #32081C;
-  --muted: #F6F0F0;
-  --muted-foreground: #665159;
-  --accent: #FED6D2;
-  --accent-foreground: #32081C;
-  --destructive: #D63E3F;
-  --destructive-foreground: #FFFFFF;
-  --border: #E8DFDE;
-  --input: #D3C3C7;
-  --ring: #D63E3F;
-  --brand-dark: #32081C;
-  --brand-dark-hover: #520A2A;
-  --brand-dark-foreground: #FCF3F2;
-  --surface: #FFFBFC;
-  --display-ink: #67303F;
+  /* Recright Nova – design tokens. Nimet vastaavat kankaan tokeneita: ryhmä.nimi → --ryhmä-nimi (esim. brand.primary → --brand-primary). */
+
+  /* Tausta */
+  --background-page: #FFFBFC;
+  --background-card: #FFFFFF;
+  --background-muted: #F6F0F0;
+  --background-accent: #FED6D2;
+  --background-inverse: #32081C;
+  --background-inverse-hover: #520A2A;
+  --background-tooltip: #2B2326;
+  --background-attention: #32081C12;
+
+  /* Teksti */
+  --text-default: #32081C;
+  --text-heading: #67303F;
+  --text-muted: #665159;
   --text-subtle: #9A8F93;
   --text-disabled: #66515980;
-  --primary-hover: #D63E3FE6;
-  --success: #2E7D4F;
-  --success-subtle: #2E7D4F1F;
-  --success-border: #2E7D4F2E;
-  --warning: #D9730D;
+  --text-on-primary: #FFFFFF;
+  --text-on-dark: #FCF3F2;
+  --text-on-tooltip: #FFFFFF;
+
+  /* Reuna */
+  --border-default: #E8DFDE;
+  --border-strong: #D3C3C7;
+
+  /* Brändi */
+  --brand-primary: #D63E3F;
+  --brand-primary-hover: #D63E3FE6;
+
+  /* Tila */
+  --status-success: #2E7D4F;
+  --status-success-subtle: #2E7D4F1F;
+  --status-success-border: #2E7D4F2E;
+  --status-danger: #D63E3F;
+  --status-warning: #D9730D;
+
+  /* Vaiheet */
   --stage-new: #9A8F93;
   --stage-in-progress: #3B5BDB;
   --stage-in-progress-track: #C9D3F2;
   --stage-hired: #2E7D4F;
   --stage-rejected: #D63E3F;
   --stage-withdrawn: #D9730D;
-  --overlay: #14141473;
-  --tooltip: #2B2326;
-  --focus-ring: #9A8F93;
-  --tooltip-foreground: #FFFFFF;
-  --attention: #32081C12;
 
-  --font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Reckless", Georgia, serif;
+  /* Muut */
+  --overlay: #14141473;
+  --focus-ring: #9A8F93;
+
+  --font-family-body: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-family-display: "Reckless", Georgia, serif;
   --text-2xs: 11px; --text-2xs--line-height: 16px;
   --text-xs: 12px; --text-xs--line-height: 16px;
   --text-sm: 14px; --text-sm--line-height: 20px;
   --text-base: 16px; --text-base--line-height: 24px;
   --text-lg: 18px; --text-lg--line-height: 28px;
   --text-xl: 24px; --text-xl--line-height: 32px;
-  --radius: 8px;
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 8px;

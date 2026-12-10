@@ -2,7 +2,7 @@
 
 Säännöt on päätetty 9.12.2026 Claude Design -kankaalla ("Videohaastattelunäkymä – V3", artboard *Muut atomit – nykytila*). Viitetoteutus CSS:nä on tiedostossa `muut-atomit.css`. Se käyttää `tokens/recright-tokens.css`-tiedoston muuttujia.
 
-Ruuduissa esiintyvä vanha viini #3B061E on korvattu tokenilla `--foreground` #32081C.
+Ruuduissa esiintyvä vanha viini #3B061E on korvattu tokenilla `--text-default` #32081C.
 
 ## 1. Valintaruutu
 
@@ -12,9 +12,9 @@ Yksi valintaruutu.
 |---|---|
 | Koko | 16 × 16 px |
 | Pyöristys | 4 px (`--radius-sm`) |
-| Reuna | 1 px `--primary` #D63E3F |
-| Tausta | `--card` #FFFFFF |
-| Valittu | tausta `--primary` #D63E3F, ✓ 12 px `--primary-foreground` #FFFFFF |
+| Reuna | 1 px `--brand-primary` #D63E3F |
+| Tausta | `--background-card` #FFFFFF |
+| Valittu | tausta `--brand-primary` #D63E3F, ✓ 12 px `--text-on-primary` #FFFFFF |
 | Väli tekstiin | 8 px |
 | Varjo | ei |
 | Fokus | 2 px:n rengas `--focus-ring` neutral-500 #9A8F93, 2 px ruudun ulkopuolella (`:focus-visible`) |
@@ -35,7 +35,7 @@ Tila näkyy sekä nupin paikasta että taustan väristä. Ohjelmallinen tila (`a
 | Koko | 36 × 20 px, pilleri | 36 × 20 px, pilleri |
 | Nuppi | 16 px #FFFFFF, oikealla | 16 px #FFFFFF, vasemmalla |
 | Sisennys | 2 px | 2 px |
-| Tausta | `--brand-dark` #32081C | `--text-subtle` #9A8F93 |
+| Tausta | `--background-inverse` #32081C | `--text-subtle` #9A8F93 |
 | Tila | `aria-checked="true"` | `aria-checked="false"` |
 | Fokus | 2 px:n rengas `--focus-ring` neutral-500 #9A8F93, 2 px kytkimen ulkopuolella (`:focus-visible`) | sama |
 | Ei käytössä | peittävyys 50 %, kursori `not-allowed` | sama |
@@ -54,10 +54,10 @@ Lyhyt tila- tai tyyppimerkintä tekstin seassa. Neljä tyyliä. Yhteistä kaikil
 
 | Tyyli | Tausta | Teksti | Reuna | Käyttö |
 |---|---|---|---|---|
-| Neutraali | `--muted` #F6F0F0 | `--foreground` #32081C | ei | Tyyppi tai tieto: *20 min*, *Kutsuttu*, *Videohaastattelu* |
-| Huomio | `--attention` #32081C12 | `--foreground` #32081C | 1 px `--border` #E8DFDE | Puuttuva tieto: *Oma arvio puuttuu* |
-| Korostus | `--accent` #FED6D2 | `--foreground` #32081C | ei | *Kysy asiakkaalta* |
-| Uusi | `--primary` #D63E3F | `--primary-foreground` #FFFFFF | ei | Uutta sisältöä: *Uusia vastauksia*, *Kysymysehdotuksia* |
+| Neutraali | `--background-muted` #F6F0F0 | `--text-default` #32081C | ei | Tyyppi tai tieto: *20 min*, *Kutsuttu*, *Videohaastattelu* |
+| Huomio | `--background-attention` #32081C12 | `--text-default` #32081C | 1 px `--border-default` #E8DFDE | Puuttuva tieto: *Oma arvio puuttuu* |
+| Korostus | `--background-accent` #FED6D2 | `--text-default` #32081C | ei | *Kysy asiakkaalta* |
+| Uusi | `--brand-primary` #D63E3F | `--text-on-primary` #FFFFFF | ei | Uutta sisältöä: *Uusia vastauksia*, *Kysymysehdotuksia* |
 
 Videon päällä olevat merkit eivät ole tageja, ks. kohta 11.
 
@@ -68,8 +68,8 @@ Punainen pilleri luvulla, esimerkiksi ilmoituskellon päällä. Yksi koko.
 | | |
 |---|---|
 | Korkeus | 16 px, vähintään 16 px leveä |
-| Teksti | 10 px / 600, `--primary-foreground` #FFFFFF |
-| Tausta | `--primary` #D63E3F |
+| Teksti | 10 px / 600, `--text-on-primary` #FFFFFF |
+| Tausta | `--brand-primary` #D63E3F |
 | Sivutäyte | 4 px |
 | Paikka | painikkeen oikeassa yläkulmassa 4 px ulkopuolella (`painikkeet.md`, kohta 6) |
 
@@ -99,8 +99,8 @@ Yksi oma tumma vihje. Se korvaa selaimen oman vihjeen (`title`-määre), jonka u
 
 | | |
 |---|---|
-| Tausta | `--tooltip` #2B2326 |
-| Teksti | `--tooltip-foreground` #FFFFFF (text.on-tooltip), 12 px / 16 px, paino 500 |
+| Tausta | `--background-tooltip` #2B2326 |
+| Teksti | `--text-on-tooltip` #FFFFFF, 12 px / 16 px, paino 500 |
 | Sivutäyte | 10 px / 6 px |
 | Pyöristys | 6 px (`--radius-md`) |
 | Paikka | 6 px kohteen alapuolella |
@@ -114,9 +114,9 @@ Kolme tyyliä. Kaikissa alleviivaus on 2 px tekstin alapuolella (`text-underline
 
 | Tyyli | Teksti | Alleviivaus | Käyttö |
 |---|---|---|---|
-| Punainen | 14 px / 500, `--primary` #D63E3F | hoverissa | *Lue lisää*, myös leipätekstissä (*käyttöehdot*) |
-| Tumma | 12 tai 14 px tekstin koon mukaan, paino 500, `--foreground` #32081C | hoverissa; leipätekstin sisällä aina | *Muuta*, *Näytä koko yhteenveto*, *Organisaation henkilöt*, hakijan nimi listassa |
-| Harmaa | 14 px / 400, `--muted-foreground` #665159 | hoverissa | *Poista käytöstä* |
+| Punainen | 14 px / 500, `--brand-primary` #D63E3F | hoverissa | *Lue lisää*, myös leipätekstissä (*käyttöehdot*) |
+| Tumma | 12 tai 14 px tekstin koon mukaan, paino 500, `--text-default` #32081C | hoverissa; leipätekstin sisällä aina | *Muuta*, *Näytä koko yhteenveto*, *Organisaation henkilöt*, hakijan nimi listassa |
+| Harmaa | 14 px / 400, `--text-muted` #665159 | hoverissa | *Poista käytöstä* |
 
 Tumma linkki on samanvärinen kuin leipäteksti, joten tekstin sisällä se erottuu vain alleviivauksesta. Siksi se on siellä aina alleviivattu.
 
@@ -132,8 +132,8 @@ Nimikirjaimet ympyrässä. Yksi avatar, kaksi kokoa. Väri määräytyy pohjan m
 
 | Pohja | Tausta | Teksti |
 |---|---|---|
-| Vaalea | `--muted` #F6F0F0 | `--foreground` #32081C |
-| Tumma (esim. tumma yläpalkki) | `--accent` #FED6D2 | `--foreground` #32081C |
+| Vaalea | `--background-muted` #F6F0F0 | `--text-default` #32081C |
+| Tumma (esim. tumma yläpalkki) | `--background-accent` #FED6D2 | `--text-default` #32081C |
 
 - Kun nimi näkyy avatarin vieressä, avatar on koristeellinen (`aria-hidden="true"`).
 - Kun avatar on yksinään painikkeena, painikkeella on nimi, esim. `aria-label="Käyttäjävalikko"`.
@@ -143,9 +143,9 @@ Nimikirjaimet ympyrässä. Yksi avatar, kaksi kokoa. Väri määräytyy pohjan m
 
 | Tyyli | Arvo | Käyttö |
 |---|---|---|
-| Vaakaviiva | 1 px `--border` #E8DFDE | Osioiden ja listarivien väli, yleensä reunaviivana (`border-top` / `border-bottom`) |
-| Valikon erotin | 1 px `--border` #E8DFDE | Avautuvan valikon ryhmien väli (`kentat.md`, kohta 8) |
-| Pystyviiva | 1 × 18 px `--foreground` #32081C | Toisiinsa liittyvien toimintojen väli rivissä (esim. *Kopioi \| Jaa*) |
+| Vaakaviiva | 1 px `--border-default` #E8DFDE | Osioiden ja listarivien väli, yleensä reunaviivana (`border-top` / `border-bottom`) |
+| Valikon erotin | 1 px `--border-default` #E8DFDE | Avautuvan valikon ryhmien väli (`kentat.md`, kohta 8) |
+| Pystyviiva | 1 × 18 px `--text-default` #32081C | Toisiinsa liittyvien toimintojen väli rivissä (esim. *Kopioi \| Jaa*) |
 
 ## 11. Videon merkinnät
 
@@ -153,7 +153,7 @@ Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestä�
 
 | Merkki | Tausta | Teksti | Muoto | Paikka |
 |---|---|---|---|---|
-| Kysymys | #FFFFFF | 11 px / 600, `--foreground` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
+| Kysymys | #FFFFFF | 11 px / 600, `--text-default` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
 | Kesto | `--overlay` #14141473 | 11 px / 600, #FFFFFF | pyöristys 4 px (`--radius-sm`), sivutäyte 4 px | oikea alakulma, 6 px |
 
 ## Avoimet asiat

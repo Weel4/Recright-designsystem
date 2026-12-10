@@ -7,7 +7,7 @@ Recright Nova -käyttöliittymän design systemin perusteet. Arvot on koottu 48 
 | Tiedosto | Sisältö |
 |---|---|
 | `tokens/recright-tokens.json` | Kaikki tokenit W3C Design Tokens -muodossa (`$type`, `$value`, `$description`). |
-| `tokens/recright-tokens.css` | Samat arvot CSS-muuttujina. Nimet vastaavat shadcn/Tailwind-pohjan muuttujia (`--primary`, `--border`, `--muted-foreground` jne.). |
+| `tokens/recright-tokens.css` | Samat arvot CSS-muuttujina. Nimet vastaavat kankaan tokeneita yksi yhteen: `ryhmä.nimi` → `--ryhmä-nimi` (esim. `brand.primary` → `--brand-primary`, `text.on-dark` → `--text-on-dark`). |
 | `atoms/painikkeet.md` | Painikkeiden säännöt: koot, tyypit, haamupainikkeen ja ikonipainikkeen sävyt, valittu-tila, tähtiarvio. |
 | `atoms/painikkeet.css` | Painikkeiden viitetoteutus tokenien CSS-muuttujilla. |
 | `atoms/kentat.md` | Kenttien ja valikoiden säännöt: tekstikenttä, tekstialue, hakukenttä, valintalista, kenttäryhmä, avaajat, avautuva valikko ja paneeli. |
@@ -36,6 +36,16 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 - **Välit:** 4 px:n ruudukko, välisteppeinä 2, 6 ja 10 px.
 - **Varjot:** kaksi varjoa: modaali ja sivupaneeli (`--shadow-modal`) sekä avautuva valikko ja paneeli (`--shadow-popover`). Painikkeissa, kentissä ja korteissa ei ole varjoa.
 - **Vaiheiden värit:** Uusi harmaa, kesken sininen puolirengas, Palkattu vihreä, Hylätty punainen ja Vetäytynyt oranssi.
+
+## Valittu tila
+
+Valittu tila kertoo yhden kolmesta asiasta. Jokaisella on oma tokeninsa.
+
+| Mitä valinta kertoo | Token | Missä |
+|---|---|---|
+| **Sijainti:** missä olen. Ei vaadi toimintaa. | `--background-inverse` #32081C, teksti `--text-on-dark` #FCF3F2 | navigaatio, välilehdet, segmentoitu valinta, tummat painikkeet |
+| **Kohde:** mitä muokkaan. Tunnistettava nopeasti. | `--brand-primary` #D63E3F | valittu rivi listassa, esim. hakija jota muokataan |
+| **Arvo valikossa:** mikä vaihtoehto on valittuna tai osoittimen alla | `--background-accent` #FED6D2 | avautuvan valikon rivit |
 
 ## Avoimet asiat
 

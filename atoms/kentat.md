@@ -12,10 +12,10 @@ Kentillä on yksi koko, 36 px. Kentissä ei ole varjoa.
 | Teksti | 14 px / 400 (mobiilissa 16 px) |
 | Sivutäyte | 12 px |
 | Pyöristys | 6 px (`--radius-md`) |
-| Tausta | #FFFFFF (`--card`) |
-| Reuna | 1 px `--border` #E8DFDE |
-| Teksti | `--foreground` #32081C |
-| Paikkamerkki | `--muted-foreground` #665159 |
+| Tausta | #FFFFFF (`--background-card`) |
+| Reuna | 1 px `--border-default` #E8DFDE |
+| Teksti | `--text-default` #32081C |
+| Paikkamerkki | `--text-muted` #665159 |
 | Ikoni | 16 px oikealla |
 | Varjo | ei |
 
@@ -42,7 +42,7 @@ Kuten tekstikenttä, nuoli alas 16 px oikealla. Myös rivien sisällä (esim. *V
 
 ## 5. Kenttäryhmä
 
-Yksi kehys kuten tekstikenttä. Yksikkö tai lisäteksti kehyksen sisällä oikealla, väri `--muted-foreground` #665159 (esim. *7 päivää*).
+Yksi kehys kuten tekstikenttä. Yksikkö tai lisäteksti kehyksen sisällä oikealla, väri `--text-muted` #665159 (esim. *7 päivää*).
 
 ## 6. Alasvetovalikon avaaja
 
@@ -58,8 +58,8 @@ Haamupainike, sävy Hillitty, nuoli oikealla. Pieni tai suuri. Nuoli kääntyy y
 
 | | |
 |---|---|
-| Tausta | #FFFFFF (`--popover`) |
-| Reuna | 1 px `--border` #E8DFDE |
+| Tausta | #FFFFFF (`--background-card`) |
+| Reuna | 1 px `--border-default` #E8DFDE |
 | Pyöristys | 6 px |
 | Varjo | `--shadow-popover` |
 | Sisennys | 4 px (valikko) tai 16 px (paneeli, jossa otsikko tai valintaruudut) |
@@ -73,9 +73,9 @@ Haamupainike, sävy Hillitty, nuoli oikealla. Pieni tai suuri. Nuoli kääntyy y
 | Teksti | 14 px / 400 |
 | Ikoni | 16 px vasemmalla, väli 8 px |
 | Pyöristys | 4 px |
-| Hover ja fokus | tausta `--accent` #FED6D2, kaikissa riveissä |
+| Hover ja fokus | tausta `--background-accent` #FED6D2, kaikissa riveissä |
 | Valittu | ✓ 16 px vasemmalla |
-| Määrä | oikealla, `--muted-foreground` #665159 |
+| Määrä | oikealla, `--text-muted` #665159 |
 
 - **Ryhmäotsikko:** 12 px / 500, isoin kirjaimin, #665159.
 - **Erotin:** 1 px #E8DFDE.
