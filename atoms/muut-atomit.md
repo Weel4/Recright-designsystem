@@ -8,6 +8,8 @@ Ruuduissa esiintyvä vanha viini #3B061E on korvattu tokenilla `--text-default` 
 
 Yksi valintaruutu.
 
+**Käyttö:** valintaruudulla valitaan nolla, yksi tai useampi toisistaan riippumaton vaihtoehto. Yksittäinen ruutu on kyllä/ei-valinta (esim. ehtojen hyväksyntä). Valinta tulee voimaan, kun lomake tallennetaan; heti vaikuttava päälle/pois-valinta on kytkin (kohta 3). Jos vaihtoehdoista saa valita vain yhden, valintaruutua ei käytetä.
+
 | | |
 |---|---|
 | Koko | 16 × 16 px |
@@ -19,8 +21,10 @@ Yksi valintaruutu.
 | Varjo | ei |
 | Fokus | 2 px:n rengas `--focus-ring` neutral-500 #9A8F93, 2 px ruudun ulkopuolella (`:focus-visible`) |
 | Ei käytössä | peittävyys 50 %, kursori `not-allowed` |
+| Osittain valittu | tausta `--brand-primary` #D63E3F, valkoinen viiva 12 px `--text-on-primary`, `indeterminate` / `aria-checked="mixed"` (esim. *Valitse kaikki*, kun osa riveistä on valittu) |
+| Virhe | virheteksti 12 px / 16 px ja alert-circle 12 px `--status-danger` #D63E3F ruudun alla, väli 4 px, ruudulla `aria-invalid="true"`, virheteksti liitetään `aria-describedby`-määreellä. Kuten kentät (`kentat.md`, Virhe; CSS `.field__error`). |
 
-Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`.
+Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`. Koko rivi (ruutu ja teksti) on klikattava, joten kohde on vähintään 24 px korkea (WCAG 2.5.8), mobiilissa 44 px.
 
 ## 2. Valintanappi
 
