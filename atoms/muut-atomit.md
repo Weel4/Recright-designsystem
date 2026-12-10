@@ -28,7 +28,7 @@ Yksi valintaruutu.
 | Koko | 16 × 16 px |
 | Pyöristys | 4 px (`--radius-sm`) |
 | Reuna | 1 px `--brand-primary` #D63E3F |
-| Tausta | `--background-card` #FFFFFF |
+| Tausta | `--background-page` #FFFFFF |
 | Valittu | tausta `--brand-primary` #D63E3F, ✓ 12 px `--text-on-primary` #FFFFFF |
 | Väli tekstiin | 8 px |
 | Varjo | ei |
@@ -45,7 +45,7 @@ Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`. 
 
 | | |
 |---|---|
-| Kehys | pilleri (`--radius-full`), reuna 1 px `--border-default` #E8DFDE, tausta `--background-card` #FFFFFF, sisennys 4 px, väli 4 px |
+| Kehys | pilleri (`--radius-full`), reuna 1 px `--border-default` #E8DFDE, tausta `--background-page` #FFFFFF, sisennys 4 px, väli 4 px |
 | Vaihtoehto | korkeus 32 px, sivutäyte 12 px, 14 px / 600, pilleri |
 | Ikoni | valinnainen, 16 px vasemmalla, väli 6 px |
 | Määrä | tekstin perässä samalla värillä (esim. *Suosikit 3*) |
@@ -209,7 +209,7 @@ Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestä�
 
 | Merkki | Tausta | Teksti | Muoto | Paikka |
 |---|---|---|---|---|
-| Kysymys | `--background-card` #FFFFFF | 11 px / 600, `--text-default` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
+| Kysymys | `--background-page` #FFFFFF | 11 px / 600, `--text-default` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
 | Kesto | `--overlay` #14141473 | 11 px / 600, #FFFFFF | pyöristys 4 px (`--radius-sm`), sivutäyte 4 px | oikea alakulma, 6 px |
 
 **Videon esikatselukuva** (siirretty painikkeista 10.12.2026): kuva toimii toistopainikkeena, esim. videokirjastossa.

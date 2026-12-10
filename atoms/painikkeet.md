@@ -53,7 +53,7 @@ Muut toiminnot ensisijaisen rinnalla.
 
 | | |
 |---|---|
-| Tausta | `--background-card` #FFFFFF |
+| Tausta | `--background-page` #FFFFFF |
 | Teksti | `--text-default` #32081C |
 | Reuna | 1 px `--border-default` #E8DFDE |
 | Hover | tausta `--background-accent` #FED6D2 |
@@ -154,7 +154,7 @@ Hyväksytty nykyisellään. Uuden kohteen lisäys listan loppuun (esim. *Lisää
 |---|---|
 | Korkeus | 56 px |
 | Teksti | 14 px / 600, `--text-default` |
-| Tausta | `--background-card` #FFFFFF |
+| Tausta | `--background-page` #FFFFFF |
 | Reuna | 1 px katkoviiva `--border-default` #E8DFDE |
 | Pyöristys | 8 px (`--radius-lg`) |
 | Hover | tausta `--background-muted` #F6F0F0 |
@@ -174,7 +174,7 @@ Hyväksytty nykyisellään. Suurikokoinen valinta, jossa on otsikko ja kuvaus (e
 | Otsikko | 16 px / 600 (`--text-base`), `--text-default` |
 | Kuvaus | 14 px / 400 (`--text-sm`), `--text-muted` |
 | Ikoni | 40 × 40 px pyöreä pohja `--background-muted`, ikonin ja tekstin väli 12 px, otsikon ja kuvauksen väli 4 px |
-| Tausta | `--background-card` #FFFFFF; ikonin pohja `--background-muted` |
+| Tausta | `--background-page` #FFFFFF; ikonin pohja `--background-muted` |
 | Reuna | 1 px `--border-default` #E8DFDE |
 | Pyöristys | 12 px (`--radius-xl`) |
 | Hover | tausta `--background-muted` #F6F0F0 |

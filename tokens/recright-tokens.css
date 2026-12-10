@@ -2,8 +2,8 @@
   /* Recright Nova – design tokens. Nimet vastaavat kankaan tokeneita: ryhmä.nimi → --ryhmä-nimi (esim. brand.primary → --brand-primary). */
 
   /* Tausta */
-  --background-page: #FFFBFC;
-  --background-card: #FFFFFF;
+  --background-page: #FFFFFF;
+  --background-card: #FFFBFC;
   --background-muted: #F6F0F0;
   --background-accent: #FED6D2;
   --background-inverse: #32081C;

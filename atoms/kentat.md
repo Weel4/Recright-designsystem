@@ -12,7 +12,7 @@ Kentillä on yksi koko, 36 px. Kentissä ei ole varjoa.
 | Teksti | 14 px / 400 |
 | Sivutäyte | 12 px |
 | Pyöristys | 6 px (`--radius-md`) |
-| Tausta | #FFFFFF (`--background-card`) |
+| Tausta | #FFFFFF (`--background-page`) |
 | Reuna | 1 px `--border-default` #E8DFDE |
 | Teksti | `--text-default` #32081C |
 | Paikkamerkki | `--text-muted` #665159 |
@@ -71,7 +71,7 @@ Haamupainike, sävy Hillitty, pieni tai suuri (`painikkeet.md`, kohta 3). Pelkk�
 
 | | |
 |---|---|
-| Tausta | #FFFFFF (`--background-card`) |
+| Tausta | #FFFFFF (`--background-page`) |
 | Reuna | 1 px `--border-default` #E8DFDE |
 | Pyöristys | 6 px |
 | Varjo | `--shadow-popover` |

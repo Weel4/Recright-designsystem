@@ -44,7 +44,7 @@
       "neutral-25": {
         "$type": "color",
         "$value": "#FFFBFC",
-        "$description": "Sivun tausta"
+        "$description": "Korttien tausta"
       },
       "neutral-100": {
         "$type": "color",
@@ -96,13 +96,13 @@
       "background": {
         "page": {
           "$type": "color",
-          "$value": "{color.primitive.neutral-25}",
-          "$description": "Sivun tausta"
+          "$value": "{color.primitive.white}",
+          "$description": "Sivun tausta sekä kenttien, painikkeiden ja muiden kontrollien tausta"
         },
         "card": {
           "$type": "color",
-          "$value": "{color.primitive.white}",
-          "$description": "Kortit, paneelit, modaalit, valikot"
+          "$value": "{color.primitive.neutral-25}",
+          "$description": "Kortit, paneelit, modaalit"
         },
         "muted": {
           "$type": "color",
