@@ -9,7 +9,7 @@ Kentillä on yksi koko, 36 px. Kentissä ei ole varjoa.
 | | |
 |---|---|
 | Korkeus | 36 px |
-| Teksti | 14 px / 400 (mobiilissa 16 px) |
+| Teksti | 14 px / 400 |
 | Sivutäyte | 12 px |
 | Pyöristys | 6 px (`--radius-md`) |
 | Tausta | #FFFFFF (`--background-card`) |
@@ -18,27 +18,33 @@ Kentillä on yksi koko, 36 px. Kentissä ei ole varjoa.
 | Paikkamerkki | `--text-muted` #665159 |
 | Ikoni | 16 px oikealla |
 | Varjo | ei |
+| Mobiili (kosketusnäyttö) | korkeus 44 px, teksti 16 px / 24 px |
 
 - **Otsikko:** 14 px / 500, #32081C, normaali kirjoitusasu (iso alkukirjain). Kentän yläpuolella aina näkyvissä, väli 4 px. Isoin kirjaimin kirjoitettua tyyliä ei käytetä kenttien otsikoissa. Paikkamerkki ei korvaa otsikkoa. Koskee kaikkia lomakkeita, myös hakijan julkista lomaketta.
-- **Fokus:** näppäimistöllä valittaessa 2 px:n rengas neutral-500 #9A8F93, 2 px kentän ulkopuolella (`:focus-visible`).
-- **Virhe:** reuna #D63E3F ja kentän alla virheteksti 12 px #D63E3F ikonin kanssa.
-- **Ei käytössä:** peittävyys 50 %.
+- **Ohjeteksti:** kentän alla, 12 px / 16 px `--text-muted` #665159, väli 4 px, liitetään kenttään `aria-describedby`-attribuutilla. Virheen aikana virheteksti näkyy ohjetekstin paikalla.
+- **Hover:** reuna `--border-strong` #D3C3C7.
+- **Fokus:** näppäimistöllä valittaessa 2 px:n rengas `--focus-ring` #9A8F93, 2 px kentän ulkopuolella (`:focus-visible`).
+- **Virhe:** reuna `--status-danger` #D63E3F ja kentän alla virheteksti 12 px / 16 px `--status-danger`, ikoni alert-circle 12 px vasemmalla. Kentällä `aria-invalid="true"`.
+- **Ei käytössä:** peittävyys 50 %, `disabled`-attribuutti.
+- **Vain luku:** tausta `--background-muted` #F6F0F0, reuna ja teksti ennallaan, ei himmennystä, `readonly`-attribuutti. Arvon voi valita ja kopioida.
 
 ## 1. Tekstikenttä
 
-Yhteisten sääntöjen mukainen. Tilat: oletus, paikkamerkki, fokus, virhe, ei käytössä. Päivämäärä- ja kellonaikakenttä ovat tekstikenttiä, joissa on ikoni oikealla.
+Yhteisten sääntöjen mukainen. Tilat: oletus, paikkamerkki, hover, fokus, virhe, ei käytössä, vain luku. Lisäksi ohjeteksti ja mobiilikoko. Päivämäärä- ja kellonaikakenttä ovat tekstikenttiä, joissa on ikoni oikealla.
 
 ## 2. Tekstialue
 
-Kuten tekstikenttä. Vähimmäiskorkeus 64 px, sivutäyte 8 px / 12 px. Laajennuskahva aina oikeassa alakulmassa.
+Kuten tekstikenttä, myös kaikki tilat, ohjeteksti ja mobiili. Vähimmäiskorkeus 64 px, sivutäyte 8 px / 12 px. Laajennuskahva aina oikeassa alakulmassa.
 
 ## 3. Hakukenttä
 
-Pilleri (`--radius-full`). Ainoa pyöreä kenttä, siitä haun tunnistaa. Korkeus 36 px, hakuikoni 16 px vasemmalla, väli 8 px, sivutäyte 12 px. Muuten kuten tekstikenttä. Ei varjoa.
+Pilleri (`--radius-full`). Ainoa pyöreä kenttä, siitä haun tunnistaa. Korkeus 36 px (mobiilissa 44 px), hakuikoni 16 px vasemmalla, väli 8 px, sivutäyte 12 px. Muuten kuten tekstikenttä. Ei varjoa.
+
+**Tyhjennysnappi:** kun kentässä on tekstiä, oikealla × 16 px `--text-muted`, kosketusalue 24 × 24 px (mobiilissa 44 × 44 px), hover `--text-default`, `aria-label="Tyhjennä haku"`. Esc tyhjentää myös. Tyhjennyksen jälkeen fokus palaa kenttään.
 
 ## 4. Valintalista
 
-Kuten tekstikenttä, nuoli alas 16 px oikealla. Myös rivien sisällä (esim. *Vastausaika enintään*, *Hakijan vaihe*) sama 36 px ja pyöristys 6 px.
+Kuten tekstikenttä, myös kaikki tilat (virhe, ei käytössä, vain luku), ohjeteksti ja mobiili. Nuoli alas 16 px oikealla. Myös rivien sisällä (esim. *Vastausaika enintään*, *Hakijan vaihe*) sama 36 px ja pyöristys 6 px.
 
 ## 5. Kenttäryhmä
 
@@ -68,7 +74,7 @@ Haamupainike, sävy Hillitty, pieni tai suuri (`painikkeet.md`, kohta 3). Pelkk�
 
 | | |
 |---|---|
-| Korkeus | 32 px |
+| Korkeus | 32 px (mobiilissa 44 px) |
 | Sivutäyte | 8 px |
 | Teksti | 14 px / 400 |
 | Ikoni | 16 px vasemmalla, väli 8 px |
