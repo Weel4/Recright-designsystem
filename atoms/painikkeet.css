@@ -80,6 +80,9 @@
 .btn[aria-pressed="true"] { color: var(--brand-primary); }
 .btn[aria-pressed="true"] svg { fill: currentColor; }
 .btn--ghost.btn--muted[aria-pressed="true"] { color: var(--text-default); }
+.btn--secondary[aria-pressed="true"] { background-color: var(--background-inverse); border-color: var(--background-inverse); color: var(--text-on-primary); }
+.btn--secondary[aria-pressed="true"] svg { fill: none; }
+.btn--secondary[aria-pressed="true"]:hover:not(:disabled) { background-color: var(--background-inverse-hover); border-color: var(--background-inverse-hover); }
 
 /* Tähtiarvio */
 .rating { display: inline-flex; align-items: center; gap: var(--space-0-5); }

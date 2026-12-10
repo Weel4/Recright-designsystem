@@ -82,13 +82,14 @@ Ei omaa painiketyyppiä, koska se teki saman työn kuin toissijainen. Aiemmat k�
 
 ## 5. Tumma
 
-Hyväksytty nykyisellään (5 käyttöä). Tumma on vain valitun suodattimen tila. Videon esikatselukuva on siirretty kohtaan `muut-atomit.md`, kohta 11.
+Hyväksytty nykyisellään (7 käyttöä). Tumma on valitun tilan väri: valittu suodatin tai päälle painettu painike. Videon esikatselukuva on siirretty kohtaan `muut-atomit.md`, kohta 11.
 
-*Valitse kirjastosta* ei ole tumma painike: se on toissijainen, pieni (kohta 2), kuten muutkin kysymyksen lisäyspainikkeet sen rinnalla.
+*Valitse kirjastosta* on toissijainen, pieni painike (kohta 2), joka avaa ja sulkee kirjaston. Kun kirjasto on auki, painike on tumma ja sillä on `aria-pressed="true"`. Uusi klikkaus sulkee kirjaston ja palauttaa nauhoituksen.
 
 | Käyttö | Tausta | Teksti | Muoto |
 |---|---|---|---|
 | Valittu suodatin, esim. *Kaikki aktiiviset*, *Kortit* | `--background-inverse` #32081C | `--text-on-primary` #FFFFFF, 14 px / 400 | pilleri, sivutäyte 12 px |
+| Päälle painettu toissijainen, esim. *Valitse kirjastosta* (`aria-pressed="true"`) | `--background-inverse` #32081C, reuna sama; hover `--background-inverse-hover` #520A2A | `--text-on-primary` #FFFFFF, 12 px / 600 | toissijainen, pieni |
 
 ## 6. Pelkkä ikoni
 
