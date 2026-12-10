@@ -128,6 +128,11 @@
           "$type": "color",
           "$value": "{color.primitive.charcoal}",
           "$description": "Työkaluvihjeen tausta"
+        },
+        "attention": {
+          "$type": "color",
+          "$value": "#32081C12",
+          "$description": "Huomio-tagin tausta: puuttuva tieto (wine-900 7 %)"
         }
       },
       "text": {
@@ -165,6 +170,11 @@
           "$type": "color",
           "$value": "{color.primitive.pink-50}",
           "$description": "Teksti ja ikonit tummalla pohjalla"
+        },
+        "on-tooltip": {
+          "$type": "color",
+          "$value": "{color.primitive.white}",
+          "$description": "Työkaluvihjeen teksti"
         }
       },
       "border": {

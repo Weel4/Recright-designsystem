@@ -23,7 +23,7 @@
 /* 4. Tagit */
 .tag { display: inline-flex; align-items: center; box-sizing: border-box; padding: var(--space-0-5) var(--space-2); border-radius: var(--radius-full); font-family: var(--font-sans); font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; white-space: nowrap; }
 .tag--neutral { background-color: var(--muted); color: var(--foreground); }
-.tag--attention { background-color: color-mix(in srgb, var(--foreground) 7%, transparent); color: var(--foreground); border: 1px solid var(--border); }
+.tag--attention { background-color: var(--attention); color: var(--foreground); border: 1px solid var(--border); }
 .tag--accent { background-color: var(--accent); color: var(--foreground); }
 .tag--new { padding: var(--space-0-5) var(--space-2-5); background-color: var(--primary); color: var(--primary-foreground); }
 

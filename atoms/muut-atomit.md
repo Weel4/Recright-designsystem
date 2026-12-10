@@ -55,7 +55,7 @@ Lyhyt tila- tai tyyppimerkintä tekstin seassa. Neljä tyyliä. Yhteistä kaikil
 | Tyyli | Tausta | Teksti | Reuna | Käyttö |
 |---|---|---|---|---|
 | Neutraali | `--muted` #F6F0F0 | `--foreground` #32081C | ei | Tyyppi tai tieto: *20 min*, *Kutsuttu*, *Videohaastattelu* |
-| Huomio | `--foreground` 7 % | `--foreground` #32081C | 1 px `--border` #E8DFDE | Puuttuva tieto: *Oma arvio puuttuu* |
+| Huomio | `--attention` #32081C12 | `--foreground` #32081C | 1 px `--border` #E8DFDE | Puuttuva tieto: *Oma arvio puuttuu* |
 | Korostus | `--accent` #FED6D2 | `--foreground` #32081C | ei | *Kysy asiakkaalta* |
 | Uusi | `--primary` #D63E3F | `--primary-foreground` #FFFFFF | ei | Uutta sisältöä: *Uusia vastauksia*, *Kysymysehdotuksia* |
 
@@ -100,7 +100,7 @@ Yksi oma tumma vihje. Se korvaa selaimen oman vihjeen (`title`-määre), jonka u
 | | |
 |---|---|
 | Tausta | `--tooltip` #2B2326 |
-| Teksti | `--tooltip-foreground` #FFFFFF, 12 px / 16 px, paino 500 |
+| Teksti | `--tooltip-foreground` #FFFFFF (text.on-tooltip), 12 px / 16 px, paino 500 |
 | Sivutäyte | 10 px / 6 px |
 | Pyöristys | 6 px (`--radius-md`) |
 | Paikka | 6 px kohteen alapuolella |
