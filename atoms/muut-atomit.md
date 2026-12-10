@@ -179,7 +179,7 @@ Tumma linkki on samanvärinen kuin leipäteksti, joten tekstin sisällä se erot
 
 ## 9. Avatar
 
-Nimikirjaimet ympyrässä. Yksi avatar, kaksi kokoa. Väri määräytyy pohjan mukaan, ei henkilön roolin. Nimikirjaimet ovat leipätekstin fontilla.
+Nimikirjaimet ympyrässä. Yksi avatar, kaksi kokoa. Väri määräytyy pohjan mukaan, ei henkilön roolin. Nimikirjaimet ovat leipätekstin fontilla: kaksi isoa kirjainta, etunimen ja sukunimen ensimmäiset (esim. *Anni Virtanen* → AV).
 
 | | Pieni | Suuri |
 |---|---|---|
@@ -202,7 +202,6 @@ Nimikirjaimet ympyrässä. Yksi avatar, kaksi kokoa. Väri määräytyy pohjan m
 |---|---|---|
 | Vaakaviiva | 1 px `--border-default` #E8DFDE | Osioiden ja listarivien väli, yleensä reunaviivana (`border-top` / `border-bottom`) |
 | Valikon erotin | 1 px `--border-default` #E8DFDE | Avautuvan valikon ryhmien väli (`kentat.md`, kohta 8) |
-| Pystyviiva | 1 × 18 px `--text-default` #32081C | Toisiinsa liittyvien toimintojen väli rivissä (esim. *Kopioi \| Jaa*) |
 
 ## 11. Videon merkinnät
 
