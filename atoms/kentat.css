@@ -2,7 +2,7 @@
    Avaajat (6, 7) käyttävät painikkeiden luokkia tiedostosta painikkeet.css.
    Käyttö: <label class="field"><span class="field__label">Haastattelun nimi</span><input class="input"></label> */
 
-.field, .input, .textarea, .search, .select, .input-group { --field-ring: var(--text-subtle); /* neutral-500 #9A8F93 */ }
+.field, .input, .textarea, .search, .select, .input-group { --field-ring: var(--focus-ring); /* neutral-500 #9A8F93 */ }
 
 /* Otsikko ja virheteksti */
 .field { display: flex; flex-direction: column; gap: var(--space-1); font-family: var(--font-sans); }

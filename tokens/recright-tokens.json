@@ -183,7 +183,7 @@
         "primary": {
           "$type": "color",
           "$value": "{color.primitive.red-500}",
-          "$description": "Pääpainike, valittu tila, fokusrengas"
+          "$description": "Pääpainike, valittu tila"
         },
         "primary-hover": {
           "$type": "color",
@@ -254,6 +254,13 @@
         "$type": "color",
         "$value": "#14141473",
         "$description": "Modaalin taustahuntu (45 %)"
+      },
+      "focus": {
+        "ring": {
+          "$type": "color",
+          "$value": "{color.primitive.neutral-500}",
+          "$description": "Fokusrengas 2 px, 2 px elementin ulkopuolella. Ei punainen: punainen on virhe."
+        }
       }
     }
   },
