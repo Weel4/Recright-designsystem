@@ -62,6 +62,9 @@
 .link--muted { color: var(--text-muted); font-weight: 400; }
 .link--sm { font-size: var(--text-xs); line-height: var(--text-xs--line-height); }
 .link--lg { font-size: var(--text-sm); line-height: var(--text-sm--line-height); }
+/* Ulkoinen linkki: ikoni 14 px tekstin perässä */
+.link--external { display: inline-flex; align-items: center; gap: var(--space-1); }
+.link--external svg { width: 14px; height: 14px; flex-shrink: 0; }
 /* Leipätekstin sisällä tumma linkki on aina alleviivattu */
 p .link--dark, li .link--dark { text-decoration: underline; }
 

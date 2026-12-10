@@ -163,15 +163,18 @@ Yksi oma tumma vihje. Se korvaa selaimen oman vihjeen (`title`-määre), jonka u
 
 ## 8. Linkki
 
-Kolme tyyliä. Kaikissa alleviivaus on 2 px tekstin alapuolella (`text-underline-offset: 2px`). Fokus kaikissa: 2 px:n rengas `--focus-ring` neutral-500 #9A8F93, 2 px linkin ulkopuolella, pyöristys 4 px (`:focus-visible`).
+Kolme tyyliä. Kaikissa alleviivaus on 2 px tekstin alapuolella (`text-underline-offset: 2px`). Fokus Perusteiden mukaan (README), pyöristys 4 px.
 
-| Tyyli | Teksti | Alleviivaus | Käyttö |
-|---|---|---|---|
-| Punainen | 14 px / 500, `--brand-primary` #D63E3F | hoverissa | *Lue lisää*, myös leipätekstissä (*käyttöehdot*) |
-| Tumma | 12 tai 14 px tekstin koon mukaan, paino 500, `--text-default` #32081C | hoverissa; leipätekstin sisällä aina | *Muuta*, *Näytä koko yhteenveto*, *Organisaation henkilöt*, hakijan nimi listassa |
-| Harmaa | 14 px / 400, `--text-muted` #665159 | hoverissa | *Poista käytöstä* |
+| Tyyli | Teksti | Alleviivaus | Milloin | Esimerkit |
+|---|---|---|---|---|
+| Punainen | 14 px / 500, `--brand-primary` #D63E3F | hoverissa | Siirtymä toiselle sivulle tai lisätietoon tekstissä | *Lue lisää*, myös leipätekstissä (*käyttöehdot*) |
+| Tumma | 12 tai 14 px tekstin koon mukaan, paino 500, `--text-default` #32081C | hoverissa; leipätekstin sisällä aina | Siirtymä kohteeseen sisällön sisällä | *Näytä koko yhteenveto*, *Organisaation henkilöt*, hakijan nimi listassa, *Muuta* |
+| Harmaa | 14 px / 400, `--text-muted` #665159 | hoverissa | Toissijainen toiminto, joka ei saa vetää huomiota | *Poista käytöstä* |
 
 Tumma linkki on samanvärinen kuin leipäteksti, joten tekstin sisällä se erottuu vain alleviivauksesta. Siksi se on siellä aina alleviivattu.
+
+- **Visited:** ei visited-tilaa, koska kyse on sovelluksesta eikä sisältösivustosta.
+- **Ulkoinen linkki:** avautuu uuteen välilehteen (`target="_blank" rel="noopener"`). Tekstin perään external-link-ikoni 14 px (`aria-hidden`), ja ruudunlukijalle maininta *avautuu uuteen välilehteen* (esim. piilotettu teksti linkin sisällä).
 
 ## 9. Avatar
 
