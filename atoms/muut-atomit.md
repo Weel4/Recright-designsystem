@@ -156,6 +156,16 @@ Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestä�
 | Kysymys | #FFFFFF | 11 px / 600, `--text-default` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
 | Kesto | `--overlay` #14141473 | 11 px / 600, #FFFFFF | pyöristys 4 px (`--radius-sm`), sivutäyte 4 px | oikea alakulma, 6 px |
 
+**Videon esikatselukuva** (siirretty painikkeista 10.12.2026): kuva toimii toistopainikkeena, esim. videokirjastossa.
+
+| | |
+|---|---|
+| Muoto | 16:9, säiliön levyinen, pyöristys 12 px (`--radius-xl`) |
+| Tausta | `--background-inverse` #32081C |
+| Toistoikoni | 44 px:n rengas, 2 px `--text-on-primary` #FFFFFF, keskellä |
+| Merkinnät | Kysymys ja Kesto kuten yllä |
+| Nimi | `aria-label`, esim. "Toista video: Esittely" |
+
 ## Avoimet asiat
 
 Ei avoimia asioita.

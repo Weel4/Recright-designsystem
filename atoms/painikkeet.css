@@ -37,7 +37,6 @@
 .btn--sm svg { width: 14px; height: 14px; }
 .btn--lg { height: 36px; padding: 0 var(--space-4); font-size: var(--text-sm); line-height: var(--text-sm--line-height); }
 .btn--lg svg { width: 16px; height: 16px; }
-.btn--block { display: flex; width: 100%; }
 
 /* Pelkkä ikoni */
 .btn--icon { padding: 0; }

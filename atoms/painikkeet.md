@@ -19,7 +19,7 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 - **Koko:** suuri (36 px) näkymän, modaalin ja paneelin päätoiminnoille, kun painike on alueen tärkein toiminto ja ympärillä on tilaa (esim. sivun otsikkorivi, modaalin alareuna, lomakkeen lähetys). Pieni (32 px) tiiviissä paikoissa: kortit, listarivit, taulukot, työkalupalkit, suodatinrivit ja alapalkit. Saman ryhmän painikkeet ovat aina samaa kokoa.
 - **Järjestys:** päätoiminto (esim. *Tallenna*) on oikealla, *Peruuta* sen vasemmalla puolella.
 - **Ikonin paikka:** vasemmalla. Poikkeukset: eteenpäin vievä nuoli oikealla (*Seuraava →*), taaksepäin vievä nuoli vasemmalla (*← Edellinen*).
-- **Leveys:** sisällön mukainen tai koko leveys (esim. *Nauhoita uudelleen*).
+- **Leveys:** sisällön mukainen. Ei koko levyisiä painikkeita. Poikkeus: Lisää-painike (kohta 8).
 
 ### Tilat
 
@@ -76,17 +76,16 @@ Muodot: teksti, teksti + ikoni, pelkkä ikoni.
 Ei omaa painiketyyppiä, koska se teki saman työn kuin toissijainen. Aiemmat käytöt:
 
 - Asetukset-sivun otsikkorivit → toissijainen, pieni
-- *Nauhoita uudelleen* → toissijainen, suuri, koko leveys
-- *Poista otos* → haamu, Vaarallinen, suuri, koko leveys
+- *Nauhoita uudelleen* → toissijainen, suuri
+- *Poista otos* → haamu, Vaarallinen, suuri
 - Jakopainikkeet → toissijainen, pelkkä ikoni, suuri
 
 ## 5. Tumma
 
-Hyväksytty nykyisellään (19 käyttöä). Ei muutoksia.
+Hyväksytty nykyisellään (7 käyttöä). Videon esikatselukuva on siirretty kohtaan `muut-atomit.md`, kohta 11.
 
 | Käyttö | Tausta | Teksti | Muoto |
 |---|---|---|---|
-| Videon esikatselukuva, joka toimii toistopainikkeena (videokirjasto) | `--background-inverse` #32081C | #FFFFFF, 14 px / 400 | pyöristys 12 px (`--radius-xl`) |
 | Valittu suodatin, esim. *Kaikki aktiiviset*, *Kortit* | `--background-inverse` #32081C | `--text-on-primary` #FFFFFF, 14 px / 400 | pilleri, sivutäyte 12 px |
 
 ## 6. Pelkkä ikoni
