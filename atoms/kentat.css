@@ -12,6 +12,7 @@
 .field__error svg { width: 12px; height: 12px; flex-shrink: 0; }
 /* Ohjeteksti: <span class="field__help" id="…">, kenttään aria-describedby. Virheen aikana näytetään virheteksti ohjetekstin paikalla. */
 .field__help { font-size: var(--text-xs); line-height: var(--text-xs--line-height); color: var(--text-muted); }
+.field__help:empty { display: none; } /* Ohjetekstiä ei ole määritelty: ei tyhjää tilaa */
 
 /* 1. Tekstikenttä – yhteinen kehys */
 .input, .textarea, .search, .select, .input-group {

@@ -22,7 +22,7 @@ Kentillä on yksi koko, 36 px. Kentissä ei ole varjoa.
 
 - **Otsikko:** 14 px / 500, #32081C, normaali kirjoitusasu (iso alkukirjain). Kentän yläpuolella aina näkyvissä, väli 4 px. Isoin kirjaimin kirjoitettua tyyliä ei käytetä kenttien otsikoissa. Paikkamerkki ei korvaa otsikkoa. Koskee kaikkia lomakkeita, myös hakijan julkista lomaketta.
 - **Pakollinen:** punainen tähti (*) otsikon perässä, `--status-danger` #D63E3F, 14 px / 500, väli 2 px. Tähdellä on `aria-hidden="true"`, ja kentässä on `required`-attribuutti, joten ruudunlukija kertoo kentän olevan pakollinen. Lomakkeen alussa kerrotaan kerran: *Tähdellä (\*) merkityt kentät ovat pakollisia.*
-- **Ohjeteksti:** kentän alla, 12 px / 16 px `--text-muted` #665159, väli 4 px, liitetään kenttään `aria-describedby`-attribuutilla. Virheen aikana virheteksti näkyy ohjetekstin paikalla.
+- **Ohjeteksti:** osa oletusta. Kentän alla, 12 px / 16 px `--text-muted` #665159, väli 4 px, liitetään kenttään `aria-describedby`-attribuutilla. Jos ohjetekstiä ei ole määritelty, se piilotetaan eikä sille jätetä tyhjää tilaa. Virheen aikana virheteksti näkyy ohjetekstin paikalla. Koskee kaikkia kenttiä, joilla on otsikko (kohdat 1, 2, 4, 5 ja 9). Hakukentällä ei ole ohjetekstiä.
 - **Hover:** reuna `--border-strong` #D3C3C7.
 - **Fokus:** näppäimistöllä valittaessa 2 px:n rengas `--focus-ring` #9A8F93, 2 px kentän ulkopuolella (`:focus-visible`).
 - **Virhe:** reuna `--status-danger` #D63E3F ja kentän alla virheteksti 12 px / 16 px `--status-danger`, ikoni alert-circle 12 px vasemmalla. Kentällä `aria-invalid="true"`.
