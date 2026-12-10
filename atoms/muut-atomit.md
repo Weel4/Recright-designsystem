@@ -130,12 +130,19 @@ Ikoni ja vaiheen nimi. Ikonit ovat kansiossa `icons/recright/` (`vaihe-*.svg`).
 | Vaihe | Ikoni | Väri |
 |---|---|---|
 | Uusi | rengas | `--stage-new` #9A8F93 |
-| Kesken (esim. *Käsitellyt*) | puolirengas | `--stage-in-progress` #3B5BDB, ura `--stage-in-progress-track` #C9D3F2 |
+| Välivaihe (*Käsitellyt* ja käyttäjän luomat vaiheet) | rengas, joka täyttyy k/n (ks. alla) | täyttö `--stage-in-progress` #3B5BDB, ura `--stage-in-progress-track` #C9D3F2 |
 | Palkattu | täytetty ympyrä ja ✓ | `--stage-hired` #2E7D4F |
 | Hylätty | täytetty ympyrä ja × | `--stage-rejected` #D63E3F |
 | Vetäytynyt | rengas ja vinoviiva | `--stage-withdrawn` #D9730D |
 
 Ikoni on koristeellinen (`aria-hidden="true"`), koska vaiheen nimi on aina tekstinä vieressä.
+
+**Välivaiheiden täyttö.** *Käsitellyt* ja käyttäjän itse luomat vaiheet ovat välivaiheita *Uuden* ja *Palkatun* välissä. Jos välivaiheita on n kappaletta, järjestyksessä k:nnen vaiheen rengas täytetään sinisellä k/n verran. Täyttö alkaa ylhäältä (klo 12) ja etenee myötäpäivään, ja viimeinen välivaihe on kokonaan sininen.
+
+- Esimerkki: kolme välivaihetta → 1/3, 2/3 ja täysi.
+- Järjestys on vaiheiden asetusten järjestys. Kun vaihe lisätään, poistetaan tai siirretään, täytöt lasketaan uudelleen.
+- *Uusi* on aina tyhjä rengas. *Hylätty*, *Vetäytynyt* ja *Palkattu* eivät kuulu laskuun.
+- Toteutus: SVG 24 × 24, rengas `r="8"`, viiva 3 px. Ura on koko ympyrä, täyttö piirretään `stroke-dasharray`-arvolla (ympärysmitta × k/n) ja käännetään −90°, jotta se alkaa ylhäältä. Tiedosto `vaihe-kesken.svg` on esimerkki yhdestä täytöstä, ei kaikista.
 
 ## 7. Työkaluvihje
 
