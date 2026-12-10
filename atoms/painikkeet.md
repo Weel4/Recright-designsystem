@@ -82,7 +82,9 @@ Ei omaa painiketyyppiä, koska se teki saman työn kuin toissijainen. Aiemmat k�
 
 ## 5. Tumma
 
-Hyväksytty nykyisellään (7 käyttöä). Videon esikatselukuva on siirretty kohtaan `muut-atomit.md`, kohta 11.
+Hyväksytty nykyisellään (5 käyttöä). Tumma on vain valitun suodattimen tila. Videon esikatselukuva on siirretty kohtaan `muut-atomit.md`, kohta 11.
+
+*Valitse kirjastosta* ei ole tumma painike: se on toissijainen, pieni (kohta 2), kuten muutkin kysymyksen lisäyspainikkeet sen rinnalla.
 
 | Käyttö | Tausta | Teksti | Muoto |
 |---|---|---|---|
@@ -160,7 +162,9 @@ Hyväksytty nykyisellään. Suurikokoinen valinta, jossa on otsikko ja kuvaus (e
 
 | | |
 |---|---|
-| Teksti | 14 px / 400, `--text-default`; kuvaus `--text-muted` |
+| Otsikko | 16 px / 600 (`--text-base`), `--text-default` |
+| Kuvaus | 14 px / 400 (`--text-sm`), `--text-muted` |
+| Ikoni | 40 × 40 px pyöreä pohja `--background-muted`, ikonin ja tekstin väli 12 px, otsikon ja kuvauksen väli 4 px |
 | Tausta | `--background-card` #FFFFFF; ikonin pohja `--background-muted` |
 | Reuna | 1 px `--border-default` #E8DFDE |
 | Pyöristys | 12 px (`--radius-xl`) |

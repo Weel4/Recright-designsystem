@@ -100,7 +100,11 @@
 .btn-add { display: flex; align-items: center; justify-content: center; gap: var(--space-1-5); box-sizing: border-box; width: 100%; height: 56px; border: 1px dashed var(--border-default); border-radius: var(--radius-lg); background-color: var(--background-card); color: var(--text-default); font-family: var(--font-family-body); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 600; cursor: pointer; }
 
 /* 9. Valintakortti */
-.choice-card { display: flex; flex-direction: column; gap: var(--space-1); box-sizing: border-box; padding: var(--space-5); border: 1px solid var(--border-default); border-radius: var(--radius-xl); background-color: var(--background-card); color: var(--text-default); font-family: var(--font-family-body); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400; text-align: left; cursor: pointer; }
+.choice-card { display: flex; flex-direction: column; gap: var(--space-3); box-sizing: border-box; padding: var(--space-5); border: 1px solid var(--border-default); border-radius: var(--radius-xl); background-color: var(--background-card); color: var(--text-default); font-family: var(--font-family-body); font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 400; text-align: left; cursor: pointer; }
+.choice-card__icon { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 9999px; background-color: var(--background-muted); color: var(--text-default); }
+.choice-card__text { display: flex; flex-direction: column; gap: var(--space-1); }
+.choice-card__title { font-size: var(--text-base); line-height: var(--text-base--line-height); font-weight: 600; }
+.choice-card__desc { font-size: var(--text-sm); line-height: var(--text-sm--line-height); color: var(--text-muted); }
 
 /* Mobiili: kosketusalue vähintään 44 × 44 px */
 @media (pointer: coarse) {
