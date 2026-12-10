@@ -13,6 +13,7 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 | Sivutäyte | 12 px | 16 px |
 | Ikoni tekstin kanssa | 14 px | 16 px |
 | Pelkkä ikoni | 32 × 32 px, ikoni 16 px | 36 × 36 px, ikoni 16 px |
+| Painikkeiden välistys | 12 px | 16 px |
 
 - **Muoto:** pilleri (`--radius-full`). Ikonin ja tekstin väli 6 px.
 - **Varjo:** ei varjoa.
@@ -20,19 +21,20 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 - **Järjestys:** päätoiminto (esim. *Tallenna*) on oikealla, *Peruuta* sen vasemmalla puolella.
 - **Ikonin paikka:** vasemmalla. Poikkeukset: eteenpäin vievä nuoli oikealla (*Seuraava →*), taaksepäin vievä nuoli vasemmalla (*← Edellinen*).
 - **Leveys:** sisällön mukainen. Ei koko levyisiä painikkeita. Poikkeus: Lisää-painike (kohta 8).
+- **Välistys:** vierekkäisten painikkeiden väli on 12 px (pieni) tai 16 px (suuri), ellei muuta ole päätetty. CSS: `.btn-group` (pieni) ja `.btn-group--lg` (suuri).
+- **Mobiili:** kosketusnäytöllä (puhelin ja tabletti) kaikki painikkeet ovat 44 px korkeita: teksti 14 px / 600, sivutäyte 16 px, ikoni 16 px, pelkkä ikoni 44 × 44 px, välistys 16 px. Lisää-painike (56 px) ja valintakortti pysyvät ennallaan. CSS: `@media (pointer: coarse)`.
 
 ### Tilat
 
-Kaikilla painikkeilla on samat tilat.
+Kaikilla painikkeilla on samat tilat. Poikkeus: Lisää-painikkeella (kohta 8) ja valintakortilla (kohta 9) ei ole Latautuu-tilaa, koska ne eivät käynnistä odottavaa toimintoa.
 
 | Tila | Sääntö |
 |---|---|
-| Hover | Ensisijainen `--brand-primary-hover` (90 %). Toissijainen `--background-accent`. Haamu sävyn mukaan (kohta 3). |
+| Hover | Ensisijainen `--brand-primary-hover` (90 %). Toissijainen `--background-accent`. Haamu sävyn mukaan (kohta 3). Lisää-painike ja valintakortti `--background-muted`. |
 | Painettu | Hover-väri, ja painike siirtyy 1 px alaspäin (`:active`). Ei omaa väriä. |
 | Fokus | 2 px:n rengas `--brand-primary` #D63E3F, 2 px painikkeen ulkopuolella (`:focus-visible`). |
-| Ei käytössä | Peittävyys 50 % koko painikkeelle, kursori `not-allowed`. |
+| Ei käytössä | Peittävyys 50 % koko painikkeelle, kursori `not-allowed`. Toteutus `disabled`-attribuutilla: painike ei toimi hiirellä, näppäimistöllä eikä ruudunlukijalla, ja ruudunlukija kertoo, ettei se ole käytössä. `aria-disabled="true"` vain, kun painikkeen pitää pysyä fokusoitavana (esim. työkaluvihje kertoo syyn). Silloin klikkauksen käsittelijä ei saa käynnistää toimintoa, koska `aria-disabled` ei estä painamista. |
 | Latautuu | Latausikoni (14 / 16 px, tekstin värinen) ikonin paikalla vasemmalla. Teksti ja leveys pysyvät, värit eivät himmene. Painike ei ota klikkauksia, `aria-busy="true"`. |
-- **Mobiili:** kosketusalue vähintään 44 × 44 px. Painikkeen näkyvä koko pysyy samana.
 
 ## 1. Ensisijainen
 

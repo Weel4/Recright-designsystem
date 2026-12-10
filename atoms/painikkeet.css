@@ -19,6 +19,7 @@
   cursor: pointer;
   box-shadow: none;
 }
+/* Ei käytössä: käytä disabled-attribuuttia. aria-disabled ei estä painamista, joten silloin käsittelijän pitää ohittaa klikkaus. */
 .btn:disabled,
 .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
 /* Painettu: hover-väri + 1 px alas. Latautuu: aria-busy, latausikoni vasemmalla, ei klikkauksia, ei himmennystä. */
@@ -31,6 +32,10 @@
 .btn-add:focus-visible,
 .choice-card:focus-visible,
 .rating__star:focus-visible { outline: 2px solid var(--brand-primary); outline-offset: 2px; }
+
+/* Välistys: vierekkäiset painikkeet */
+.btn-group { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.btn-group--lg { gap: var(--space-4); }
 
 /* Koot */
 .btn--sm { height: 32px; padding: 0 var(--space-3); font-size: var(--text-xs); line-height: var(--text-xs--line-height); }
@@ -109,9 +114,15 @@
 .choice-card__title { font-size: var(--text-base); line-height: var(--text-base--line-height); font-weight: 600; }
 .choice-card__desc { font-size: var(--text-sm); line-height: var(--text-sm--line-height); color: var(--text-muted); }
 
-/* Mobiili: kosketusalue vähintään 44 × 44 px */
+.btn-add:hover:not(:disabled), .choice-card:hover:not(:disabled) { background-color: var(--background-muted); }
+.btn-add:active:not(:disabled), .choice-card:active:not(:disabled) { background-color: var(--background-muted); transform: translateY(1px); }
+.btn-add:disabled, .choice-card:disabled,
+.btn-add[aria-disabled="true"], .choice-card[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+
+/* Mobiili (kosketusnäyttö): kaikki painikkeet 44 px. Lisää-painike ja valintakortti pysyvät ennallaan. */
 @media (pointer: coarse) {
-  .btn--icon { position: relative; }
-  .btn--icon::after { content: ""; position: absolute; inset: 50% auto auto 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+  .btn--sm, .btn--lg { height: 44px; padding: 0 var(--space-4); font-size: var(--text-sm); line-height: var(--text-sm--line-height); }
+  .btn--sm svg, .btn--lg svg { width: 16px; height: 16px; }
+  .btn--icon.btn--sm, .btn--icon.btn--lg { width: 44px; padding: 0; }
+  .btn-group { gap: var(--space-4); }
 }
-.btn-add:hover, .choice-card:hover { background-color: var(--background-muted); }
