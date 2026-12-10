@@ -87,12 +87,21 @@ Lyhyt tila- tai tyyppimerkintä tekstin seassa. Neljä tyyliä. Yhteistä kaikil
 | Teksti | 12 px / 16 px, paino 500 |
 | Sivutäyte | 8 px / 2 px (punainen 10 px / 2 px) |
 
-| Tyyli | Tausta | Teksti | Reuna | Käyttö |
-|---|---|---|---|---|
-| Neutraali | `--background-muted` #F6F0F0 | `--text-default` #32081C | ei | Tyyppi tai tieto: *20 min*, *Kutsuttu*, *Videohaastattelu* |
-| Huomio | `--background-attention` #32081C12 | `--text-default` #32081C | 1 px `--border-default` #E8DFDE | Puuttuva tieto: *Oma arvio puuttuu* |
-| Korostus | `--background-accent` #FED6D2 | `--text-default` #32081C | ei | *Kysy asiakkaalta* |
-| Uusi | `--brand-primary` #D63E3F | `--text-on-primary` #FFFFFF | ei | Uutta sisältöä: *Uusia vastauksia*, *Kysymysehdotuksia* |
+| Tyyli | Tausta | Teksti | Reuna |
+|---|---|---|---|
+| Neutraali | `--background-muted` #F6F0F0 | `--text-default` #32081C | ei |
+| Huomio | `--background-attention` #32081C12 | `--text-default` #32081C | 1 px `--border-default` #E8DFDE |
+| Korostus | `--background-accent` #FED6D2 | `--text-default` #32081C | ei |
+| Uusi | `--brand-primary` #D63E3F | `--text-on-primary` #FFFFFF | ei |
+
+**Mikä tyyli milloin.** Jokaisella tyylillä on oma merkityksensä: tyyli valitaan sen mukaan, mitä tagi kertoo käyttäjälle, ei ulkonäön mukaan.
+
+| Tyyli | Milloin | Miksi tämä tyyli | Missä |
+|---|---|---|---|
+| Neutraali | Tyyppi tai tieto, joka ei vaadi toimintaa. | Hillitty, koska näitä on paljon ja ne kulkevat tekstin seassa. Ei kilpaile toimintojen kanssa. | Haastattelun osien kestot (*20 min*), tiimin jäsenen tila (*Kutsuttu*), haastattelun tyyppi (*Videohaastattelu*) |
+| Huomio | Puuttuva tieto, jonka käyttäjä voi itse täydentää. | Reuna erottaa sen neutraalista ilman uutta väriä. Kertoo, että jotain on kesken, mutta ei ole virhe. | Hakijalista ja hakijan profiili (*Oma arvio puuttuu*) |
+| Korostus | Käyttäjän hakijaan lisäämä oma merkintä (tägi). | Erottuu järjestelmän tiedoista, koska sen on lisännyt ihminen. Vaaleanpunainen on brändin oma korostusväri. | Hakijan profiili, Tägit-osio (*Kysy asiakkaalta*) |
+| Uusi | Uutta sisältöä, joka odottaa käyttäjää. | Punainen vetää katseen, koska käyttäjän pitää huomata, että jotain on tapahtunut. | Videohaastattelun yleiskatsaus (*Uusia vastauksia*), kysymysten lisääminen (*Kysymysehdotuksia*) |
 
 Videon päällä olevat merkit eivät ole tageja, ks. kohta 11.
 
