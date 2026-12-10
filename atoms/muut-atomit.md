@@ -4,11 +4,24 @@ Säännöt on päätetty 9.12.2026 Claude Design -kankaalla ("Videohaastattelun�
 
 Ruuduissa esiintyvä vanha viini #3B061E on korvattu tokenilla `--text-default` #32081C.
 
+## Mikä valitaan milloin
+
+Yksi sääntö kaikille valintakomponenteille. Kohdat 1, 2 ja 3 viittaavat tähän.
+
+| Tilanne | Komponentti |
+|---|---|
+| Päällä tai pois, vaikuttaa heti | kytkin (kohta 3) |
+| Useita toisistaan riippumattomia valintoja | valintaruutu (kohta 1) |
+| Yksi 2–5 lyhyestä vaihtoehdosta, jotka mahtuvat riville | valintanappi (pilleri, kohta 2), sekä näkymän vaihtoon että lomakkeen arvoon |
+| Yksi yli viidestä tai pitkät vaihtoehdot | valintalista (`kentat.md`, kohta 4) |
+| Yksi vaihtoehto, joka tarvitsee kuvauksen | valintakortti (`painikkeet.md`, kohta 9) |
+| Siirtyminen osiosta toiseen | välilehti (kohta 12) |
+
 ## 1. Valintaruutu
 
 Yksi valintaruutu.
 
-**Käyttö:** valintaruudulla valitaan nolla, yksi tai useampi toisistaan riippumaton vaihtoehto. Yksittäinen ruutu on kyllä/ei-valinta (esim. ehtojen hyväksyntä). Valinta tulee voimaan, kun lomake tallennetaan; heti vaikuttava päälle/pois-valinta on kytkin (kohta 3). Jos vaihtoehdoista saa valita vain yhden, valintaruutua ei käytetä.
+**Käyttö:** ks. *Mikä valitaan milloin*. Yksittäinen ruutu on kyllä/ei-valinta (esim. ehtojen hyväksyntä), ja valinta tulee voimaan, kun lomake tallennetaan.
 
 | | |
 |---|---|
@@ -28,7 +41,7 @@ Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`. 
 
 ## 2. Valintanappi (pilleri)
 
-**Käyttö:** valitaan yksi vaihtoehto 2–5:stä, ja valinta tulee voimaan heti (esim. suodatus tai näkymän vaihto). Klassista pyöreää radio-nappia (ympyrä ja piste) ei käytetä. Valintakortti ja tähtiarvio ovat `painikkeet.md`-tiedostossa.
+**Käyttö:** ks. *Mikä valitaan milloin*. Sopii sekä heti vaikuttavaan näkymän vaihtoon (esim. *Lista / Kortit*) että lomakkeen arvoon (esim. *Ei kysytä / Valinnainen / Pakollinen*). Klassista pyöreää radio-nappia (ympyrä ja piste) ei käytetä. Valintakortti ja tähtiarvio ovat `painikkeet.md`-tiedostossa.
 
 | | |
 |---|---|
@@ -38,12 +51,15 @@ Toteutetaan oikeana `<input type="checkbox">`-elementtinä, jolla on `<label>`. 
 | Määrä | tekstin perässä samalla värillä (esim. *Suosikit 3*) |
 | Valittu | tausta `--background-inverse` #32081C, teksti `--text-on-primary` #FFFFFF (README: Valittu tila, segmentoitu valinta) |
 | Ei valittu | teksti `--text-muted` #665159, ei taustaa |
-| Hover, fokus, ei käytössä | Perusteiden mukaan (README) |
+| Hover | tausta `--background-accent` #FED6D2, teksti `--text-default` (README: pienet kohteet) |
+| Fokus, ei käytössä | Perusteiden mukaan (README) |
 | Mobiili | korkeus 44 px |
 
-Toteutetaan `role="radiogroup"`- ja `role="radio"`-elementteinä (`aria-checked`), ja nuolinäppäimet vaihtavat valintaa. Mantinessa `SegmentedControl`. Käytössä: videokirjasto (*Suosikit / Kaikki*), työpöytä (*Lista / Kortit*).
+Toteutetaan `role="radiogroup"`- ja `role="radio"`-elementteinä (`aria-checked`), ja nuolinäppäimet vaihtavat valintaa. Mantinessa `SegmentedControl`. Käytössä: videokirjasto (*Suosikit / Kaikki*), työpöytä (*Lista / Kortit*), lisäkentät (*Ei kysytä / Valinnainen / Pakollinen*).
 
 ## 3. Kytkin
+
+**Käyttö:** ks. *Mikä valitaan milloin*.
 
 Tila näkyy sekä nupin paikasta että taustan väristä. Ohjelmallinen tila (`aria-checked`) vastaa aina näkyvää tilaa.
 
