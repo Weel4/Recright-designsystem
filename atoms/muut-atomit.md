@@ -70,10 +70,12 @@ Tila näkyy sekä nupin paikasta että taustan väristä. Ohjelmallinen tila (`a
 | Sisennys | 2 px | 2 px |
 | Tausta | `--background-inverse` #32081C | `--text-subtle` #9A8F93 |
 | Tila | `aria-checked="true"` | `aria-checked="false"` |
-| Fokus | 2 px:n rengas `--focus-ring` neutral-500 #9A8F93, 2 px kytkimen ulkopuolella (`:focus-visible`) | sama |
+| Fokus | Perusteiden mukaan (README, `--focus-ring`) | sama |
 | Ei käytössä | peittävyys 50 %, kursori `not-allowed` | sama |
 
-Toteutetaan `<button role="switch">`-elementtinä, ja otsikko on sen vieressä tekstinä (esim. *Vastaus on pakollinen*). Koko rivi otsikkoineen on `<label>` ja klikattava, joten kohde on vähintään 24 px korkea (WCAG 2.5.8) ja mobiilissa 44 px. Kytkimen näkyvä koko pysyy 36 × 20 px:nä.
+Toteutetaan `<button role="switch">`-elementtinä. Otsikko on vasemmalla tekstinä (esim. *Vastaus on pakollinen*) ja kytkin rivin oikeassa reunassa. Koko rivi otsikkoineen on `<label>` ja klikattava, joten kohde on vähintään 24 px korkea (WCAG 2.5.8) ja mobiilissa 44 px. Kytkimen näkyvä koko pysyy 36 × 20 px:nä.
+
+**Tallennus:** muutos tallentuu heti. Jos tallennus epäonnistuu, kytkin palaa edelliseen tilaan ja virheilmoitus näytetään.
 
 ## 4. Tagit
 
