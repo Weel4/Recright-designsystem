@@ -181,7 +181,7 @@ Moduulinavigaation (*Rekrytoinnin modulit*) ja asetusten välilehdet ruudun ylä
 | Leveys | enintään 256 px | enintään 256 px |
 | Tausta | surface #FFFBFC | ei |
 | Tekstin väri | #3B061E (vanha viini, nyt `--text-default` #32081C) | `--text-muted` #665159 |
-| Varjo | shadow-md | ei |
+| Varjo | `--shadow-popover` (poikkeus varjosäännöstä, ks. README: Varjot) | ei |
 | Hover | – | tausta surface #FFFBFC 60 %, teksti #3B061E |
 
 **Rivi**
@@ -195,4 +195,4 @@ Moduulinavigaation (*Rekrytoinnin modulit*) ja asetusten välilehdet ruudun ylä
 
 ## Avoimet asiat
 
-- Välilehti (kohta 12): valitun välilehden varjo shadow-md on hyväksytty, mutta se ei ole token ja poikkeaa varjosäännöstä (varjot vain modaalissa ja avautuvassa valikossa).
+Ei avoimia asioita.

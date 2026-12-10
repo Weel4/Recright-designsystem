@@ -34,7 +34,7 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 - **Fonttipainot:** 400, 500 ja 600.
 - **Pyöristys:** 4 / 6 / 8 / 12 px ja pilleri (9999 px).
 - **Välit:** 4 px:n ruudukko, välisteppeinä 2, 6 ja 10 px.
-- **Varjot:** kaksi varjoa: modaali ja sivupaneeli (`--shadow-modal`) sekä avautuva valikko ja paneeli (`--shadow-popover`). Painikkeissa, kentissä, korteissa, valintaruuduissa ja muissa atomeissa ei ole varjoa.
+- **Varjot:** kaksi varjoa: modaali ja sivupaneeli (`--shadow-modal`) sekä avautuva valikko ja paneeli (`--shadow-popover`). Painikkeissa, kentissä, korteissa, valintaruuduissa ja muissa atomeissa ei ole varjoa. Poikkeus: valittu välilehti käyttää `--shadow-popover`-varjoa (`atoms/muut-atomit.md`, kohta 12).
 - **Vaiheiden värit:** Uusi harmaa, kesken sininen puolirengas, Palkattu vihreä, Hylätty punainen ja Vetäytynyt oranssi.
 
 ## Tekstin värit

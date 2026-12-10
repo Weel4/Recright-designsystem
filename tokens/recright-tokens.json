@@ -441,7 +441,7 @@
     "popover": {
       "$type": "shadow",
       "$value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
-      "$description": "Avautuva valikko ja paneeli (alasvetovalikot, suodatinpaneelit)"
+      "$description": "Avautuva valikko ja paneeli (alasvetovalikot, suodatinpaneelit). Poikkeus: valittu välilehti (atoms/muut-atomit.md, kohta 12)."
     }
   }
 }
