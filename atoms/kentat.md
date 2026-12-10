@@ -26,11 +26,12 @@ Kentillä on yksi koko, 36 px. Kentissä ei ole varjoa.
 - **Fokus:** näppäimistöllä valittaessa 2 px:n rengas `--focus-ring` #9A8F93, 2 px kentän ulkopuolella (`:focus-visible`).
 - **Virhe:** reuna `--status-danger` #D63E3F ja kentän alla virheteksti 12 px / 16 px `--status-danger`, ikoni alert-circle 12 px vasemmalla. Kentällä `aria-invalid="true"`.
 - **Ei käytössä:** peittävyys 50 %, `disabled`-attribuutti.
+- **Leveys:** vapaa teksti (esim. nimi, sähköposti, kysymys, tekstialue) on lomakkeen palstan levyinen. Lyhyet ja vakiomuotoiset kentät ovat 160 px: päivämäärä, kellonaika, luku ja kenttäryhmä (esim. *7 päivää*). Leveys kertoo, kuinka pitkä vastaus odotetaan.
 - **Vain luku:** tausta `--background-muted` #F6F0F0, reuna ja teksti ennallaan, ei himmennystä, `readonly`-attribuutti. Arvon voi valita ja kopioida.
 
 ## 1. Tekstikenttä
 
-Yhteisten sääntöjen mukainen. Tilat: oletus, paikkamerkki, hover, fokus, virhe, ei käytössä, vain luku. Lisäksi ohjeteksti ja mobiilikoko. Päivämäärä- ja kellonaikakenttä ovat tekstikenttiä, joissa on ikoni oikealla.
+Yhteisten sääntöjen mukainen. Tilat: oletus, paikkamerkki, hover, fokus, virhe, ei käytössä, vain luku. Lisäksi ohjeteksti ja mobiilikoko. Päivämäärä- ja kellonaikakenttä ovat tekstikenttiä, joissa on ikoni oikealla. Ensisijaisesti käytetään MantineHubin valitsinta. Muoto pp.kk.vvvv (esim. 2.11.2026) ja hh:mm (24 h).
 
 ## 2. Tekstialue
 
@@ -46,13 +47,18 @@ Pilleri (`--radius-full`). Ainoa pyöreä kenttä, siitä haun tunnistaa. Korkeu
 
 Kuten tekstikenttä, myös kaikki tilat (virhe, ei käytössä, vain luku), ohjeteksti ja mobiili. Nuoli alas 16 px oikealla. Myös rivien sisällä (esim. *Vastausaika enintään*, *Hakijan vaihe*) sama 36 px ja pyöristys 6 px.
 
+**Valintalista vai alasvetovalikon avaaja:** molemmat avaavat kohdan 8 valikon, ero on avaajassa.
+
+- Lomakkeen arvo, jonka käyttäjä täyttää → valintalista: kulmikas 6 px, otsikko yläpuolella, valittu arvo näkyy kentässä.
+- Suodatus, toiminto tai näkymän vaihto → alasvetovalikon avaaja (kohta 6): pilleripainike.
+
 ## 5. Kenttäryhmä
 
-Yksi kehys kuten tekstikenttä. Yksikkö tai lisäteksti kehyksen sisällä oikealla, väri `--text-muted` #665159 (esim. *7 päivää*).
+Yksi kehys kuten tekstikenttä. Yksikkö tai lisäteksti kehyksen sisällä oikealla, väri `--text-muted` #665159 (esim. *7 päivää*). Leveys 160 px. Fokusrengas kiertää koko kehyksen.
 
 ## 6. Alasvetovalikon avaaja
 
-Toissijainen painike, pieni tai suuri (`painikkeet.md`, kohta 2). Mitat, värit ja tilat ovat painikkeissa. Lisäksi nuoli alas oikealla, saman kokoinen kuin painikkeen ikoni. Auki: nuoli osoittaa ylös, `aria-expanded="true"`. Mikäli muuta ei ole päätetty, valikoiden välistys 12 px.
+Toissijainen painike, pieni tai suuri (`painikkeet.md`, kohta 2). Mitat, värit ja tilat ovat painikkeissa. Lisäksi nuoli alas oikealla, saman kokoinen kuin painikkeen ikoni. Auki: nuoli osoittaa ylös, `aria-expanded="true"`. Mikäli muuta ei ole päätetty, valikoiden välistys 12 px. Käytetään suodatukseen, toimintoihin ja näkymän vaihtoon. Lomakkeen arvo valitaan valintalistalla (kohta 4).
 
 ## 7. Avautuvan osion avaaja
 
@@ -85,3 +91,15 @@ Haamupainike, sävy Hillitty, pieni tai suuri (`painikkeet.md`, kohta 3). Pelkk�
 
 - **Ryhmäotsikko:** 12 px / 500, isoin kirjaimin, #665159.
 - **Erotin:** 1 px #E8DFDE.
+
+**Toiminta**
+
+| | |
+|---|---|
+| Paikka | 4 px avaajan alapuolella, tasattu avaajan vasempaan reunaan. Jos tila ei riitä, avautuu ylös tai tasataan oikeaan reunaan. |
+| Leveys | Vähintään avaajan levyinen ja aina vähintään 160 px. Valintalistan valikko on kentän levyinen. |
+| Korkeus | Enintään 320 px, sen jälkeen vieritys. |
+| Sulkeminen | Esc sulkee ja fokus palaa avaajaan. Klikkaus valikon ulkopuolelle sulkee. Toimintovalikko sulkeutuu valinnan jälkeen. Suodatin, jossa voi valita useamman kohdan, pysyy auki. |
+| Näppäimistö | Nuolet liikkuvat riveillä, Home ja End ensimmäiseen ja viimeiseen riviin, Enter tai välilyönti valitsee, kirjain hyppää riviin, joka alkaa sillä, Tab sulkee. |
+
+Nämä ovat Mantinen Menu- ja Combobox-komponenttien oletuksia. Mantinessa asetetaan `offset={4}`.

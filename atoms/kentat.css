@@ -72,6 +72,8 @@
 
 /* 5. Kenttäryhmä */
 .input-group { display: flex; align-items: center; gap: var(--space-2); height: 36px; padding: 0 var(--space-3); }
+/* Lyhyet ja vakiomuotoiset kentät (päivämäärä, kellonaika, luku, kenttäryhmä): 160 px */
+.input--short, .input-icon--short, .input-group--short { width: 160px; }
 .input-group input { flex: 1; min-width: 0; height: 100%; border: 0; padding: 0; background: transparent; color: inherit; font: inherit; outline: none; }
 .input-group__suffix { color: var(--text-muted); white-space: nowrap; }
 
@@ -91,7 +93,9 @@
 /* 8. Avautuva valikko ja paneeli */
 .menu {
   box-sizing: border-box;
-  min-width: 160px;
+  min-width: max(160px, 100%); /* 100 % = avaajan leveys, kun valikko on sijoitettu avaajan levyiseen säiliöön */
+  max-height: 320px;
+  overflow-y: auto;
   padding: var(--space-1);
   border: 1px solid var(--border-default);
   border-radius: var(--radius-md);
