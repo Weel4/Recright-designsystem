@@ -12,7 +12,7 @@ Recright Nova -käyttöliittymän design systemin perusteet. Arvot on koottu 48 
 | `atoms/painikkeet.css` | Painikkeiden viitetoteutus tokenien CSS-muuttujilla. |
 | `atoms/kentat.md` | Kenttien ja valikoiden säännöt: tekstikenttä, tekstialue, hakukenttä, valintalista, kenttäryhmä, avaajat, avautuva valikko ja paneeli. |
 | `atoms/kentat.css` | Kenttien ja valikoiden viitetoteutus tokenien CSS-muuttujilla. |
-| `atoms/muut-atomit.md` | Muiden atomien säännöt: valintaruutu, kytkin, tagit, lukumäärämerkki, vaiheen tila, työkaluvihje, linkit, avatar, erotinviiva, videon merkinnät ja välilehti (nykytila, ei vielä päätetty). |
+| `atoms/muut-atomit.md` | Muiden atomien säännöt: valintaruutu, kytkin, tagit, lukumäärämerkki, vaiheen tila, työkaluvihje, linkit, avatar, erotinviiva, videon merkinnät ja välilehti. |
 | `atoms/muut-atomit.css` | Muiden atomien viitetoteutus tokenien CSS-muuttujilla. |
 | `icons/lucide/` | Lucide-ikonikirjasto v1.79.0, 2104 ikonia SVG-tiedostoina (ISC-lisenssi, `icons/LICENSE-lucide`). Ohje: `icons/README.md`. |
 | `icons/recright/` | Omat ikonit: Recright-logo ja vaiheen tilan ikonit. |
@@ -61,7 +61,7 @@ Valittu tila kertoo yhden kolmesta asiasta. Jokaisella on oma tokeninsa.
 
 | Mitä valinta kertoo | Token | Missä |
 |---|---|---|
-| **Sijainti:** missä olen. Ei vaadi toimintaa. | `--background-inverse` #32081C, teksti `--text-on-primary` #FFFFFF | navigaatio, välilehdet, segmentoitu valinta, tummat painikkeet |
+| **Sijainti:** missä olen. Ei vaadi toimintaa. | `--background-inverse` #32081C, teksti `--text-on-primary` #FFFFFF | navigaatio, segmentoitu valinta, tummat painikkeet |
 | **Kohde:** mitä muokkaan. Tunnistettava nopeasti. | `--brand-primary` #D63E3F | valittu rivi listassa, esim. hakija jota muokataan |
 | **Arvo valikossa:** mikä vaihtoehto on valittuna tai osoittimen alla | `--background-accent` #FED6D2 | avautuvan valikon rivit |
 
@@ -70,5 +70,5 @@ Valittu tila kertoo yhden kolmesta asiasta. Jokaisella on oma tokeninsa.
 - Reckless on kaupallinen fontti. Fonttitiedostot ja lisenssi lisätään erikseen.
 - Painikkeet on päätetty kokonaan (`atoms/painikkeet.md`).
 - Kentät ja valikot on päätetty kokonaan (`atoms/kentat.md`).
-- Muut atomit on päätetty välilehteä lukuun ottamatta (`atoms/muut-atomit.md`, kohta 12).
-- Muut komponenttisäännöt (välilehdet, modaalit, yläpalkki jne.) lisätään seuraavissa vaiheissa.
+- Muut atomit on päätetty kokonaan (`atoms/muut-atomit.md`). Välilehti (kohta 12) on hyväksytty nykyisellään.
+- Muut komponenttisäännöt (modaalit, yläpalkki jne.) lisätään seuraavissa vaiheissa.

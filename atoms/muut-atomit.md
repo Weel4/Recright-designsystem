@@ -168,7 +168,7 @@ Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestä�
 
 ## 12. Välilehti
 
-**Ei vielä päätetty.** Arvot ovat prototyypin ruutujen nykyiset (10.12.2026). Viitetoteutus CSS:nä lisätään, kun säännöt on päätetty.
+**Hyväksytty nykyisellään 10.12.2026 (asiakas).** Arvot ovat prototyypin ruutujen nykyiset.
 
 Moduulinavigaation (*Rekrytoinnin modulit*) ja asetusten välilehdet ruudun yläosassa. Toteutus `<nav>`-elementtinä ja linkkeinä, valittu välilehti merkitään `aria-current="page"`.
 
@@ -195,4 +195,4 @@ Moduulinavigaation (*Rekrytoinnin modulit*) ja asetusten välilehdet ruudun ylä
 
 ## Avoimet asiat
 
-- Välilehti (kohta 12) on päättämättä. Valitun välilehden varjo on ristiriidassa varjosäännön kanssa (varjot vain modaalissa ja avautuvassa valikossa). README:n Valittu tila -taulukossa välilehdet on merkitty tummaksi (`--background-inverse`), mutta ruuduissa valittu välilehti on vaalea.
+- Välilehti (kohta 12): valitun välilehden varjo shadow-md on hyväksytty, mutta se ei ole token ja poikkeaa varjosäännöstä (varjot vain modaalissa ja avautuvassa valikossa).
