@@ -173,6 +173,7 @@ Kolme tyyliä. Kaikissa alleviivaus on 2 px tekstin alapuolella (`text-underline
 
 Tumma linkki on samanvärinen kuin leipäteksti, joten tekstin sisällä se erottuu vain alleviivauksesta. Siksi se on siellä aina alleviivattu.
 
+- **Linkki vai painike:** linkki on yleensä lähde tai muu viittaus ulos, ja se toteutetaan linkkinä (`<a href>`). Toiminto, joka muuttaa jotain tällä sivulla (esim. *Muuta*, *Poista käytöstä*), toteutetaan painikkeena (`<button>`), vaikka se näyttää linkiltä.
 - **Visited:** ei visited-tilaa, koska kyse on sovelluksesta eikä sisältösivustosta.
 - **Ulkoinen linkki:** avautuu uuteen välilehteen (`target="_blank" rel="noopener"`). Tekstin perään external-link-ikoni 14 px (`aria-hidden`), ja ruudunlukijalle maininta *avautuu uuteen välilehteen* (esim. piilotettu teksti linkin sisällä).
 
