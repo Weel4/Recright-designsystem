@@ -55,7 +55,7 @@ Kuten tekstikenttä, myös kaikki tilat (virhe, ei käytössä, vain luku), ohje
 
 ## 5. Kenttäryhmä
 
-Yksi kehys kuten tekstikenttä. Yksikkö tai lisäteksti kehyksen sisällä oikealla, väri `--text-muted` #665159 (esim. *7 päivää*). Leveys 160 px. Fokusrengas kiertää koko kehyksen.
+Yksi kehys kuten tekstikenttä. Yksikkö tai lisäteksti kehyksen sisällä oikealla, väri `--text-muted` #665159 (esim. *7 päivää*). Leveys 160 px. Fokusrengas kiertää koko kehyksen. Otsikko, tilat, ohjeteksti, pakollinen-merkintä ja mobiili kuten tekstikentässä (kohta 1).
 
 ## 6. Alasvetovalikon avaaja
 
