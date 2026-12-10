@@ -166,6 +166,33 @@ Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestä�
 | Merkinnät | Kysymys ja Kesto kuten yllä |
 | Nimi | `aria-label`, esim. "Toista video: Esittely" |
 
+## 12. Välilehti
+
+**Ei vielä päätetty.** Arvot ovat prototyypin ruutujen nykyiset (10.12.2026). Viitetoteutus CSS:nä lisätään, kun säännöt on päätetty.
+
+Moduulinavigaation (*Rekrytoinnin modulit*) ja asetusten välilehdet ruudun yläosassa. Toteutus `<nav>`-elementtinä ja linkkeinä, valittu välilehti merkitään `aria-current="page"`.
+
+| | Valittu | Ei valittu |
+|---|---|---|
+| Korkeus | 44 px | 44 px |
+| Sivutäyte | 20 px / 12 px | 20 px / 12 px |
+| Teksti | 14 px / 600 | 14 px / 400 |
+| Pyöristys | ylhäällä 12 px | ylhäällä 12 px |
+| Leveys | enintään 256 px | enintään 256 px |
+| Tausta | surface #FFFBFC | ei |
+| Tekstin väri | #3B061E (vanha viini, nyt `--text-default` #32081C) | `--text-muted` #665159 |
+| Varjo | shadow-md | ei |
+| Hover | – | tausta surface #FFFBFC 60 %, teksti #3B061E |
+
+**Rivi**
+
+- Moduulinavigaatio (22 ruutua): alaviiva 2 px `--border-default` #E8DFDE, välilehtien väli 4 px, sisennys 4 px. Välilehdet venyvät sisällön mukaan. Viimeinen (*Valintaprosessi* tai *Asetukset*) on tasattu oikealle. Piilotettu kaikissa ruuduissa: *Yleiskatsaus*, *Esivalinta*, *Haastattelutapaaminen* (avaa valikon).
+- Asetusten välilehdet (8 ruutua): tasaleveät, ei rivitystä. *Tili*, *Laskutus*, *Käyttäjähallinta*, *Brändi*, *Esivalinta*, *Videokirjasto*, *Haastattelut*, *Arviointirakenne* (*Statistiikka* yhdessä ruudussa).
+
+**Käyttö:** valittu 30 kertaa 30 ruudussa, ei valittu 79 kertaa.
+
+**Poikkeamat:** valitun tausta #F7F7F7 (2 ruutua). Välilehden sisällä *Avoinna*-merkki ja työkaluvihje (5 ruutua, värit #E9EEE7, #484848 ja #222222).
+
 ## Avoimet asiat
 
-Ei avoimia asioita.
+- Välilehti (kohta 12) on päättämättä. Valitun välilehden varjo on ristiriidassa varjosäännön kanssa (varjot vain modaalissa ja avautuvassa valikossa). README:n Valittu tila -taulukossa välilehdet on merkitty tummaksi (`--background-inverse`), mutta ruuduissa valittu välilehti on vaalea.

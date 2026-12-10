@@ -12,7 +12,7 @@ Recright Nova -käyttöliittymän design systemin perusteet. Arvot on koottu 48 
 | `atoms/painikkeet.css` | Painikkeiden viitetoteutus tokenien CSS-muuttujilla. |
 | `atoms/kentat.md` | Kenttien ja valikoiden säännöt: tekstikenttä, tekstialue, hakukenttä, valintalista, kenttäryhmä, avaajat, avautuva valikko ja paneeli. |
 | `atoms/kentat.css` | Kenttien ja valikoiden viitetoteutus tokenien CSS-muuttujilla. |
-| `atoms/muut-atomit.md` | Muiden atomien säännöt: valintaruutu, kytkin, tagit, lukumäärämerkki, vaiheen tila, työkaluvihje, linkit, avatar, erotinviiva ja videon merkinnät. |
+| `atoms/muut-atomit.md` | Muiden atomien säännöt: valintaruutu, kytkin, tagit, lukumäärämerkki, vaiheen tila, työkaluvihje, linkit, avatar, erotinviiva, videon merkinnät ja välilehti (nykytila, ei vielä päätetty). |
 | `atoms/muut-atomit.css` | Muiden atomien viitetoteutus tokenien CSS-muuttujilla. |
 | `icons/lucide/` | Lucide-ikonikirjasto v1.79.0, 2104 ikonia SVG-tiedostoina (ISC-lisenssi, `icons/LICENSE-lucide`). Ohje: `icons/README.md`. |
 | `icons/recright/` | Omat ikonit: Recright-logo ja vaiheen tilan ikonit. |
@@ -70,5 +70,5 @@ Valittu tila kertoo yhden kolmesta asiasta. Jokaisella on oma tokeninsa.
 - Reckless on kaupallinen fontti. Fonttitiedostot ja lisenssi lisätään erikseen.
 - Painikkeet on päätetty kokonaan (`atoms/painikkeet.md`).
 - Kentät ja valikot on päätetty kokonaan (`atoms/kentat.md`).
-- Muut atomit on päätetty kokonaan (`atoms/muut-atomit.md`).
+- Muut atomit on päätetty välilehteä lukuun ottamatta (`atoms/muut-atomit.md`, kohta 12).
 - Muut komponenttisäännöt (välilehdet, modaalit, yläpalkki jne.) lisätään seuraavissa vaiheissa.
