@@ -26,11 +26,11 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 
 ### Tilat
 
-Kaikilla painikkeilla on samat tilat. Poikkeus: Lisää-painikkeella (kohta 8) ja valintakortilla (kohta 9) ei ole Latautuu-tilaa, koska ne eivät käynnistä odottavaa toimintoa.
+Kaikilla painikkeilla on samat tilat. Lisää-painikkeen ja valintakortin tilat ovat kohdissa 8 ja 9.
 
 | Tila | Sääntö |
 |---|---|
-| Hover | Ensisijainen `--brand-primary-hover` (90 %). Toissijainen `--background-accent`. Haamu sävyn mukaan (kohta 3). Lisää-painike ja valintakortti `--background-muted`. |
+| Hover | Ensisijainen `--brand-primary-hover` (90 %). Toissijainen `--background-accent`. Haamu sävyn mukaan (kohta 3). |
 | Painettu | Hover-väri, ja painike siirtyy 1 px alaspäin (`:active`). Ei omaa väriä. |
 | Fokus | 2 px:n rengas `--brand-primary` #D63E3F, 2 px painikkeen ulkopuolella (`:focus-visible`). |
 | Ei käytössä | Peittävyys 50 % koko painikkeelle, kursori `not-allowed`. Toteutus `disabled`-attribuutilla: painike ei toimi hiirellä, näppäimistöllä eikä ruudunlukijalla, ja ruudunlukija kertoo, ettei se ole käytössä. `aria-disabled="true"` vain, kun painikkeen pitää pysyä fokusoitavana (esim. työkaluvihje kertoo syyn). Silloin klikkauksen käsittelijä ei saa käynnistää toimintoa, koska `aria-disabled` ei estä painamista. |
@@ -159,6 +159,12 @@ Hyväksytty nykyisellään. Uuden kohteen lisäys listan loppuun (esim. *Lisää
 | Pyöristys | 8 px (`--radius-lg`) |
 | Hover | tausta `--background-muted` #F6F0F0 |
 
+### Tilat
+
+- **Hover:** `--background-muted` #F6F0F0.
+- **Painettu, fokus ja ei käytössä:** kuten kaikilla painikkeilla (Tilat).
+- **Latautuu:** tila ei käytössä, koska valintakortti ei käynnistä odottavaa toimintoa.
+
 ## 9. Valintakortti
 
 Hyväksytty nykyisellään. Suurikokoinen valinta, jossa on otsikko ja kuvaus (esim. *Tekstikysymys – Kirjoita kysymys tekstinä*).
@@ -173,6 +179,12 @@ Hyväksytty nykyisellään. Suurikokoinen valinta, jossa on otsikko ja kuvaus (e
 | Pyöristys | 12 px (`--radius-xl`) |
 | Hover | tausta `--background-muted` #F6F0F0 |
 | Sivutäyte | 20 px |
+
+### Tilat
+
+- **Hover:** `--background-muted` #F6F0F0.
+- **Painettu, fokus ja ei käytössä:** kuten kaikilla painikkeilla (Tilat).
+- **Latautuu:** tila ei käytössä, koska valintakortti ei käynnistä odottavaa toimintoa.
 
 ## Avaajat
 

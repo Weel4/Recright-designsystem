@@ -8,7 +8,7 @@ Recright Nova -käyttöliittymän design systemin perusteet. Arvot on koottu 48 
 |---|---|
 | `tokens/recright-tokens.json` | Kaikki tokenit W3C Design Tokens -muodossa (`$type`, `$value`, `$description`). |
 | `tokens/recright-tokens.css` | Samat arvot CSS-muuttujina. Nimet vastaavat kankaan tokeneita yksi yhteen: `ryhmä.nimi` → `--ryhmä-nimi` (esim. `brand.primary` → `--brand-primary`, `text.on-dark` → `--text-on-dark`). |
-| `atoms/painikkeet.md` | Painikkeiden säännöt: koot, tyypit, haamupainikkeen ja ikonipainikkeen sävyt, valittu-tila, tähtiarvio. |
+| `atoms/painikkeet.md` | Painikkeiden säännöt: koot, tyypit, tilat, haamupainikkeen ja ikonipainikkeen sävyt, valittu-tila, tähtiarvio, Lisää-painike ja valintakortti (omat tilat kohdissa 8 ja 9). |
 | `atoms/painikkeet.css` | Painikkeiden viitetoteutus tokenien CSS-muuttujilla. |
 | `atoms/kentat.md` | Kenttien ja valikoiden säännöt: tekstikenttä, tekstialue, hakukenttä, valintalista, kenttäryhmä, avaajat, avautuva valikko ja paneeli. |
 | `atoms/kentat.css` | Kenttien ja valikoiden viitetoteutus tokenien CSS-muuttujilla. |
