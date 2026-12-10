@@ -34,8 +34,14 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 - **Fonttipainot:** 400, 500 ja 600.
 - **Pyöristys:** 4 / 6 / 8 / 12 px ja pilleri (9999 px).
 - **Välit:** 4 px:n ruudukko, välisteppeinä 2, 6 ja 10 px.
-- **Varjot:** kaksi varjoa: modaali ja sivupaneeli (`--shadow-modal`) sekä avautuva valikko ja paneeli (`--shadow-popover`). Painikkeissa, kentissä ja korteissa ei ole varjoa.
+- **Varjot:** kaksi varjoa: modaali ja sivupaneeli (`--shadow-modal`) sekä avautuva valikko ja paneeli (`--shadow-popover`). Painikkeissa, kentissä, korteissa, valintaruuduissa ja muissa atomeissa ei ole varjoa.
 - **Vaiheiden värit:** Uusi harmaa, kesken sininen puolirengas, Palkattu vihreä, Hylätty punainen ja Vetäytynyt oranssi.
+
+## Tekstin värit
+
+- **Tummalla ja punaisella pohjalla:** pääteksti, joka on tärkein lukea, on valkoinen `--text-on-primary` #FFFFFF. Toissijainen teksti ja ikonit ovat `--text-on-dark` #FCF3F2.
+- **Haalea teksti** `--text-subtle` #9A8F93 on vain matalan prioriteetin tiedolle, jota ilman käyttäjä pärjää: placeholder, aikaleima, apuvihje. Sitä ei käytetä tärkeään tietoon, koska kontrasti on 3,1:1.
+- **Ei käytössä:** elementin teksti on `--text-disabled` (50 %).
 
 ## Valittu tila
 
@@ -43,7 +49,7 @@ Valittu tila kertoo yhden kolmesta asiasta. Jokaisella on oma tokeninsa.
 
 | Mitä valinta kertoo | Token | Missä |
 |---|---|---|
-| **Sijainti:** missä olen. Ei vaadi toimintaa. | `--background-inverse` #32081C, teksti `--text-on-dark` #FCF3F2 | navigaatio, välilehdet, segmentoitu valinta, tummat painikkeet |
+| **Sijainti:** missä olen. Ei vaadi toimintaa. | `--background-inverse` #32081C, teksti `--text-on-primary` #FFFFFF | navigaatio, välilehdet, segmentoitu valinta, tummat painikkeet |
 | **Kohde:** mitä muokkaan. Tunnistettava nopeasti. | `--brand-primary` #D63E3F | valittu rivi listassa, esim. hakija jota muokataan |
 | **Arvo valikossa:** mikä vaihtoehto on valittuna tai osoittimen alla | `--background-accent` #FED6D2 | avautuvan valikon rivit |
 
