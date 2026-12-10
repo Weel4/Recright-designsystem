@@ -55,14 +55,14 @@
 .btn--ghost.btn--muted:hover:not(:disabled) { background-color: var(--background-muted); color: var(--text-default); }
 .btn--ghost.btn--danger { color: var(--brand-primary); }
 .btn--ghost.btn--danger:hover:not(:disabled) { background-color: var(--background-accent); }
-.btn--ghost.btn--on-dark { color: #FFFFFF; }
+.btn--ghost.btn--on-dark { color: var(--text-on-primary); }
 .btn--ghost.btn--on-dark:hover:not(:disabled) { background-color: var(--background-inverse-hover); }
 /* Tummalla pohjalla, täytetty (esim. ilmoituskello) */
-.btn--on-dark-filled { background-color: var(--background-inverse-hover); color: #FFFFFF; }
-.btn--on-dark-filled:hover:not(:disabled) { background-color: #67303F; }
+.btn--on-dark-filled { background-color: var(--background-inverse-hover); color: var(--text-on-primary); }
+.btn--on-dark-filled:hover:not(:disabled) { background-color: var(--background-inverse-filled-hover); }
 
 /* Numeromerkki */
-.btn__badge { position: absolute; top: -4px; right: -4px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 16px; height: 16px; padding: 0 4px; border-radius: var(--radius-full); background-color: var(--brand-primary); color: #FFFFFF; font-size: 10px; line-height: 16px; font-weight: 600; }
+.btn__badge { position: absolute; top: -4px; right: -4px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 16px; height: 16px; padding: 0 4px; border-radius: var(--radius-full); background-color: var(--brand-primary); color: var(--text-on-primary); font-size: 10px; line-height: 16px; font-weight: 600; }
 .btn:has(.btn__badge) { position: relative; }
 
 /* 5. Tumma (valittu suodatin) */

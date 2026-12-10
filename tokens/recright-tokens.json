@@ -124,6 +124,11 @@
           "$value": "{color.primitive.wine-800}",
           "$description": "Tumman pinnan painikkeen tausta ja hover"
         },
+        "inverse-filled-hover": {
+          "$type": "color",
+          "$value": "{color.primitive.wine-600}",
+          "$description": "Tumman pinnan täytetyn painikkeen hover (esim. ilmoituskello)"
+        },
         "tooltip": {
           "$type": "color",
           "$value": "{color.primitive.charcoal}",

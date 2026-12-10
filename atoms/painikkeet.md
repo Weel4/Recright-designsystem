@@ -24,7 +24,7 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 
 ## 1. Ensisijainen
 
-Näkymän tai alueen päätoiminto. Yksi per alue.
+Näkymän tai alueen tärkein toiminto, joka pitää löytää ja tehdä. Vältä liian montaa punaista kohdetta samassa näkymässä.
 
 | | |
 |---|---|
@@ -55,7 +55,7 @@ Ei taustaa eikä reunaa. Väri valitaan **sävynä**, ei värinä.
 | Oletus | `--text-default` #32081C | tausta `--background-accent` #FED6D2 | Peruuta, Muokkaa, Sulje, Takaisin |
 | Hillitty | `--text-muted` #665159 | tausta `--background-muted` #F6F0F0, teksti `--text-default` | Rivien ja listojen toistuvat aputoiminnot: Kopioi, Poista kenttä, Avaa profiili |
 | Vaarallinen | `--brand-primary` #D63E3F | tausta `--background-accent` #FED6D2 | Pysyvä poisto, jota ei voi perua |
-| Tummalla pohjalla | #FFFFFF | tausta `--background-inverse-hover` #520A2A | Tumma yläpalkki, videosoitin |
+| Tummalla pohjalla | `--text-on-primary` #FFFFFF | tausta `--background-inverse-hover` #520A2A | Tumma yläpalkki, videosoitin |
 
 Muodot: teksti, teksti + ikoni, pelkkä ikoni.
 
@@ -103,10 +103,10 @@ Kuvan päällä -sävyä käytetään kuvien ja videoiden päällä, joiden säv
 | | Läpinäkyvä | Täytetty |
 |---|---|---|
 | Tausta | ei | `--background-inverse-hover` #520A2A |
-| Ikoni | #FFFFFF | #FFFFFF |
-| Hover | tausta #520A2A | tausta #67303F |
+| Ikoni | `--text-on-primary` #FFFFFF | `--text-on-primary` #FFFFFF |
+| Hover | tausta `--background-inverse-hover` #520A2A | tausta `--background-inverse-filled-hover` #67303F |
 
-**Numeromerkki** (esim. ilmoitusten määrä): tausta `--brand-primary` #D63E3F, teksti #FFFFFF 10 px / 600, korkeus 16 px, vähintään 16 px leveä, pilleri, painikkeen oikeassa yläkulmassa 4 px ulkopuolella.
+**Numeromerkki** (esim. ilmoitusten määrä): tausta `--brand-primary` #D63E3F, teksti `--text-on-primary` #FFFFFF 10 px / 600, korkeus 16 px, vähintään 16 px leveä, pilleri, painikkeen oikeassa yläkulmassa 4 px ulkopuolella.
 
 **Valittu-tila** (päälle/pois-painikkeet, esim. suosikkisydän): ikoni täytetään ja väri vaihtuu `--brand-primary` #D63E3F:ksi. Hillitty-sävyssä väri vaihtuu `--text-default`-väriksi. Tila luetaan `aria-pressed="true"`-attribuutista.
 
