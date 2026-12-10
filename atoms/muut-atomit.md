@@ -158,6 +158,8 @@ Yksi oma tumma vihje. Se korvaa selaimen oman vihjeen (`title`-määre), jonka u
 
 - Näkyy hoverissa ja näppäimistöfokuksessa.
 - Vihje kytketään kohteeseen `aria-describedby`-määreellä. Pelkän ikonin painikkeessa sama teksti on myös `aria-label` (`painikkeet.md`, kohta 6).
+- Enimmäisleveys 240 px, pidempi teksti rivittyy.
+- Mantinessa `Tooltip`: `events={{ hover: true, focus: true }}` ja `position="bottom"`. Mantinen oletukset ovat toisin (ei fokusta, sijainti yläpuolella).
 
 ## 8. Linkki
 

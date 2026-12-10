@@ -48,7 +48,7 @@
 .stage svg, .stage img { width: 14px; height: 14px; flex-shrink: 0; }
 
 /* 7. Työkaluvihje: <span class="tooltip" role="tooltip" id="…">…</span>, kohteessa aria-describedby */
-.tooltip { position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 50; padding: var(--space-1-5) var(--space-2-5); border-radius: var(--radius-md); background-color: var(--background-tooltip); color: var(--text-on-tooltip); font-family: var(--font-family-body); font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; white-space: nowrap; pointer-events: none; visibility: hidden; }
+.tooltip { position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 50; padding: var(--space-1-5) var(--space-2-5); border-radius: var(--radius-md); background-color: var(--background-tooltip); color: var(--text-on-tooltip); font-family: var(--font-family-body); font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; width: max-content; max-width: 240px; white-space: normal; pointer-events: none; visibility: hidden; }
 .has-tooltip { position: relative; }
 .has-tooltip:hover > .tooltip,
 .has-tooltip:focus-within > .tooltip { visibility: visible; }
