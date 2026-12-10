@@ -21,6 +21,11 @@
 }
 .btn:disabled,
 .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+/* Painettu: hover-väri + 1 px alas. Latautuu: aria-busy, latausikoni vasemmalla, ei klikkauksia, ei himmennystä. */
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn[aria-busy="true"] { pointer-events: none; cursor: progress; }
+.btn[aria-busy="true"] .btn__spinner { animation: btn-spin 0.8s linear infinite; }
+@keyframes btn-spin { to { transform: rotate(360deg); } }
 .btn svg { flex-shrink: 0; }
 .btn:focus-visible,
 .btn-add:focus-visible,
@@ -79,13 +84,13 @@
 
 /* Tähtiarvio */
 .rating { display: inline-flex; align-items: center; gap: var(--space-0-5); }
-.rating__star { display: inline-flex; padding: 0; border: 0; background: none; cursor: pointer; color: rgb(102 81 89 / 0.4); }
+.rating__star { display: inline-flex; padding: 0; border: 0; background: none; cursor: pointer; color: var(--text-subtle); }
 .rating__star svg { width: 16px; height: 16px; fill: none; stroke: currentColor; }
 .rating--lg .rating__star svg { width: 20px; height: 20px; }
 .rating__star[aria-pressed="true"] { color: var(--brand-primary); }
 .rating__star[aria-pressed="true"] svg { fill: currentColor; }
 /* Hover: täyttö osoitettuun tähteen asti */
-.rating:hover .rating__star { color: rgb(102 81 89 / 0.4); }
+.rating:hover .rating__star { color: var(--text-subtle); }
 .rating:hover .rating__star svg { fill: none; }
 .rating .rating__star:hover,
 .rating .rating__star:has(~ .rating__star:hover) { color: var(--brand-primary); }
@@ -103,3 +108,4 @@
   .btn--icon { position: relative; }
   .btn--icon::after { content: ""; position: absolute; inset: 50% auto auto 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
 }
+.btn-add:hover, .choice-card:hover { background-color: var(--background-muted); }

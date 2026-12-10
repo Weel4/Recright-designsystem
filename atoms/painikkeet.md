@@ -16,10 +16,22 @@ Jokainen painike on joko **pieni** tai **suuri**. Muita kokoja ei ole.
 
 - **Muoto:** pilleri (`--radius-full`). Ikonin ja tekstin väli 6 px.
 - **Varjo:** ei varjoa.
-- **Ikonin paikka:** vasemmalla tai oikealla. Suuntaa osoittava ikoni, kuten nuoli, on aina oikealla (esim. *Seuraava →*).
+- **Koko:** suuri (36 px) näkymän, modaalin ja paneelin päätoiminnoille, kun painike on alueen tärkein toiminto ja ympärillä on tilaa (esim. sivun otsikkorivi, modaalin alareuna, lomakkeen lähetys). Pieni (32 px) tiiviissä paikoissa: kortit, listarivit, taulukot, työkalupalkit, suodatinrivit ja alapalkit. Saman ryhmän painikkeet ovat aina samaa kokoa.
+- **Järjestys:** päätoiminto (esim. *Tallenna*) on oikealla, *Peruuta* sen vasemmalla puolella.
+- **Ikonin paikka:** vasemmalla. Poikkeukset: eteenpäin vievä nuoli oikealla (*Seuraava →*), taaksepäin vievä nuoli vasemmalla (*← Edellinen*).
 - **Leveys:** sisällön mukainen tai koko leveys (esim. *Nauhoita uudelleen*).
-- **Ei käytössä:** peittävyys 50 %, kursori `not-allowed`.
-- **Fokus:** näppäimistöllä valittaessa 2 px:n rengas `--brand-primary` #D63E3F, 2 px painikkeen ulkopuolella (`:focus-visible`).
+
+### Tilat
+
+Kaikilla painikkeilla on samat tilat.
+
+| Tila | Sääntö |
+|---|---|
+| Hover | Ensisijainen `--brand-primary-hover` (90 %). Toissijainen `--background-accent`. Haamu sävyn mukaan (kohta 3). |
+| Painettu | Hover-väri, ja painike siirtyy 1 px alaspäin (`:active`). Ei omaa väriä. |
+| Fokus | 2 px:n rengas `--brand-primary` #D63E3F, 2 px painikkeen ulkopuolella (`:focus-visible`). |
+| Ei käytössä | Peittävyys 50 % koko painikkeelle, kursori `not-allowed`. |
+| Latautuu | Latausikoni (14 / 16 px, tekstin värinen) ikonin paikalla vasemmalla. Teksti ja leveys pysyvät, värit eivät himmene. Painike ei ota klikkauksia, `aria-busy="true"`. |
 - **Mobiili:** kosketusalue vähintään 44 × 44 px. Painikkeen näkyvä koko pysyy samana.
 
 ## 1. Ensisijainen
@@ -121,18 +133,18 @@ Viiden tähden arviointi. Tähdet ovat tiiviimpiä kuin muut ikonipainikkeet, ei
 | Tähti | 16 px | 20 px |
 | Väli | 2 px | 2 px |
 
-- **Ei valittu:** ääriviiva `--text-muted` 40 % peittävyydellä.
+- **Ei valittu:** ääriviiva `--text-subtle` #9A8F93.
 - **Valittu:** täytetty `--brand-primary` #D63E3F.
 - **Hover:** tähdet täyttyvät punaisina osoitettuun tähteen asti.
 - **Nimi:** jokaisella tähdellä oma nimi, esim. "3 tähteä".
 
 ## 7. Vaarallinen
 
-Noudattaa haamupainikkeen Vaarallinen-sävyä (kohta 3): pieni tai suuri, teksti #D63E3F.
+Noudattaa haamupainikkeen Vaarallinen-sävyä (kohta 3): pieni tai suuri, teksti `--brand-primary` #D63E3F, hover tausta `--background-accent` #FED6D2.
 
 ## 8. Lisää-painike (katkoviiva)
 
-Hyväksytty nykyisellään. Uuden kohteen lisäys listan loppuun (esim. *Lisää kysymys*).
+Hyväksytty nykyisellään. Uuden kohteen lisäys listan loppuun (esim. *Lisää kysymys*, tiedostojen lisäys). Korkeus on tarkoituksella painikekokojen ulkopuolella.
 
 | | |
 |---|---|
@@ -140,7 +152,8 @@ Hyväksytty nykyisellään. Uuden kohteen lisäys listan loppuun (esim. *Lisää
 | Teksti | 14 px / 600, `--text-default` |
 | Tausta | `--background-card` #FFFFFF |
 | Reuna | 1 px katkoviiva `--border-default` #E8DFDE |
-| Pyöristys | 8 px |
+| Pyöristys | 8 px (`--radius-lg`) |
+| Hover | tausta `--background-muted` #F6F0F0 |
 
 ## 9. Valintakortti
 
@@ -148,10 +161,11 @@ Hyväksytty nykyisellään. Suurikokoinen valinta, jossa on otsikko ja kuvaus (e
 
 | | |
 |---|---|
-| Teksti | 14 px / 400, `--text-default` |
-| Tausta | `--background-card` #FFFFFF |
+| Teksti | 14 px / 400, `--text-default`; kuvaus `--text-muted` |
+| Tausta | `--background-card` #FFFFFF; ikonin pohja `--background-muted` |
 | Reuna | 1 px `--border-default` #E8DFDE |
-| Pyöristys | 12 px |
+| Pyöristys | 12 px (`--radius-xl`) |
+| Hover | tausta `--background-muted` #F6F0F0 |
 | Sivutäyte | 20 px |
 
 ## Ei painikkeita
