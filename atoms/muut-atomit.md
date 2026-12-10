@@ -209,7 +209,7 @@ Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestä�
 
 | Merkki | Tausta | Teksti | Muoto | Paikka |
 |---|---|---|---|---|
-| Kysymys | #FFFFFF | 11 px / 600, `--text-default` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
+| Kysymys | `--background-card` #FFFFFF | 11 px / 600, `--text-default` #32081C | pilleri, sivutäyte 8 px / 2 px | vasen yläkulma, 8 px |
 | Kesto | `--overlay` #14141473 | 11 px / 600, #FFFFFF | pyöristys 4 px (`--radius-sm`), sivutäyte 4 px | oikea alakulma, 6 px |
 
 **Videon esikatselukuva** (siirretty painikkeista 10.12.2026): kuva toimii toistopainikkeena, esim. videokirjastossa.
@@ -221,6 +221,8 @@ Merkit videon pikkukuvan tai soittimen päällä. Ne kertovat videosta itsestä�
 | Toistoikoni | 44 px:n rengas, 2 px `--text-on-primary` #FFFFFF, keskellä |
 | Merkinnät | Kysymys ja Kesto kuten yllä |
 | Nimi | `aria-label`, esim. "Toista video: Esittely" |
+| Hover | `--overlay` #14141473 koko kuvan päälle |
+| Fokus | Perusteiden mukaan (README) |
 
 ## 12. Välilehti
 
