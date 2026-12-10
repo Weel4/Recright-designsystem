@@ -74,8 +74,8 @@ Hyväksytty nykyisellään (19 käyttöä). Ei muutoksia.
 
 | Käyttö | Tausta | Teksti | Muoto |
 |---|---|---|---|
-| Videon esikatselukuva, joka toimii toistopainikkeena (videokirjasto) | `--background-inverse` #32081C | #FFFFFF, 14 px / 400 | pyöristys 10 px |
-| Valittu suodatin, esim. *Kaikki aktiiviset*, *Kortit* | `--background-inverse` #32081C | `--text-on-dark` #FCF3F2, 14 px / 400 | pilleri, sivutäyte 12 px |
+| Videon esikatselukuva, joka toimii toistopainikkeena (videokirjasto) | `--background-inverse` #32081C | #FFFFFF, 14 px / 400 | pyöristys 12 px (`--radius-xl`) |
+| Valittu suodatin, esim. *Kaikki aktiiviset*, *Kortit* | `--background-inverse` #32081C | `--text-on-primary` #FFFFFF, 14 px / 400 | pilleri, sivutäyte 12 px |
 
 ## 6. Pelkkä ikoni
 

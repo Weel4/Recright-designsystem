@@ -107,12 +107,12 @@
         "muted": {
           "$type": "color",
           "$value": "{color.primitive.neutral-100}",
-          "$description": "Vaalea taustasävy, rivin hover, välilehtiryhmä"
+          "$description": "Vaalea taustasävy, hover listoissa ja taulukoissa, välilehtiryhmä"
         },
         "accent": {
           "$type": "color",
           "$value": "{color.primitive.pink-200}",
-          "$description": "Valikkorivin hover ja valittu tila"
+          "$description": "Hover pienissä kohteissa (painikkeet, ikonipainikkeet, valikkorivit) ja valikon valittu arvo"
         },
         "inverse": {
           "$type": "color",
@@ -193,7 +193,7 @@
         "primary": {
           "$type": "color",
           "$value": "{color.primitive.red-500}",
-          "$description": "Pääpainike, valittu tila"
+          "$description": "Ruudun tärkein toiminto, joka pitää löytää ja tehdä. Vältä liian montaa punaista kohdetta."
         },
         "primary-hover": {
           "$type": "color",
@@ -220,12 +220,12 @@
         "danger": {
           "$type": "color",
           "$value": "{color.primitive.red-500}",
-          "$description": "Hylätty, virhe"
+          "$description": "Vain järjestelmän virhe. Aina ikoni ja teksti, ei pelkkä väri."
         },
         "warning": {
           "$type": "color",
           "$value": "{color.primitive.orange-600}",
-          "$description": "Vetäytynyt"
+          "$description": "Järjestelmän huomautus, joka ei estä jatkamista. Ei tekstiväriksi (kontrasti 3,3:1)."
         }
       },
       "stage": {

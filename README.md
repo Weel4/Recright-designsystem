@@ -43,6 +43,16 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 - **Haalea teksti** `--text-subtle` #9A8F93 on vain matalan prioriteetin tiedolle, jota ilman käyttäjä pärjää: placeholder, aikaleima, apuvihje. Sitä ei käytetä tärkeään tietoon, koska kontrasti on 3,1:1.
 - **Ei käytössä:** elementin teksti on `--text-disabled` (50 %).
 
+## Hover, punainen ja varoitus
+
+| Asia | Tilanne | Token | Sääntö |
+|---|---|---|---|
+| Hover | Pienet kohteet: painikkeet, ikonipainikkeet, valikkorivit | `--background-accent` #FED6D2 | Accent on kirkas ja vetää huomion, joten se toimii vain pienissä kohteissa. |
+| Hover | Listat ja taulukot | `--background-muted` #F6F0F0 | Listojen väritys on neutraali. Accent tekisi isoista ja toistuvista pinnoista levottomia. |
+| Punainen | Toiminto: ruudun tärkein asia, joka pitää löytää ja tehdä | `--brand-primary` #D63E3F | Vältä liian montaa punaista kohdetta samassa näkymässä. |
+| Punainen | Virhe: järjestelmän virhe | `--status-danger` #D63E3F | Aina ikoni ja teksti, ei pelkkä väri (WCAG 1.4.1). |
+| Varoitus | Järjestelmän huomautus, joka ei estä jatkamista | `--status-warning` #D9730D | Ikonina, reunana tai taustana, ei tekstin värinä (kontrasti 3,3:1). Vaiheissa sama väri on hakijan vetäytyminen (`--stage-withdrawn`). |
+
 ## Valittu tila
 
 Valittu tila kertoo yhden kolmesta asiasta. Jokaisella on oma tokeninsa.
