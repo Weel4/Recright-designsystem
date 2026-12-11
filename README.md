@@ -40,7 +40,7 @@ Lisäksi: typografia, fonttipainot, pyöristys, välit ja varjot.
 ## Tekstin värit
 
 - **Tummalla ja punaisella pohjalla:** pääteksti, joka on tärkein lukea, on valkoinen `--text-on-primary` #FFFFFF. Toissijainen teksti ja ikonit ovat `--text-on-dark` #FCF3F2.
-- **Haalea teksti** `--text-subtle` #9A8F93 on vain matalan prioriteetin tiedolle, jota ilman käyttäjä pärjää: placeholder, aikaleima, apuvihje. Sitä ei käytetä tärkeään tietoon, koska kontrasti on 3,1:1.
+- **Haalea teksti** `--text-subtle` #9A8F93 on vain matalan prioriteetin tiedolle, jota ilman käyttäjä pärjää: aikaleima, apuvihje. Sitä ei käytetä tärkeään tietoon, koska kontrasti on 3,1:1. Kenttien placeholder käyttää `--text-muted` #665159.
 - **Ei käytössä:** kontrollit (painikkeet, kentät, valintaruudut, kytkimet) himmennetään kokonaan 50 %:iin (`opacity: 0.5`, kursori `not-allowed`), jolloin tausta, reuna ja teksti himmenevät yhdessä. Pelkkä teksti ilman kontrollia on `--text-disabled` (50 %).
 
 ## Hover, punainen, varoitus ja ei käytössä
