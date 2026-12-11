@@ -51,7 +51,7 @@ Tämä tiedosto määrittelee agentin työskentelyprosessin. Se ei määrittele 
 - Käytä käyttöliittymässä semanttisia väritokeneita, älä suoraan väripaletin perusarvoja. Käytä määriteltyjä CSS-muuttujia kovakoodattujen vastaavien arvojen sijaan. Noudata mahdollisia nimenomaisesti dokumentoituja poikkeuksia.
 - Käytä määriteltyjä fonttiperheitä, fonttikokoja, rivivälejä ja painoja. Painot 400, 500 ja 600 eivät ole keskenään vaihdettavia. Variable-fonttia käytettäessä varmista oikea painoakselin arvo.
 - Jos määritelty fontti ei ole käytettävissä, älä esitä korvaavaa fonttia hyväksyttynä lopputuloksena. Noudata mahdollisia dokumentoituja teknisiä fallback-arvoja ja raportoi näkyvä poikkeama.
-- Käytä repon Lucide-ikoneita ja Recrightin omia ikoneita niiden käyttötarkoituksen mukaan. Varmista ikonin varsinainen nimi, olemassaolo, koko ja väri. Älä piirrä korvaavaa ikonia tai käytä muuta ikonikirjastoa ilman hyväksyntää.
+- Käytä repon Lucide-ikoneita ja Recrightin omia ikoneita niiden käyttötarkoituksen mukaan. Varmista ikonin varsinainen nimi, olemassaolo, koko ja väri. Älä piirrä korvaavaa ikonia tai käytä muuta ikonikirjastoa ilman hyväksyntää. Dokumentoidut dynaamiset ikonit toteutetaan määrittelynsä mukaisesti (esim. välivaiheen SVG-rengas, `atoms/muut-atomit.md`, kohta 6).
 
 ### Tilat, saavutettavuus ja responsiivisuus
 
