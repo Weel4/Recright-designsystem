@@ -159,7 +159,7 @@
         "subtle": {
           "$type": "color",
           "$value": "{color.primitive.neutral-500}",
-          "$description": "Vain matalan prioriteetin tieto, jota ilman käyttäjä pärjää: placeholder, aikaleima, apuvihje. Ei tärkeää tietoa. Kontrasti 3,1:1."
+          "$description": "Vain matalan prioriteetin tieto, jota ilman käyttäjä pärjää: aikaleima, apuvihje. Ei tärkeää tietoa. Kontrasti 3,1:1."
         },
         "disabled": {
           "$type": "color",
